@@ -16,4 +16,7 @@ venv
 debug_*.py
 migrate_*.py
 test_*.py
+import_all_references.py
+fix_image_urls.py
+sync_to_cloud.py
 .DS_Store

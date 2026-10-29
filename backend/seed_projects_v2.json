@@ -1,0 +1,3344 @@
+[
+  {
+    "name": "ARENARENA",
+    "description": "Arenarena er et seks etasjers bygg oppført i Rena sentrum i Åmot kommune. Bygget består av blant annet 92 hybel leiligheter, auditorium, storkjøkken, kantine og ulike felles rom.\n\nProsjektet har et samlet areal på 5.000 kvadratmeter, og er et bygg i betong og stål, utvendig kledd med prefabrikkerte fasadeelementer.",
+    "type": "Bolig og næring",
+    "location": "RENA",
+    "time_frame": "2022 - 2023",
+    "relevance": null,
+    "relevance_role": "",
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 5000,
+    "area_unit": "BRA",
+    "contract_value_mnok": 102.0,
+    "certification": "",
+    "contact_person": "Kristin Woje Ellingsen",
+    "contact_email": "tab@syd-ost.no",
+    "contact_phone": "970 42 222",
+    "client": "Syd-Øst Eiendom AS",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_5d2be1e5836c4c258b2c07645448bb0b.jpg",
+    "tags": [
+      "Bolig",
+      "Næring"
+    ],
+    "structured_tag_names": [
+      "Skjerpede nabohensyn (boliger, næring, klagerisiko)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_5d2be1e5836c4c258b2c07645448bb0b.jpg",
+      "/static/uploaded_images/img_831deb096cb64e198bf91f9d7e269065.jpg",
+      "/static/uploaded_images/img_18f1064843b143f19d0783477f07d1df.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Arenarena.doc",
+        "file_path": "/static/project_attachments/49896ddd2cdd4411bc837849a5490375_Arenarena.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.397346"
+      },
+      {
+        "filename": "Arenarena.pdf",
+        "file_path": "/static/project_attachments/a133e84e039a496c8e4423a951e5cd88_Arenarena.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.397924"
+      }
+    ]
+  },
+  {
+    "name": "BNH BIRGER N. HAUG",
+    "description": "Et effektivt og moderne bilsenter på 17.700 kvadratmeter sentralt i Bærum på Rud Hauger næringspark.\nGrunnarbeider med uttak av 40.000 kubikkmeter stein og løsmasser. Bygget delvis fundamentert til fjell, delvis på stål-kjernepeler.\nPrefabrikkert betongbygg med utvendig sekundærstål og Paroc-elementer. Taket er et såkalt blått tak med blueproof-system, som sørger for effektiv vannfordrøyning og overvannshåndtering ved store nedbørsmengder.\nBestår av tre plan, og rommer en nybilhall (2.600 kvm), bruktbilavdeling (3.800 kvm) og verksted (3.500 kvm). I tillegg rommer bygget blant annet dekklager, vaskehaller, klargjøringsavdeling, kundemottak, kontorer, garderober, lager og\nkantine.",
+    "type": "Forretningsbygg",
+    "location": "BÆRUM",
+    "time_frame": "2021 - 2022",
+    "relevance": null,
+    "relevance_role": "",
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS",
+    "area_m2": 17700,
+    "area_unit": "BRA",
+    "contract_value_mnok": 194.0,
+    "certification": "Bygget er sertifisert i henhold til BREEAM-NOR, ambisjonsnivå Good",
+    "contact_person": "Nils Nygård",
+    "contact_email": "nils.nygard@wsp.no",
+    "contact_phone": "464 64 056",
+    "client": "Rudsletta 24 Eiendom",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_02c8fd0d480449e897b022c2848449f5.jpg",
+    "tags": [
+      "Næring",
+      "Spesialbygg"
+    ],
+    "structured_tag_names": [
+      "Krevende grunnforhold (løsmasser, kvikkleire, setninger)",
+      "Store terrenginngrep / skråningstabilitet",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_02c8fd0d480449e897b022c2848449f5.jpg",
+      "/static/uploaded_images/img_7e7ff4ec4be5423fb8f4a724d0de570e.jpg",
+      "/static/uploaded_images/img_077ee8076a7644adb1d798e176b116be.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "BNH Birger N Haug.doc",
+        "file_path": "/static/project_attachments/2c9215f0b9da422ba72dd59799ddc9ab_BNH_Birger_N_Haug.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.418059"
+      },
+      {
+        "filename": "BNH Birger N Haug.pdf",
+        "file_path": "/static/project_attachments/2ac9de8fb4164adb9a2cad7f408a94fe_BNH_Birger_N_Haug.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.419075"
+      }
+    ]
+  },
+  {
+    "name": "BRYGGERIBAKKEN OG BRYGGERIGÅRDEN",
+    "description": "To boligblokker på fire etasjer pluss kjeller.\nBlokk 1 har tradisjonell fundamentering med plasstøpte vegger og plasstøpte balkonger, samt utstøpte plattendekker.\nBlokk 2 har fundamentering med stålkjernepeler og pre-fabrikkert bæresystem og balkonger. Begge blokkene har plassbygde yttervegger kledd med panel og tegl.\nI kjeller er det parkering med elbilladere. Leilighetene er utført i høy standard med parkett, fliser og kjøkken med høy ØMF Hamar AS kvalitet.",
+    "type": "Bolig",
+    "location": "HAMAR",
+    "time_frame": "2021 - 2022",
+    "relevance": null,
+    "relevance_role": "",
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 5400,
+    "area_unit": "BRA",
+    "contract_value_mnok": 101.0,
+    "certification": "",
+    "contact_person": "Sten Gunnar Torseter",
+    "contact_email": "stengunnar@drivprosjektstyring.no",
+    "contact_phone": "920 23 482",
+    "client": "Utstillingsplassen Eiendom AS",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_25891368e8bf45aaa63f46566bbc7c93.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Krevende grunnforhold (løsmasser, kvikkleire, setninger)",
+      "Kompleks betongutførelse (vanntett betong, store støper, herdekrav)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_25891368e8bf45aaa63f46566bbc7c93.jpg",
+      "/static/uploaded_images/img_53b9a6a0a3a144b9ad09954866e6d74e.jpg",
+      "/static/uploaded_images/img_fc30b59cc923474f84cf35f003deee39.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Bryggeribakken og bryggerigården.doc",
+        "file_path": "/static/project_attachments/af3ae03c3f5648609045b46a7e1a1f8a_Bryggeribakken_og_bryggerigården.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.426258"
+      },
+      {
+        "filename": "Bryggeribakken og bryggerigården.pdf",
+        "file_path": "/static/project_attachments/2a8e26b927aa4653b2d4274a24c76f59_Bryggeribakken_og_bryggerigården.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.430736"
+      }
+    ]
+  },
+  {
+    "name": "BRÅSETVEIEN 10",
+    "description": "Prosjektet omfattet en avdeling i nordøstre fløy i Bråsetveien 10 som ble transformert for bedre tilpassing for barn/ungdom med stort omsorgsbehov i lys av psykiskog/eller fysisk utviklingshemming, og som bor heltid i boligen\n\nBråsetveien 10 består av bofelleskap og aktivitetssenter. Bygget er oppført i 1998, og består av to etasjer og loft. Prosjektet ble utført med drift i de fløyene som ikke ble berørt av byggingen, slik at det medførte stort behov for koordinasjon, kommunikasjon og SHA fokus i byggefasen.",
+    "type": "Helse og omsorg",
+    "location": "ASKER",
+    "time_frame": "Juni 2022 - desember 2022",
+    "relevance": "Gjennomført som generalentreprise.",
+    "relevance_role": "",
+    "challenges": null,
+    "contract_type": "Generalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS",
+    "area_m2": 648,
+    "area_unit": "BRA",
+    "contract_value_mnok": 14.0,
+    "certification": "",
+    "contact_person": "Arnfinn Radu Olsen",
+    "contact_email": "arnfinn.radu.olsen@asker.kommune.no",
+    "contact_phone": "415 82 495",
+    "client": "Asker kommune",
+    "role_description": "Riving og miljøsanering, demontering for gjenbruk, grunnarbeider, utomhusarbeider, VA, bygningsmessige arbeider, VVS, elektro og automasjon.",
+    "image_url": "/static/uploaded_images/img_6c8bfe5dbba34884a5dad7efdbe6ae5d.jpg",
+    "tags": [
+      "Generalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Arbeid i nærhet av pasient-/brukerområder (særlige driftskrav)",
+      "Forurensede masser / deponikrav / miljørisiko",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Riving/sanering (asbest, PCB, bly, muggsopp)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_6c8bfe5dbba34884a5dad7efdbe6ae5d.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Bråsetveien 10.doc",
+        "file_path": "/static/project_attachments/c8fa13e5373845779096f2477f7fa700_Bråsetveien_10.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.439571"
+      },
+      {
+        "filename": "Bråsetveien 10.pdf",
+        "file_path": "/static/project_attachments/c1c5217683a940859415aea980390dac_Bråsetveien_10.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.440229"
+      }
+    ]
+  },
+  {
+    "name": "COCA-COLA ROBSRUDSKOGEN – OMBYGGING PRODUKSJON",
+    "description": "Ombygging og rehabilitering av innvendige produksjonslokaler ved Coca-Cola på Robsrudskogen for etablering av nye produksjonslinjer for drikkevarer.\n\nArbeidene omfattet fjerning av 1.200 m² gulvareal (saging og pigging), oppgraving og legging av nytt avløpssystem, nytt spesialgulv med fliser og epoksy, konstruktiv riving av gangbru med hulldekker samt montasje av 3 stk. brannporter.\n\nAlle arbeider ble gjennomført mens matvareproduksjon pågikk for fullt i tilstøtende lokaler. Det ble etablert tett produksjonstelt og strenge sluse-, renholds-, hygiene- og HMS-rutiner for å forhindre enhver forurensning eller driftsstans.",
+    "type": "Industri og miljøbygg",
+    "location": "LØRENSKOG",
+    "time_frame": "Mai 2022 – januar 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 1200,
+    "area_unit": "BRA",
+    "contract_value_mnok": 15.0,
+    "certification": null,
+    "contact_person": "Hilde Brændshøi",
+    "contact_email": "hbraendshoi@ccep.com",
+    "contact_phone": "480 77 834",
+    "client": "Coca-Cola Europacific Partners Norge AS",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_coca_cola_a9c6b96ef7.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Støv-/renhetskrav (smitte, lab, produksjon, “rent bygg”)",
+      "Forurensede masser / deponikrav / miljørisiko",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Riving/sanering (asbest, PCB, bly, muggsopp)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_coca_cola_a9c6b96ef7.jpg",
+      "/static/uploaded_images/ref_coca_cola_11cf2bf634.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Attest Coca Cola.pdf",
+        "file_path": "/static/project_attachments/c1bc6c4887374173b134ee09a0ab33ed_Attest_Coca_Cola.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.504676"
+      },
+      {
+        "filename": "CocaCola referanseprosjekt 2022.docx",
+        "file_path": "/static/project_attachments/75af8c12541f44489be25d2b46f244ac_CocaCola_referanseprosjekt_2022.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.505716"
+      }
+    ]
+  },
+  {
+    "name": "EDA-EIDSKOG POLITISTASJON",
+    "description": "Den nye norsk-svenske politistasjonen på Magnormoen er verdens eneste politistasjon plassert direkte på en landegrense.\n\nBygget er fundamentert med plate på mark, og selve mønet fungerer som den fysiske skillelinjen mellom Norge og Sverige. For å sikre en effektiv byggeprosess ble ytterveggene produsert som prefabrikkerte elementer ved ØMF WITOs produksjonshall på Skotterud, parallelt med fundamenteringsarbeidene på tomta. Bygget er oppført i en reisverkskonstruksjon med fasader av beiset granpanel.\n\nResultatet er et moderne samarbeidsbygg utformet for å styrke det operative politisamarbeidet i grenseområdene. Den raske gjennomføringen ble muliggjort gjennom god koordinering og utstrakt bruk av lokal kompetanse med erfaring fra grenseoverskridende prosjekter.\n",
+    "type": "Beredskapsbygg",
+    "location": "EIDSKOG",
+    "time_frame": "2023 – 2024",
+    "relevance": "Politistasjon med krevende tekniske anlegg og strenge krav til HMS og kvalitet. Vinner av Statsbyggs SHA-pris «Den gylne hjelm» i 2024.",
+    "relevance_role": "",
+    "challenges": "Prosjektgjennomføringen var preget av et komplekst juridisk rammeverk, der man måtte forholde seg til lover, HMS-krav og byggesaksbehandling i to land samtidig. Dette innebar også en særskilt logistikk knyttet til håndtering av masser, der matjord fra henholdsvis norsk og svensk side måtte holdes adskilt og deponeres i sine respektive land.\nMed en svært stram tidsramme på under ett år, krevde prosjektet presis planlegging og tett samhandling mellom entreprenør og myndighetsorganer i begge land.",
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Wito AS",
+    "area_m2": 1350,
+    "area_unit": "BRA",
+    "contract_value_mnok": 50.0,
+    "certification": "",
+    "contact_person": "Arne Solberg",
+    "contact_email": "arne.solberg@statsbygg.no",
+    "contact_phone": "926 95 008",
+    "client": "Statsbygg",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_37e626c7627b472ea0408a56ea8a37a3.JPG",
+    "tags": [
+      "Offentlig"
+    ],
+    "structured_tag_names": [
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_37e626c7627b472ea0408a56ea8a37a3.JPG",
+      "/static/uploaded_images/img_db5369eabc01429c81cb571cdb0ab6fe.JPG",
+      "/static/uploaded_images/img_4b57965bec03485b9366d311c7abf745.JPG",
+      "/static/uploaded_images/img_357e831014d646af8aa5113a34549fcb.JPG"
+    ],
+    "attachments": [
+      {
+        "filename": "EDA-EIDSKOG POLITISTASJON.pdf",
+        "file_path": "/static/project_attachments/969a1a0f138841c5a563a239b15c9b1f_EDA-EIDSKOG_POLITISTASJON.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.522390"
+      }
+    ]
+  },
+  {
+    "name": "EIDSKOG BEREDSKAPSSENTER",
+    "description": "Nybygg av en beredskapssentral for Eidskog kommune. Bæresystem i massivtre, med trefasade og taktekking med Derbigum. Det er montert solcellepaneler på taket. Bygget inneholder plass til utrykningskjøretøy for brannvesenet med tilhørende verksted og personalrom. Det er også fasiliteter for utrykningskjøretøy og personal for redningstjenesten og feiervesenet. Bygget har i tillegg et treningsrom med tilhørende dusjanlegg.",
+    "type": "Beredskapsbygg",
+    "location": "EIDSKOG",
+    "time_frame": "Nov 2021 - Jun 2023",
+    "relevance": "Kaserne for ambulansepersonell som har døgntjeneste, i tillegg til oppholdsrom, spiserom, garderobeanlegg og treningsfasiliteter for alle brukere.",
+    "relevance_role": "",
+    "challenges": "Et bygg med mange spesialkonstruksjoner og installasjoner. Totalentreprenør har stort ansvar for god funksjonalitet over lang tid i et samfunnskritisk bygg.",
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Wito AS",
+    "area_m2": 1960,
+    "area_unit": "BRA",
+    "contract_value_mnok": 52.0,
+    "certification": "",
+    "contact_person": "Bjørn Lien",
+    "contact_email": "bjornkarsten@outlook.com",
+    "contact_phone": "917 67 332",
+    "client": "Eidskog kommune",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_b21be31a801640b6b07b2367934a7d87.jpeg",
+    "tags": [
+      "Brannstasjon",
+      "Offentlig",
+      "Spesialbygg"
+    ],
+    "structured_tag_names": [
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_b21be31a801640b6b07b2367934a7d87.jpeg"
+    ],
+    "attachments": [
+      {
+        "filename": "EIDSKOG BEREDSKAPSSENTER.pdf",
+        "file_path": "/static/project_attachments/1c4ca82127774326884a2dd8bcd00061_EIDSKOG_BEREDSKAPSSENTER.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.533002"
+      }
+    ]
+  },
+  {
+    "name": "FAVN CHALET REKKETUN (BT 1 OG 2)",
+    "description": "48 selveierleiligheter beliggende i skrånet terreng parallelt med alpinbakken.\nHøy prisklasse og bevisst kjøpegruppe.\nGjennomgående høyt fokus på kvalitet på leveransen, spesielt på panel- og flisarbeider.\nPlate på mark. Vartdal ringmurssystem.\nMontasje av prefabrikkerte veggelementer av tre, hulldekker og lett-tak-elementer.\nMye egenproduksjon.",
+    "type": "Fritidsleiligheter",
+    "location": "HAFJELL",
+    "time_frame": "2021 – 2023",
+    "relevance": null,
+    "relevance_role": "",
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Evensen & Evensen AS",
+    "area_m2": 5256,
+    "area_unit": "BRA",
+    "contract_value_mnok": 197.0,
+    "certification": "",
+    "contact_person": "Gunnar Oveland",
+    "contact_email": "gunnar@abinvest.no",
+    "contact_phone": "934 66 820",
+    "client": "Alpinco Gondoltoppen AS (AB Invest AS)",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_60a62bb803e944688b8808423b2370a1.jpg",
+    "tags": [
+      "Bolig"
+    ],
+    "structured_tag_names": [
+      "Store terrenginngrep / skråningstabilitet",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Kompleks faseplan/etapper med tidlig overlevering av delområder"
+    ],
+    "images": [
+      "/static/uploaded_images/img_60a62bb803e944688b8808423b2370a1.jpg",
+      "/static/uploaded_images/img_9cfcd29f5f454844853b4681da3978cb.jpg",
+      "/static/uploaded_images/img_f3b58bf64e304d3c9893c54cfb7bea54.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "FAVN REKKETUN BT 1 og 2.pdf",
+        "file_path": "/static/project_attachments/c3f1e487d29c485e8243c6ede041ee75_FAVN_REKKETUN_BT_1_og_2.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.545929"
+      }
+    ]
+  },
+  {
+    "name": "FAVN KLYNGETUN (BT 1 OG 2)",
+    "description": "Bygging av frittstående leilighetsbygg i klyngetun form. Med\ndelvis felles kjeller over noen av byggene.\nBt 1 og 2 består av tilsammen 10 leilighetsbygg i fire etasjer\nmed p-kjeller.\nSedum på tak, og råbygg I betong/stål med\nytterveggselementer av treverk. Vannbåren varme i alle rom,\nuntatt bad (varmekabler).\nFelles sentral for varmeanlegg. Trimrom, konferanserom m.m.\ni kjeller.",
+    "type": "Fritidsleiligheter",
+    "location": "HAFJELL",
+    "time_frame": "2020 – 2022",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Evensen & Evensen AS",
+    "area_m2": 5570,
+    "area_unit": "BRA",
+    "contract_value_mnok": 204.0,
+    "certification": "",
+    "contact_person": "Gunnar Oveland",
+    "contact_email": "gunnar@abinvest.no",
+    "contact_phone": "934 66 820",
+    "client": "AB Invest AS",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_9526f74f80ba4e1e91529aaf274f3187.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Kompleks faseplan/etapper med tidlig overlevering av delområder"
+    ],
+    "images": [
+      "/static/uploaded_images/img_9526f74f80ba4e1e91529aaf274f3187.jpg",
+      "/static/uploaded_images/img_cb828b2f2bbe4cbba265710b9a789883.jpg",
+      "/static/uploaded_images/img_026595f4e387452d9c55a8fab28caf6f.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "FAVN KLYNGETUN BT 1 og 2.pdf",
+        "file_path": "/static/project_attachments/2af15f7d78954b3c805a2e42680fa330_FAVN_KLYNGETUN_BT_1_og_2.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.540135"
+      }
+    ]
+  },
+  {
+    "name": "FENSTAD SKOLE",
+    "description": "Nytt skolebygg i to etasjer, med teknisk rom i en loftsetasje. Bygget inntil eksisterende skolebygg, som har vært i ordinær drift under byggeperioden.\n\nOmfatter ulike grupperom, klasserom, bibliotek og matog helsearealer.\n\nSkolen har fått en fasade som er dekket med malmfuru, med brytninger i fargevalg og dimensjoner.\n\nPå saltaket er det montert sørvendte solcellepaneler, som sammen med en utvidet, eksisterende rørpark og varmesentral, gir energi til bygget. Et hovedmål har vært å redusere det totale energiforbruket i bygget",
+    "type": "Skole",
+    "location": "NES",
+    "time_frame": "2024 - 2025",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 1690,
+    "area_unit": "BRA",
+    "contract_value_mnok": 69.0,
+    "certification": null,
+    "contact_person": "Sveinung Svendby, Svendby Bygg Consult AS",
+    "contact_email": "sveinung.svendby@svendby.no",
+    "contact_phone": "938 64 046",
+    "client": "Nes kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_fenstad_skole_f7097138c0.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "Solceller"
+    ],
+    "structured_tag_names": [
+      "Bygging i institusjon i full drift (sykehus/skole/flyplass)",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_fenstad_skole_f7097138c0.jpg",
+      "/static/uploaded_images/ref_fenstad_skole_d3e1c5dde9.jpg",
+      "/static/uploaded_images/ref_fenstad_skole_b7e8f216a7.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Ref Fenstad skole.doc",
+        "file_path": "/static/project_attachments/0763adc6b2c446a1a0209c4351908987_Ref_Fenstad_skole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.617497"
+      },
+      {
+        "filename": "Ref Fenstad skole.pdf",
+        "file_path": "/static/project_attachments/32b9131b943d4b17860b3c40bc3c13e7_Ref_Fenstad_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.618223"
+      }
+    ]
+  },
+  {
+    "name": "GLOMMENGATA 3",
+    "description": "Prosjektet Glommengata 3 i Kongsvinger består av 39 leiligheter, næringslokakler (99 m2) og parkeringskjeller fordelt på sju etasjer. Stor, felles takterrasse, fellesrom for sosiale sammenkomster og lunt gårdsrom.\n\nBygget er oppført på tomt for nedlagt bensinstasjon, og i tillegg til fjerning av eldre tanker ble det utført en betydelig masseutskiftning. Bygget er fundamentert til grunnen med rundt 1.000 m3 plasstøpte fundamenter.\n\nOppført i et sterkt trafikkert område, og tett inntil et eksisterende møbelsenter.\n\nGlommengata 3 er et egenregiprosjekt utført i samarbeid med Bane Nor Eiendom og Ø. M. Fjeld Utvikling på byggherresiden.",
+    "type": "Bolig og næring",
+    "location": "KONGSVINGER",
+    "time_frame": "2021 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 6500,
+    "area_unit": "BRA",
+    "contract_value_mnok": 107.0,
+    "certification": null,
+    "contact_person": "Tine Rognlien",
+    "contact_email": "tiro@omfjeld.no",
+    "contact_phone": "901 11 340",
+    "client": "Glommengata 3",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_glommengata_3_0a1817423e.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Trafikkavvikling / arbeidsvarsling / påvirkning på offentlig vei",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Arbeid nær jernbane/trikk/høyspent – spesielle sikkerhetsregimer",
+      "Kompleks betongutførelse (vanntett betong, store støper, herdekrav)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_glommengata_3_0a1817423e.jpg",
+      "/static/uploaded_images/ref_glommengata_3_60afe87099.jpg",
+      "/static/uploaded_images/ref_glommengata_3_872e5da32c.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Glommengata 3.doc",
+        "file_path": "/static/project_attachments/4044df0bc9364e1782ccb7a2214e6d7a_Glommengata_3.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.678332"
+      },
+      {
+        "filename": "Glommengata 3.pdf",
+        "file_path": "/static/project_attachments/6f20aca816984ebbb1c011c971a82539_Glommengata_3.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.678925"
+      }
+    ]
+  },
+  {
+    "name": "GLØR – SERVICEBYGG",
+    "description": "Servicebygg for alle aktiviteter ved avfallsplassen GLØR på Lillehammer.\n\nBygget inneholder kantine, møterom, kontorer, vektoperatør-rom og sanitæravdeling med rene og urene soner, samt kjeller med tekniske rom, lager og treningsrom.\n\nMiljøprofil med passivhusstandard og 50 prosent fornybar energi. Prosjektet ble gjennomført etter målpris og samspillskriterier med full måloppnåelse på alle punkter.",
+    "type": "Industri og miljøbygg",
+    "location": "LILLEHAMMER",
+    "time_frame": "2019 – 2021",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise med samspill",
+    "performed_by": "ØMF Evensen & Evensen AS",
+    "area_m2": 1800,
+    "area_unit": "BRA",
+    "contract_value_mnok": 51.0,
+    "certification": "Passivhus (50 % fornybar energi)",
+    "contact_person": "Tor Erik Aasen",
+    "contact_email": "tor.erik.aasen@glor.no",
+    "contact_phone": "951 92 666",
+    "client": "Renovasjonsselskapet GLØR IKS",
+    "role_description": "Totalentreprenør i samspill.",
+    "image_url": "/static/uploaded_images/ref_gl_r_90870b2406.jpg",
+    "tags": [
+      "Samspill",
+      "Totalentreprise",
+      "Nybygg",
+      "Passivhus (50 % fornybar energi)"
+    ],
+    "structured_tag_names": [
+      "Støv-/renhetskrav (smitte, lab, produksjon, “rent bygg”)",
+      "Omfattende samordning med sideentrepriser/mange grensesnitt",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_gl_r_90870b2406.jpg",
+      "/static/uploaded_images/ref_gl_r_9e3790e67b.jpg",
+      "/static/uploaded_images/ref_gl_r_09979805fc.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "GLØR.pdf",
+        "file_path": "/static/project_attachments/70b607d0d97a4366a4535f9b852b974a_GLØR.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.715349"
+      }
+    ]
+  },
+  {
+    "name": "GRINDVOLD OMSORGSBOLIG",
+    "description": "Grindvold omsorgsbolig omfatter 48 boenheter i et bofelleskap med tilhørende dagaktivitetssenter, storkjøkken og serveringslokaler med mulighet for flerbruk.\n\nSenteret skal være tilpasset demensomsorg, og må dermed tilfredsstille Husbankens krav og detaljerte spesifikasjoner innomog utomhus. Bygget på rundt 7000 m2 (BRA) består av to og tre etasjer, samt kjeller med parkering.\n\nGrindvold omsorgsbolig oppføres i massivtre, og på miljøsiden stiller utbygger krav om gjennomføring som tilfredsstiller BREEAM Good-standard.",
+    "type": "Helse og omsorg",
+    "location": "MOSS",
+    "time_frame": "2022 - 2024",
+    "relevance": "Offentlig nybygg i størrelseorden over 150 MNOK. Omfattende tekniske anlegg. BREEAM Good. Særskilte krav til logistikk og sikkerhet som følge av nærhet til barnehage, boligområde og kraftanlegg.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Østfold AS",
+    "area_m2": 7000,
+    "area_unit": "BRA",
+    "contract_value_mnok": 215.0,
+    "certification": "BREEAM-NOR Good",
+    "contact_person": "Kamilla Johannessen",
+    "contact_email": "kamilla.johannessen@mkeiendom.no",
+    "contact_phone": "982 49 232",
+    "client": "Moss Kommunale Eiendomsselskap",
+    "role_description": "Totalentreprenør for prosjektet, med alt ansvar for prosjektering og utførelse, inkludert prøvedrift.",
+    "image_url": "/static/uploaded_images/ref_grindvold_omsorgsbolig_708c8314f5.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "Massivtre",
+      "BREEAM-NOR Good"
+    ],
+    "structured_tag_names": [
+      "Arbeid i nærhet av pasient-/brukerområder (særlige driftskrav)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_grindvold_omsorgsbolig_708c8314f5.jpg",
+      "/static/uploaded_images/ref_grindvold_omsorgsbolig_daa4804b6f.jpg",
+      "/static/uploaded_images/ref_grindvold_omsorgsbolig_90bdf6e83b.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Grindvold omsorgsbolig.doc",
+        "file_path": "/static/project_attachments/2e255cc9d9fc4d9283a366a3da3cf61c_Grindvold_omsorgsbolig.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.778156"
+      },
+      {
+        "filename": "Grindvold omsorgsbolig.pdf",
+        "file_path": "/static/project_attachments/432c8a483e0b417692449e5b28b117f5_Grindvold_omsorgsbolig.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.778887"
+      }
+    ]
+  },
+  {
+    "name": "GYSTADMARKA AVFALLSSUGANLEGG",
+    "description": "Oppføring av ny terminalbygning for Gystadmarka avfallssuganlegg for Ullensaker kommune bestående av totalt ca. 400 m² bygg og tilhørende utomhusområde på ca. 2.500 m².\n\nProsjektet ble gjennomført i totalentreprise i perioden januar 2022 til november 2022, og overlevert til avtalt tid og med avtalt kvalitet.",
+    "type": "Industri og miljøbygg",
+    "location": "JESSHEIM",
+    "time_frame": "Januar 2022 – november 2022",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 400,
+    "area_unit": "BRA",
+    "contract_value_mnok": 26.3,
+    "certification": null,
+    "contact_person": "Irina Håkonsen",
+    "contact_email": "irina.hakonsen@ullensaker.kommune.no",
+    "contact_phone": "404 41 866",
+    "client": "Ullensaker kommune",
+    "role_description": "Totalentreprenør med ansvar for prosjektering og utførelse.",
+    "image_url": null,
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [],
+    "attachments": [
+      {
+        "filename": "Attest Gystadmarka avfallssuganlegg.pdf",
+        "file_path": "/static/project_attachments/1a371a9fd43c44c39ce4d4afcee1a7b8_Attest_Gystadmarka_avfallssuganlegg.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.790205"
+      }
+    ]
+  },
+  {
+    "name": "HAUGEKVARTALET",
+    "description": "Haugekvartalet består av tre nye bygg i sentrum av Kongsvinger. Til sammen rundt 9.000 m2 (BRA).\n\nTo av byggene er klargjort for kontorer/ administrasjon, mens det tredje bygget er oppført med 36 byleiligheter. Samtlige bygg er oppført med næringslokaler i første etasje.",
+    "type": "Bolig",
+    "location": "KONGSVINGER",
+    "time_frame": "2019 - 2021",
+    "relevance": "Til dels krevende grunnforhold, inkludert sikring av kjellerkonstruksjoner mot vanninntrengning og ivaretakelse av 200- års flom fra Glomma.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 9000,
+    "area_unit": "BRA",
+    "contract_value_mnok": 218.0,
+    "certification": null,
+    "contact_person": "Kjersti Wangen",
+    "contact_email": "kjersti@kbgruppen.no",
+    "contact_phone": "952 31 139",
+    "client": "KB Gruppen Eiendom",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_haugekvartalet_e00d3164d2.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Kompleks logistikk / leveransevinduer / just-in-time",
+      "Skjerpede nabohensyn (boliger, næring, klagerisiko)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_haugekvartalet_e00d3164d2.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Haugekvartalet.doc",
+        "file_path": "/static/project_attachments/5fb7e837166c41c18e753debe2390a52_Haugekvartalet.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:27.856624"
+      },
+      {
+        "filename": "Haugekvartalet.pdf",
+        "file_path": "/static/project_attachments/9bd1b87c55624aa1bee1af1f134b8ede_Haugekvartalet.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:27.857131"
+      }
+    ]
+  },
+  {
+    "name": "HELSEPARKEN ONSØYHEIMEN",
+    "description": "Kontrakten omfatter oppføring av nytt sykehjem og om-sorgssenter med tilhørende dagsenter, kafé, storkjøkken og fellesarealer for lokalsamfunnet på Gressvik i Fredrikstad.\n\nHelseparken har et areal på 12.000 kvm (BRA) / 14.550 kvm (BTA) fordelt på to bygningskropper med fem avdelinger og totalt 120 sengeplasser. Utomhus er det opparbeidet flotte utearealer og sansehager.",
+    "type": "Helse og omsorg",
+    "location": "FREDRIKSTAD",
+    "time_frame": "2021 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS / ØMF Østfold AS",
+    "area_m2": 26550,
+    "area_unit": "BTA",
+    "contract_value_mnok": 309.0,
+    "certification": null,
+    "contact_person": "Knut Ivar Håkensen, prosjektleder",
+    "contact_email": "knih@fredrikstad.kommune.no",
+    "contact_phone": "468 22 013",
+    "client": "Fredrikstad kommune",
+    "role_description": "Totalentreprenør for prosjektet, med alt ansvar for prosjekte-ring og utførelse, inkludert prøvedrift. Prosjektet er utført i fellesskap av ØMF Østfold og ØMF Asker Ringerike. Bygget er oppført med plasstøpt betong, prefabrikkerte elementer og ytterveggselementer med teglfa-sade, i tett samspill med rådgivere og underentreprenører.",
+    "image_url": "/static/uploaded_images/ref_ons_yheimen_dd693e8d95.jpg",
+    "tags": [
+      "Samspill",
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Arbeid i nærhet av pasient-/brukerområder (særlige driftskrav)",
+      "Omfattende samordning med sideentrepriser/mange grensesnitt",
+      "Kompleks betongutførelse (vanntett betong, store støper, herdekrav)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_ons_yheimen_dd693e8d95.jpg",
+      "/static/uploaded_images/ref_ons_yheimen_5076aeb589.jpg",
+      "/static/uploaded_images/ref_ons_yheimen_78bc4e1f86.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Onsøyheimen.doc",
+        "file_path": "/static/project_attachments/1678a6b65b714346af6d03d6d4dbb87e_Onsøyheimen.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.446324"
+      },
+      {
+        "filename": "Onsøyheimen.pdf",
+        "file_path": "/static/project_attachments/f979e8666a2741d583e813410beaf8b8_Onsøyheimen.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.446770"
+      }
+    ]
+  },
+  {
+    "name": "HOBERG SKOLE",
+    "description": "Utvidelse av Hoberg barneskole fra 2-parallell til 3-parallell skole. Dette prosjektet er byggetrinn 2 for kommunen. Ø.M. Fjeld har revet deler av skolen og bygd et nybygg med klasserom, SFO og aula. Nybygget går over to plan og er utført med bæresystem i stål, prefabrikkerte betong vegger og hulldekker. Yttervegger er levert som veggelementer.\n\nVidere bestod del to av prosjektet i rehabilitering av opprinnelig skolebygg fra 1976 med oppgradering til dagens standard. Her er bæresystem beholdt, men bygget er innvendig komplett rehabilitert med overflater og teknisk anlegg. I tillegg er taket etterisolert og tekket på nytt.\n\nBygget er oppført og rehabilitert iht. TEK17. Det er koblet til bergvarmepumpe og solcelleanlegg på tak. Bygget er ikke sprinklet.\n\nUtvendige arealer har gjennomgått omfattende oppgradering med amfi, lekeapparater, ballbinge, asfalt og plenarealer. Totalt er ca 19 000 m2 uteareal opparbeidet og oppgradert.\n\nBygget er oppført i risikoklasse 3, og brannklasse 1.",
+    "type": "Skole",
+    "location": "STANGE",
+    "time_frame": "2022-2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 5877,
+    "area_unit": "BTA",
+    "contract_value_mnok": 131.0,
+    "certification": null,
+    "contact_person": "Bjørn Lundstøeng",
+    "contact_email": "bjorn.lundstoeng@stange.kommune.no",
+    "contact_phone": "970 46 584",
+    "client": "Stange kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_hoberg_skole_c0ca96de74.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging",
+      "Solceller"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)",
+      "Kompleks faseplan/etapper med tidlig overlevering av delområder"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_hoberg_skole_c0ca96de74.jpg",
+      "/static/uploaded_images/ref_hoberg_skole_8636b65d0f.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Prosjektreferanse Hoberg skole.docx",
+        "file_path": "/static/project_attachments/239bd7c4cf8a4f93b96ef2bfe3bffd06_Prosjektreferanse_Hoberg_skole.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.143762"
+      }
+    ]
+  },
+  {
+    "name": "HRA - OMBYGGING HK",
+    "description": "HRAs hovedkontor i tilknytning til gjenvinningsstasjonen på Trollmyra i Jevnaker. Bygget er i hovedsak oppført omkring 1975, men deler av bygget har tilkommet på senere tidspunkt.\n\nGjennomført totalrenovering av administrasjonsbygget, som også inneholder garderober og lager. Totalrenoveringen omfattet i tillegg nytt tak, som ble hevet for å øke takhøyden i plan 2.\n\nArealet som ble bygget om var omkring 1000m². Som del av entreprisen ble det også levert midlertidige lokaler for byggeperioden.",
+    "type": "Kontor",
+    "location": "JEVNAKER",
+    "time_frame": "2018 - 2019",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS",
+    "area_m2": 1000,
+    "area_unit": "BRA",
+    "contract_value_mnok": 20.0,
+    "certification": null,
+    "contact_person": "Bjørn Grønås",
+    "contact_email": "bjorn.bronas@hra.no",
+    "contact_phone": "473 28 409",
+    "client": "Hadeland og Ringerike avfallsselskap",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_hra_ombygging_hk_27c2498aa1.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_hra_ombygging_hk_27c2498aa1.jpg",
+      "/static/uploaded_images/ref_hra_ombygging_hk_293e011a84.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "HRA - ombygging HK.doc",
+        "file_path": "/static/project_attachments/9a1f57b3a35247dba7b121976c6ed641_HRA_-_ombygging_HK.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.285832"
+      },
+      {
+        "filename": "HRA - ombygging HK.pdf",
+        "file_path": "/static/project_attachments/2d9f453cd5e141bfba8566ec6384ff20_HRA_-_ombygging_HK.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.286924"
+      }
+    ]
+  },
+  {
+    "name": "HVAM NORDRE – OLAVSGÅRD",
+    "description": "Oppføring av to frittstående nybygg på totalt ca. 13.750 m² BTA (fordelt på ca. 10.000 m² BTA og 3.750 m² BTA) med tilhørende utomhusarealer på Hvam Nordre ved Olavsgård i Lillestrøm.\n\nBygg 1 inneholder parkeringskjeller samt to plan med salgsarealer for biler, kontorer, vaskehall og klargjøringshall. Bygg 2 består av lakkeringsverksted, verksted for NAF og verksted for Hurtigruta Carglass med kontorarealer i plan 2.\n\nByggene ligger i byggegrensen til et 420 kVA luftstrekk fra Statnett med tilhørende krevende sikkerhets- og utførelsesregime, samt håndtering av forurensede masser i grunnen.",
+    "type": "Forretningsbygg",
+    "location": "LILLESTRØM",
+    "time_frame": "August 2018 – mars 2020",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "Ø.M. Fjeld AS",
+    "area_m2": 13750,
+    "area_unit": "BTA",
+    "contract_value_mnok": 160.0,
+    "certification": null,
+    "contact_person": "Bjørn Marius Ulimoen (OPAK AS)",
+    "contact_email": "bjorn.ulimoen@opak.no",
+    "contact_phone": "905 11 490",
+    "client": "Hvam Nordre AS c/o Rimfeldt Eiendom AS",
+    "role_description": "Totalentreprenør.",
+    "image_url": null,
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Forurensede masser / deponikrav / miljørisiko",
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)",
+      "Arbeid nær jernbane/trikk/høyspent – spesielle sikkerhetsregimer",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [],
+    "attachments": [
+      {
+        "filename": "Attest Hvam Nordre.pdf",
+        "file_path": "/static/project_attachments/2f3d17e67cfd48c88eecd70206977f51_Attest_Hvam_Nordre.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.298519"
+      }
+    ]
+  },
+  {
+    "name": "INNLANDET SCIENCE PARK (HØGSKOLEBYGGET BT 2)",
+    "description": "Nytt kontorog undervisningsbygg for Høgskolestiftelsen, samt utleie til blant annet Telenor. Kapasitet til rundt 200 kontorplasser. Til sammen 5.600 kvm fordelt på tre etasjer samt underetasje. Bygget i tilknytning til, og med samme fasadeuttrykk som, Høgskolebygget BT1. Oppført på en skrånende tomt. Omfattende grunnarbeider som blant annet innebar utførsel av rundt 10.000 kubikkmeter fjell. Plasstøpt underetasje, råbygg av hulldekker og stål, plassbygde vegger med en kombinasjon av glass og aluminium. Sertifiseres som BREEAM-NOR Very good.",
+    "type": "Kontor",
+    "location": "KONGSVINGER",
+    "time_frame": "2022 - 2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 5600,
+    "area_unit": "BTA",
+    "contract_value_mnok": 172.0,
+    "certification": "BREEAM-NOR Very Good",
+    "contact_person": "Amund Haukerud",
+    "contact_email": "ah@rimfeldteiendom.no",
+    "contact_phone": "911 82 071",
+    "client": "B2 Science Park",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_innlandet_science_park_k_b113c988bc.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "BREEAM-NOR Very Good"
+    ],
+    "structured_tag_names": [
+      "Forurensede masser / deponikrav / miljørisiko",
+      "Kompleks betongutførelse (vanntett betong, store støper, herdekrav)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_innlandet_science_park_k_b113c988bc.jpg",
+      "/static/uploaded_images/ref_innlandet_science_park_k_1912598562.jpg",
+      "/static/uploaded_images/ref_innlandet_science_park_k_a4d740d6c6.jpg",
+      "/static/uploaded_images/ref_innlandet_science_park_k_fdd017c3bd.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Innlandet Science Park - Kongsvinger.doc",
+        "file_path": "/static/project_attachments/3ffc979709a54f12891016ff390e1f42_Innlandet_Science_Park_-_Kongsvinger.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.361176"
+      },
+      {
+        "filename": "Innlandet Science Park - Kongsvinger.pdf",
+        "file_path": "/static/project_attachments/f00ba172e7f64bf0ad962bc4461c70b4_Innlandet_Science_Park_-_Kongsvinger.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.361788"
+      },
+      {
+        "filename": "Ferdigsertifikat BNNY-789F Høgskolebygget BT2 i Kongsvinger_ver 01.pdf",
+        "file_path": "/static/project_attachments/078d1ba5d1be4a2498e9479f56346a31_Ferdigsertifikat_BNNY-789F_Høgskolebygget_BT2_i_Kongsvinger_ver_01.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.370537"
+      }
+    ]
+  },
+  {
+    "name": "KLUBBEN",
+    "description": "Nytt administrasjonsog lagerbygg for virksomheten Klubben AS på Flisa i Åsnes kommune. Lager utført i sandwich med innslag av panelte felter. Kontordelen bygget med tre-stender yttervegger, og med innredningsarbeider av høy standard. Kontordelen utgjør 880 m2, mens lageret består av 3.800 m2. Utomhus arelaer på 8.900 m2.",
+    "type": "Næring",
+    "location": "ÅSNES",
+    "time_frame": "2022 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 4680,
+    "area_unit": "BRA",
+    "contract_value_mnok": 69.0,
+    "certification": null,
+    "contact_person": "Marit Stenersen",
+    "contact_email": null,
+    "contact_phone": "915 81 833",
+    "client": "Klubben AS",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_klubben_flisa_50dac977f1.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_klubben_flisa_50dac977f1.jpg",
+      "/static/uploaded_images/ref_klubben_flisa_17ba0bd5be.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Klubben.pdf",
+        "file_path": "/static/project_attachments/6fb2f30628284f619fd78306eee0ace5_Klubben.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.405497"
+      }
+    ]
+  },
+  {
+    "name": "KLØFTA BARNEHAGE",
+    "description": "Passivhus, åtte avdelinger fordelt på to etasjer over 1580 kvm, hvor bygget er klargjort for tredje etasje.\n\nBygget inneholder ulike fellesområder, kontorplasser for ansatte og allrom.\n\nOmfattende utomhusområde på 3.792 kvm.",
+    "type": "Barnehage",
+    "location": "ULLENSAKER",
+    "time_frame": "2021 - 2022",
+    "relevance": "Barnehage i totalentreprise. Passivhus.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 1580,
+    "area_unit": "BRA",
+    "contract_value_mnok": 60.0,
+    "certification": "Passivhus",
+    "contact_person": "Odd Arne Valberg",
+    "contact_email": "odd.arne.valberg@ullensaker.kommune.no",
+    "contact_phone": "920 80 197",
+    "client": "Ullensaker kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_kl_fta_barnehage_257fb687e0.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "Passivhus"
+    ],
+    "structured_tag_names": [
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_kl_fta_barnehage_257fb687e0.jpg",
+      "/static/uploaded_images/ref_kl_fta_barnehage_5444c92d06.jpg",
+      "/static/uploaded_images/ref_kl_fta_barnehage_8a83c5002f.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Kløfta barnehage.doc",
+        "file_path": "/static/project_attachments/f2d2f10a67f848e5a87161b3340f7594_Kløfta_barnehage.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.472743"
+      },
+      {
+        "filename": "Kløfta barnehage.pdf",
+        "file_path": "/static/project_attachments/b490ac206d304be0a12fb2d3fcac4073_Kløfta_barnehage.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.473551"
+      },
+      {
+        "filename": "Kløfta barnehage - Attest.pdf",
+        "file_path": "/static/project_attachments/3c72d4192129467bb36af33fd537565b_Kløfta_barnehage_-_Attest.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.473920"
+      }
+    ]
+  },
+  {
+    "name": "KOLSÅS KASERNE",
+    "description": "Kaserne med plass til 225 soldater. Utformet for å gi et lyst, trivelige bomiljø for soldatene.",
+    "type": "Offentlig",
+    "location": "BÆRUM",
+    "time_frame": "2019-2020",
+    "relevance": "",
+    "relevance_role": "",
+    "challenges": "",
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS",
+    "area_m2": 2800,
+    "area_unit": "BRA",
+    "contract_value_mnok": 70.0,
+    "certification": "",
+    "contact_person": "Jørn Wenger",
+    "contact_email": "jorn.Wenger@forsvarsbygg.no",
+    "contact_phone": "",
+    "client": "Forsvarsbygg",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_7618b7cad1e44ca091c373bb241dec52.jpeg",
+    "tags": [
+      "Offentlig",
+      "Kaserne"
+    ],
+    "structured_tag_names": [
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_7618b7cad1e44ca091c373bb241dec52.jpeg"
+    ],
+    "attachments": [
+      {
+        "filename": "Kolsås Kaserne.pdf",
+        "file_path": "/static/project_attachments/19e6882041ff43afa1ed1b025bdf9088_Kolsås_Kaserne.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.485776"
+      }
+    ]
+  },
+  {
+    "name": "KONGSVINGER UNGDOMSSKOLE (KUSK)",
+    "description": "Ny ungdomsskole og ny idrettshall, dimensjonert for 720 elever.\n\nBygget er totalt på 11.360 kvadratmeter, fordelt på to og tre etasjer.\n\nSkolen ble opprinnelig prosjektert som et stålog betongbygg, men underveis i prosessen ønsket byggherre å endre til en massivtrekonstruksjon.\n\nOmprosjekteringen ble gjennomført av partene i samspillsfasen, og i 2019 ble Kongsvinger Ungdomsskole nominert til Årets Bygg og Årets Trebyggeri.",
+    "type": "Skole",
+    "location": "KONGSVINGER",
+    "time_frame": "2017 - 2018",
+    "relevance": "Prosjektert og bygget etter BREEAM-NOR Very Good. Nytt skolebygg sammenføyd med eksisterende idrettshall, som også var i full drift under gjennomføringen av prosjektet.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise med samspill",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 11360,
+    "area_unit": "BRA",
+    "contract_value_mnok": 261.0,
+    "certification": null,
+    "contact_person": "Tordar Sætheråsen, KKE",
+    "contact_email": "tordar.saetherasen@kongsvinger.kommune.no",
+    "contact_phone": "900 16 966",
+    "client": "Kongsvinger kommune",
+    "role_description": "Totalentreprenør for prosjektet, med alt ansvar for prosjektering og utførelse, inkludert prøvedrift. Betongog tømrerarbeider utført med Ø.M. Fjelds egne fagarbeidere.",
+    "image_url": "/static/uploaded_images/ref_kongsvinger_ungdomsskole_b34b25d4ec.jpg",
+    "tags": [
+      "Samspill",
+      "Totalentreprise",
+      "Nybygg",
+      "Massivtre"
+    ],
+    "structured_tag_names": [
+      "Omfattende samordning med sideentrepriser/mange grensesnitt",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_kongsvinger_ungdomsskole_b34b25d4ec.jpg",
+      "/static/uploaded_images/ref_kongsvinger_ungdomsskole_21a889e52d.jpg",
+      "/static/uploaded_images/ref_kongsvinger_ungdomsskole_50663f13d4.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Kongsvinger Ungdomsskole.doc",
+        "file_path": "/static/project_attachments/392da396c1954a8bb1ca6a86861c197c_Kongsvinger_Ungdomsskole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.689362"
+      },
+      {
+        "filename": "Kongsvinger Ungdomsskole.pdf",
+        "file_path": "/static/project_attachments/37ac0568ebdf409d88ae2f8a956d8aef_Kongsvinger_Ungdomsskole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.689913"
+      }
+    ]
+  },
+  {
+    "name": "KONTRAKT NR. C02939 (GRADERT PROSJEKT)",
+    "description": "Gradert informasjon knyttet til kontraktnr. C02939.",
+    "type": "Offentlig",
+    "location": "ØSTLANDET",
+    "time_frame": "Gradert informasjon",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Nedre Romerike AS",
+    "area_m2": null,
+    "area_unit": "BRA",
+    "contract_value_mnok": null,
+    "certification": null,
+    "contact_person": null,
+    "contact_email": null,
+    "contact_phone": null,
+    "client": "Forsvarsbygg",
+    "role_description": null,
+    "image_url": null,
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [],
+    "attachments": [
+      {
+        "filename": "Kontrakt nr C02939.doc",
+        "file_path": "/static/project_attachments/57b2a37d9113400eb856770520348355_Kontrakt_nr_C02939.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.707734"
+      },
+      {
+        "filename": "Kontrakt nr C02939.pdf",
+        "file_path": "/static/project_attachments/1e2a7cf21acb4144a11e772135c58009_Kontrakt_nr_C02939.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.708055"
+      }
+    ]
+  },
+  {
+    "name": "KRØDSHERAD BRANNSTASJON",
+    "description": "Krødsherad brannstasjon på Noresund er et omfattende rehabiliteringsprosjekt der et tidligere dekklager er transformert til en moderne og funksjonell brannstasjon. Prosjektet omfattet hovedbygget fra 1985 samt et kaldtlager fra 1975, med en samlet flate på ca. 1 686 m². Den eksisterende betongkonstruksjonen er oppgradert med ny fallisolasjon og takmembran, og det er utført betydelige grunnarbeider innvendig der 650 m² betonggulv ble pigget opp for etablering av nytt bunnledningsnett og rørføringer til vaske- og vognhaller.\n\nInnvendig er det etablert en ny administrasjonsdel og garderobeanlegg over to etasjer, med fokus på operasjonell flyt og HMS. Dette inkluderer spesialiserte soner som vaskehall for utrykningskjøretøy, rengjøringssentral og slusesystemer mellom rene og urene soner. For å ivareta mannskapenes behov er bygget utstyrt med treningsrom, moderne kontorfasiliteter og kantine. Tekniske løsninger som barrierevaskemaskin for brannutstyr og avansert adgangskontroll underbygger byggets kritiske funksjon.\n\nDet tekniske anlegget er høyt spesifisert med en ny varmesentral basert på luft-til-vann-varmepumper, SD-anlegg og et automatisk nødstrømsaggregat som sikrer kontinuerlig drift av kritisk infrastruktur. Utomhus er det utført masseutskifting av 4 400 m² for å etablere treningsområder, parkering og nytt VA-anlegg med oljeutskiller. ",
+    "type": "Beredskapsbygg",
+    "location": "KRØDSHERAD",
+    "time_frame": "Januar 2025 – Januar 2026",
+    "relevance": "",
+    "relevance_role": "",
+    "challenges": "Prosjektet ble gjennomført som en totalentreprise over en ettårsperiode, med strenge krav til koordinering av komplekse tekniske installasjoner.",
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS",
+    "area_m2": 1523,
+    "area_unit": "BRA",
+    "contract_value_mnok": 50.0,
+    "certification": "",
+    "contact_person": "Bjørn Kristian Bråten",
+    "contact_email": "bjorn.kristian.braten@krodsherad.kommune.no",
+    "contact_phone": "959 18 881",
+    "client": "Krødsherad kommune",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_5c62a31c28184c2cb53837b481f7d95d.png",
+    "tags": [
+      "Spesialbygg",
+      "Offentlig"
+    ],
+    "structured_tag_names": [
+      "Støv-/renhetskrav (smitte, lab, produksjon, “rent bygg”)",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Riving/sanering (asbest, PCB, bly, muggsopp)",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_5c62a31c28184c2cb53837b481f7d95d.png",
+      "/static/uploaded_images/img_4c24418aa63646b4934a468acf6bd145.jpg",
+      "/static/uploaded_images/img_3cc198eb7cc24b66846e63db3fff10f3.png",
+      "/static/uploaded_images/img_2b16f0345fba4846b0c55ae911306f26.png"
+    ],
+    "attachments": [
+      {
+        "filename": "Referanseprosjekt Krødsherad brannstasjon, Noresund.docx",
+        "file_path": "/static/project_attachments/3d617840e08b41de88828fce4eeb0088_Referanseprosjekt_Krødsherad_brannstasjon,_Noresund.docx",
+        "file_type": "word",
+        "upload_date": "2026-01-12T12:07:09.489513"
+      },
+      {
+        "filename": "A23-201 Møbleringsplan 2. Etasje.pdf",
+        "file_path": "/static/project_attachments/261d1feb2fa34d2c95b2925db78e7435_A23-201_Møbleringsplan_2._Etasje.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-01-12T12:07:24.011166"
+      },
+      {
+        "filename": "A23-201 Møbleringsplan 2. Etasje.pdf",
+        "file_path": "/static/project_attachments/dd6b03b7c89e432e8dad32e06225345c_A23-201_Møbleringsplan_2._Etasje.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-01-12T12:07:27.066832"
+      },
+      {
+        "filename": "A40-101 Fasader (11).pdf",
+        "file_path": "/static/project_attachments/6c39957f69e14eb4b66eb04889e2023b_A40-101_Fasader_(11).pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-01-12T12:07:31.066873"
+      },
+      {
+        "filename": "KRØDSHERAD BRANNSTASJON.pdf",
+        "file_path": "/static/project_attachments/6cb3ae2f9faa40c99c58e04609015810_KRØDSHERAD_BRANNSTASJON.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.720654"
+      }
+    ]
+  },
+  {
+    "name": "KURLAND UNGDOMSKLUBB",
+    "description": "Ombygging og rehabilitering av lokaler til ny ungdomsklubb på Kurland for Lørenskog kommune (ca. 280 m² BRA).\n\nProsjektet ble gjennomført i totalentreprise med innvendig ombygging, tekniske oppgraderinger og tilpasning til ungdoms- og kulturaktiviteter.",
+    "type": "Offentlig",
+    "location": "LØRENSKOG",
+    "time_frame": "Juni 2022 – mai 2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 280,
+    "area_unit": "BRA",
+    "contract_value_mnok": 8.8,
+    "certification": null,
+    "contact_person": "Jostein Nicolaysen",
+    "contact_email": "jnc@lorenskog.kommune.no",
+    "contact_phone": "951 10 616",
+    "client": "Lørenskog kommune",
+    "role_description": "Totalentreprenør.",
+    "image_url": null,
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [],
+    "attachments": [
+      {
+        "filename": "Attest Kurland ungdomsklubb.pdf",
+        "file_path": "/static/project_attachments/2a0ff9c0986c4049abd94ccaee605519_Attest_Kurland_ungdomsklubb.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.725491"
+      }
+    ]
+  },
+  {
+    "name": "KVARTAL 17",
+    "description": "Leilighetsprosjekt bestående av to blokker i sju plan over felles garasjeanlegg.\n\nByggene inneholder 63 leiligheter av god standard med romslige balkonger og mye lysinnslipp. Mellom blokkene er det opparbeidet et urbant bytorg med flott beplantning.\n\nI tilknytning til prosjektet ble den fredede bensinstasjonen Fagstadløkken fra 1930-tallet totalrenovert, og er nå deler av prosjektet funksjoner for gjesteparkering, sykkelparkeringer, lager og smørebod",
+    "type": "Bolig",
+    "location": "LILLEHAMMER",
+    "time_frame": "2021 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Evensen & Evensen AS",
+    "area_m2": 9200,
+    "area_unit": "BRA",
+    "contract_value_mnok": 170.0,
+    "certification": null,
+    "contact_person": "Espen Reitehaug",
+    "contact_email": "esre@omfjeld.no",
+    "contact_phone": "415 01 239",
+    "client": "Storgata 162 AS",
+    "role_description": "Totalentreprenør med ansvar for all prosjektering.",
+    "image_url": "/static/uploaded_images/ref_kvartal_17_33fde113b0.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Kompleks logistikk / leveransevinduer / just-in-time",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_kvartal_17_33fde113b0.jpg",
+      "/static/uploaded_images/ref_kvartal_17_2829f3c369.jpg",
+      "/static/uploaded_images/ref_kvartal_17_a0f666e92d.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Kvartal 17.doc",
+        "file_path": "/static/project_attachments/5346fae84d184b21b64dabed62cb5ea0_Kvartal_17.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.813143"
+      },
+      {
+        "filename": "Kvartal 17.pdf",
+        "file_path": "/static/project_attachments/b8edd6c45832490fbbbc9d2036c1d6f6_Kvartal_17.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.814124"
+      }
+    ]
+  },
+  {
+    "name": "LANDBRUKSVEIEN 3",
+    "description": "Ombygging av gamle Lillehammer meieri til en møbelbutikk, med tilhørende to nye påbygg på til sammen 800 m2 for lager og showlokaler. Ny lokaler for Møbelringen med alt nytt teknisk som ventilasjon, toalettkjerner, personal rom mm... Byggets karakter er i varetatt med å materialer av høy kvalitet.",
+    "type": "Næring",
+    "location": "LILLEHAMMER",
+    "time_frame": "2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Evensen & Evensen AS",
+    "area_m2": 2600,
+    "area_unit": "BRA",
+    "contract_value_mnok": 32.0,
+    "certification": null,
+    "contact_person": "Kristian Kraabøl",
+    "contact_email": "esre@omfjeld.no",
+    "contact_phone": null,
+    "client": "Tema Eiendom",
+    "role_description": "Totalentreprenør med ansvar for all prosjektering og bygging.",
+    "image_url": "/static/uploaded_images/ref_landbruksveien_495830f8a6.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_landbruksveien_495830f8a6.jpg",
+      "/static/uploaded_images/ref_landbruksveien_01ef14dd6a.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Landbruksveien 3.pdf",
+        "file_path": "/static/project_attachments/2c327573029c472086baf8e8ec901d0d_Landbruksveien_3.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.855316"
+      }
+    ]
+  },
+  {
+    "name": "LEIRSUNDVEIEN OMSORGSBOLIGER",
+    "description": "Prosjektet inneholder 16 stk. omsorgsboliger med tilhørende administrasjonsbygg. Omsorgsboligene er bygget i tun fordelt på fem småhus med to leiligheter i hvert hus, og et leilighetsbygg som henger sammen med administrasjonsbygget. Alle bygg er på ett plan.",
+    "type": "Helse og omsorg",
+    "location": "LILLESTRØM",
+    "time_frame": "Juni 2021 – November 2022.",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "Ø.M. Fjeld AS",
+    "area_m2": 1300,
+    "area_unit": "BRA",
+    "contract_value_mnok": 58.1,
+    "certification": null,
+    "contact_person": "Maria Paulsen, Maria.Paulsen@lillestrom.kommune.no",
+    "contact_email": "maria.paulsen@lillestrom.kommune.no",
+    "contact_phone": "45873322",
+    "client": "Lillestrøm kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_leirsundveien_omsorgsbol_2dde9ad496.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Skjerpede nabohensyn (boliger, næring, klagerisiko)",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_leirsundveien_omsorgsbol_2dde9ad496.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Leirsundveien.pdf",
+        "file_path": "/static/project_attachments/55914d05a54d4813a72dba7fbe3ee67a_Leirsundveien.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.882447"
+      },
+      {
+        "filename": "Leirsundveien.docx",
+        "file_path": "/static/project_attachments/9b82cad543be4bb39764f8e9244a329e_Leirsundveien.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.882826"
+      },
+      {
+        "filename": "Attest Leirsundveien omsorgsboliger.pdf",
+        "file_path": "/static/project_attachments/2146b6d7472544938b014aaaddd9f164_Attest_Leirsundveien_omsorgsboliger.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.883232"
+      }
+    ]
+  },
+  {
+    "name": "LILLEHAMMER VANNVERK",
+    "description": "Nytt vannverk for Lillehammer kommune til produksjon av drikkevann med kapasitet opptil 400 liter pr/s. Prosjektet omfatter også verksted og administrasjonsfløy.\n\nBygget er utført med åtte plasstøpte vannbasseng, betongkonstruksjoner, limtrebæring og massivtre. Utvendig er bygget utført med varmebehandlet furu og båndtekking.\n\nI tillegg ble fem eksterne pumpehus oppgradert med vanntette betongkonstruksjoner og massivtre (3.500 m3 betong og 2.800 m3 massivtre).",
+    "type": "Næring",
+    "location": "LILLEHAMMER",
+    "time_frame": "2019 - 2021",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Utførelsesentreprise",
+    "performed_by": "ØMF Evensen & Evensen AS",
+    "area_m2": 3800,
+    "area_unit": "BRA",
+    "contract_value_mnok": 121.0,
+    "certification": null,
+    "contact_person": "Lars Philip Olaussen",
+    "contact_email": "lars.philip.olaussen@lillehammer.kommune.no",
+    "contact_phone": "480 26 214",
+    "client": "Lillehammer kommune",
+    "role_description": "Generalentreprenør med ansvar for byggetekniske fag og ITB. Ansvarlig for fremdrift og koordinering med sideentreprenør på prosessanlegget",
+    "image_url": "/static/uploaded_images/ref_lillehammer_vannverk_d087cb7aa1.jpg",
+    "tags": [
+      "Nybygg",
+      "Massivtre"
+    ],
+    "structured_tag_names": [
+      "Støv-/renhetskrav (smitte, lab, produksjon, “rent bygg”)",
+      "Høyt grunnvann / vanninntrengning / spunt og tetting",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Kompleks betongutførelse (vanntett betong, store støper, herdekrav)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_lillehammer_vannverk_d087cb7aa1.jpg",
+      "/static/uploaded_images/ref_lillehammer_vannverk_98d35be33e.jpg",
+      "/static/uploaded_images/ref_lillehammer_vannverk_1373f0fdd4.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Lillehammer vannverk.doc",
+        "file_path": "/static/project_attachments/c342c7f6a9b04b8194c06ec8bca7f4c9_Lillehammer_vannverk.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:28.956528"
+      },
+      {
+        "filename": "Lillehammer vannverk.pdf",
+        "file_path": "/static/project_attachments/522adb7634f64a22bf88cc8cafcb9888_Lillehammer_vannverk.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:28.957066"
+      }
+    ]
+  },
+  {
+    "name": "LØRENSKOG RÅDHUS – OMBYGGING OG REHABILITERING",
+    "description": "Rehabilitering for Lørenskog Kommune bestående av oppussing, omgjøring og rehabilitering av Lørenskog rådhus. Arbeidene har bestått av total rens av lokalene, med oppbygging av nye kontorlokaler og ny infrastruktur. Det er etablert nytt ventilasjonsrom i 6 etg, nytt trimrom i kjelleren samt som ekstrabestilling, oppført kantine med sitteplasser for 250 personer. All teknisk installasjon er byttet og oppgradert. Arbeidene er gjennomført mens det har vært drift og ansatte på jobb i 2 etasje, samt andre deler av bygningsmassen som ikke ble omgjort i denne omgangen.",
+    "type": "Kontor",
+    "location": "LØRENSKOG",
+    "time_frame": "2022 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 2500,
+    "area_unit": "BRA",
+    "contract_value_mnok": 50.0,
+    "certification": null,
+    "contact_person": "Vegard Gulbrandsen",
+    "contact_email": "veggul@lorenskog.kommune.no",
+    "contact_phone": "90 65 94 65",
+    "client": "Lørenskog kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_l_renskog_r_dhus_4f77ac37b0.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Bygging i institusjon i full drift (sykehus/skole/flyplass)",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_l_renskog_r_dhus_4f77ac37b0.jpg",
+      "/static/uploaded_images/ref_l_renskog_r_dhus_c6815dc5d8.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Lørenskog Rådhus.pdf",
+        "file_path": "/static/project_attachments/351bf29427104184b97ba60c17c57b79_Lørenskog_Rådhus.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.001549"
+      },
+      {
+        "filename": "Lørenskog Rådhus rehabilitering attest fra BH 2022.docx",
+        "file_path": "/static/project_attachments/354317fa251b438bba94719101183f93_Lørenskog_Rådhus_rehabilitering_attest_fra_BH_2022.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.002109"
+      },
+      {
+        "filename": "Løremnskog rådhus rehabilitering referanseprosjekt 2023.docx",
+        "file_path": "/static/project_attachments/c7ff5ed93f6442d9b8f2f09dd37abe4f_Løremnskog_rådhus_rehabilitering_referanseprosjekt_2023.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.004699"
+      }
+    ]
+  },
+  {
+    "name": "LØVENSKIOLD TERRASSE",
+    "description": "Løvenskiold Terrasse på Kongsvinger består av 58 leiligheter fordelt på tre blokker over parkeringskjeller.\n\nOppført i et skrånende terreng i etablert boligområde. Spuntet og naglet til grunnen. Bunnplaten fungerer som fundament, og det er støpt kraftig vegg, dimensjonert for å tåle jordtrykket, i bakkant av kjelleren. Stål, huldekker og tradisjonelle klimavegger med trekledning.\n\nEgenregiprosjekt i samarbeid med Ø.M. Fjeld Utvikling som byggherre.",
+    "type": "Bolig",
+    "location": "KONGSVINGER",
+    "time_frame": "2019 - 2021",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 7530,
+    "area_unit": "BTA",
+    "contract_value_mnok": 145.0,
+    "certification": null,
+    "contact_person": "Tine Rognlien",
+    "contact_email": "tiro@omfjeld.no",
+    "contact_phone": "901 11 340",
+    "client": "Ø.M. Fjeld Utvikling",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_l_venskiold_terrasse_38b6d965d3.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Høyt grunnvann / vanninntrengning / spunt og tetting",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_l_venskiold_terrasse_38b6d965d3.jpg",
+      "/static/uploaded_images/ref_l_venskiold_terrasse_e185d0422f.jpg",
+      "/static/uploaded_images/ref_l_venskiold_terrasse_e37b4f819b.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Løvenskiold terrasse.doc",
+        "file_path": "/static/project_attachments/c55e93bfbfa04a8ab4c82fba478ebe2d_Løvenskiold_terrasse.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.081730"
+      },
+      {
+        "filename": "Løvenskiold terrasse.pdf",
+        "file_path": "/static/project_attachments/439df9eddd964a3d93ff162099e1303d_Løvenskiold_terrasse.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.082812"
+      }
+    ]
+  },
+  {
+    "name": "MALMSKRIVERVEIEN 16",
+    "description": "Privat videregående skole i Sandvika sentrum, 8 etasjer over bakkenivå, 2 under, totalt 2750 kvm. Deler av parkeringskjelleren har blitt revet, og det har blitt etablert nye tekniske rom under bakken i arealet. Deler av parkeringskjelleren var i drift under hele byggeperioden. På taket er det bygd et solcelleanlegg. Bygget er også koblet til fjernvarmeog fjernkjølingsanlegg, tildelt energimerke A og prosjektet oppnådde BREEAM Excellent sertifisering. Bærekonstruksjonene i bygget er i stål og hulldekker. Ytterveggene er av tradisjonelt treverk, og innvendige er det brukt systemvegger. Det er også brukt mye glass og vinduer, som gir en åpen romfølelse og mye dagslys. Det har vært kort byggetid og en trang tomt, så logistikk og riggplass har vært en utfordring. Vi har bygd vegg i vegg med eksisterende bebyggelse og rett ved siden av togstasjonen. Arbeidene har derfor krevd mye planlegging. Det er tatt store hensyn til trafikk, naboer og forbipasserende. Prosjektet var innenfor det såkalte 30-metersbeltet til jernbanen.",
+    "type": "Kontor",
+    "location": "BÆRUM",
+    "time_frame": "2023 - 2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS",
+    "area_m2": 2750,
+    "area_unit": "BRA",
+    "contract_value_mnok": 110.0,
+    "certification": "BREEAM-NOR Excellent",
+    "contact_person": "Nina Eriksen",
+    "contact_email": "ner@entra.no",
+    "contact_phone": "976 02 247",
+    "client": "Entra AS",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_malmskriverveien_16_entr_f79d7602d1.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "BREEAM-NOR Excellent",
+      "Solceller"
+    ],
+    "structured_tag_names": [
+      "Trang byggetomt / lite riggareal",
+      "Trafikkavvikling / arbeidsvarsling / påvirkning på offentlig vei",
+      "Bygging i institusjon i full drift (sykehus/skole/flyplass)",
+      "Skjerpede nabohensyn (boliger, næring, klagerisiko)",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_malmskriverveien_16_entr_f79d7602d1.jpg",
+      "/static/uploaded_images/ref_malmskriverveien_16_entr_d0a89dd6ac.jpg",
+      "/static/uploaded_images/ref_malmskriverveien_16_entr_b0cd642916.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Malmskriverveien 16.doc",
+        "file_path": "/static/project_attachments/9c3b59d377484f8d8344f85f77ecdeb9_Malmskriverveien_16.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.143636"
+      },
+      {
+        "filename": "Malmskriverveien 16.pdf",
+        "file_path": "/static/project_attachments/3d4730d8b3ea46d983b2264b832fb75c_Malmskriverveien_16.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.147754"
+      }
+    ]
+  },
+  {
+    "name": "NANNESTAD BOKOLLEKTIV FOR PERSONER MED DEMENS",
+    "description": "Nannestad bokollektiv for personer med demens Romerike- Kongsvinger Nannestad bokollektiv for personer med demens er et bokollektiv i tilknytning til Nannestad sykehjem med 16 boenheter. Bygget har to hovedplan med åtte boenheter i hver etasje, samt kjeller under deler av bygget med boder ot tekniske rom. Byggets planløsning er tilpasset for demente iht. Husbankens veileder, og har blant annet mulighet for å «vandre i runder» og døgnrytmebelysning. Boenhetene er plassert i grupper på fire, tilknyttet felles kjøkken og oppholdsareal. Bygget er tilrettelagt for velferdsteknologi. Boligenes uteanlegg er tilknyttet eksisterende sansehage, og har i tillegg egne gårdshager der muligheten for å «vandre i runder» videreføres.",
+    "type": "Helse og omsorg",
+    "location": "NANNESTAD",
+    "time_frame": "Juni 2022 – Februar 2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "Ø.M. Fjeld AS",
+    "area_m2": 1615,
+    "area_unit": "BTA",
+    "contract_value_mnok": 68.0,
+    "certification": null,
+    "contact_person": "Byggherrens representant: Svendby Bygg Consult",
+    "contact_email": null,
+    "contact_phone": null,
+    "client": "Nannestad kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_nannestad_bokollektiv_fo_1eacbfdae0.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Trafikkavvikling / arbeidsvarsling / påvirkning på offentlig vei",
+      "Arbeid i nærhet av pasient-/brukerområder (særlige driftskrav)",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_nannestad_bokollektiv_fo_1eacbfdae0.jpg",
+      "/static/uploaded_images/ref_nannestad_bokollektiv_fo_6515a3a3f8.jpg",
+      "/static/uploaded_images/ref_nannestad_bokollektiv_fo_d68fd1348f.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Omsorgsbolig for demente.pdf",
+        "file_path": "/static/project_attachments/bc64b2fd5419479b825d2e07a50be689_Omsorgsbolig_for_demente.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.190954"
+      },
+      {
+        "filename": "Omsorgsbolig for demente.docx",
+        "file_path": "/static/project_attachments/9b9eed2f952a4111be98ea34c7ee21b0_Omsorgsbolig_for_demente.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.191503"
+      }
+    ]
+  },
+  {
+    "name": "NORDRE TANGEN GÅRD",
+    "description": "Total ombygging av eksisterende låve med knutepunkt i drift for omfattende teknisk anlegg på stort gårdstun BRA 1.310 m2.\n\nI tillegg er det bygget nytt fjøs med tilhørende funksjoner, BRA 1050 m2.\n\nHøy standard med avanserte tekniske anlegg.",
+    "type": "Spesialbygg",
+    "location": "OSLO",
+    "time_frame": "2022 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Wito AS",
+    "area_m2": 2360,
+    "area_unit": "BRA",
+    "contract_value_mnok": 72.0,
+    "certification": null,
+    "contact_person": "Ole Melhus",
+    "contact_email": null,
+    "contact_phone": "901 00 143",
+    "client": "Nordre Tangen gård",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_nordre_tangen_g_rd_b11121e6ae.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_nordre_tangen_g_rd_b11121e6ae.jpg",
+      "/static/uploaded_images/ref_nordre_tangen_g_rd_9cf4270a5e.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Nordre Tangen gård.doc",
+        "file_path": "/static/project_attachments/9862e8e6d6034e079ef65d2de4e13d05_Nordre_Tangen_gård.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.355395"
+      },
+      {
+        "filename": "Nordre Tangen gård.pdf",
+        "file_path": "/static/project_attachments/f9efce718e5d48afa27f9f8b18d67161_Nordre_Tangen_gård.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.355832"
+      }
+    ]
+  },
+  {
+    "name": "NYE LILLEMOEN SKOLE",
+    "description": "Nye Lillemoen skole består av 1.260 m2 nybygg i to etasjer, samt rundt 850 m2 rehabilitering av eksisterende bygningsmasse. Nybygget er bygget i massivtre (passivhus). Nybygget ble oppført parallelt med full drift av skolen. Dette medførte strenge krav rundt planlegging, gjennomføring og drift med hensyn til sikkerhet, helse og arbeidsmiljø. Under hele byggeprosessen var det fokus på enkelhet, rasjonell og rask byggeproduksjon og solide løsninger.",
+    "type": "Skole",
+    "location": "ELVERUM",
+    "time_frame": "2017 - 2018",
+    "relevance": "Undervisningsbygg og passivhus.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 1260,
+    "area_unit": "BRA",
+    "contract_value_mnok": 50.0,
+    "certification": "Passivhus",
+    "contact_person": "Jens Yngve Mathisen",
+    "contact_email": "jens.yngve.mathisen@elverum.kommune.no",
+    "contact_phone": "911 20 090",
+    "client": "Elverum kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_nye_lillemoen_skole_173e2a5ac0.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging",
+      "Massivtre",
+      "Passivhus"
+    ],
+    "structured_tag_names": [
+      "Bygging i institusjon i full drift (sykehus/skole/flyplass)",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_nye_lillemoen_skole_173e2a5ac0.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Nye Lillemoen skole.doc",
+        "file_path": "/static/project_attachments/277a711ba7ce4fd79af713ad77a4ae16_Nye_Lillemoen_skole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.424828"
+      },
+      {
+        "filename": "Nye Lillemoen skole.pdf",
+        "file_path": "/static/project_attachments/7ccd9a752abf4bd0949285849164cc6e_Nye_Lillemoen_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.425383"
+      }
+    ]
+  },
+  {
+    "name": "OMBYGGING CC STRANDTORGET",
+    "description": "Rehabilitering av eksisterende avløpsstasjoner PK3 og PK4 for Lillehammer Kommune. Bygget om deler av CC Strantorget kjøpesenter. Det var en trelastforenting med varme lokaler og kaldtlager. Dette ble revet og bygget en varm boks på gammelt kaldtlager. Boder for butikker er utvidet med en etasje. På eksisterende butikklokaler ble det pigget ut gulv, boret og gyst med ischebekk stagg for så å støpe ut ett selvbærende dekke på grunn av usikre grunnforhold. Oppgradering av utvendige fasader. Oppgradering av vinduer, dører og vegger innvendig til å tilfredstille høyere sikkerhetskrav. Ombygging av varemottak og søppelhåndtering for hele senteret. Alt dette ble håndtert med et senter i full drift..",
+    "type": "Forretningsbygg",
+    "location": "LILLEHAMMER",
+    "time_frame": "2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Evensen & Evensen AS",
+    "area_m2": 3500,
+    "area_unit": "BRA",
+    "contract_value_mnok": 38.0,
+    "certification": null,
+    "contact_person": "Morten Rødby",
+    "contact_email": "morten.rodby@scalaeiendom.no",
+    "contact_phone": "909 76 881",
+    "client": "Scala Eiendom",
+    "role_description": "Totalentreprenør.",
+    "image_url": "/static/uploaded_images/ref_strandtorget_ombygging_x_69a41536f7.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Bygging i institusjon i full drift (sykehus/skole/flyplass)",
+      "Krevende grunnforhold (løsmasser, kvikkleire, setninger)",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Riving/sanering (asbest, PCB, bly, muggsopp)",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Samtidig drift med publikum – krav til fysisk sikring/sonedeling"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_strandtorget_ombygging_x_69a41536f7.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Strandtorget Ombygging XXL og sport 1.doc.pdf",
+        "file_path": "/static/project_attachments/2ae6f3ebf9d34c3aa2cbfce469e239ea_Strandtorget_Ombygging_XXL_og_sport_1.doc.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.386541"
+      }
+    ]
+  },
+  {
+    "name": "ORBIT ARENA",
+    "description": "Nybygg av kombinasjonsbygg med kontorer, produksjonslokaler, lager og utomhusarbeider i Industrivegen 18 på Jessheim for vekst- og arbeidsinkluderingsbedriften OrbitArena AS.\n\nKontraktsarbeidene omfattet riving av eksisterende bygningsmasse, håndtering av forurensede masser i grunnen og oppføring av nytt bygg på 2.179 m² BTA i totalentreprise.",
+    "type": "Næring",
+    "location": "JESSHEIM",
+    "time_frame": "Juni 2019 – september 2020",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 2179,
+    "area_unit": "BTA",
+    "contract_value_mnok": 103.6,
+    "certification": null,
+    "contact_person": "Hanne Ulsletten",
+    "contact_email": "hu@orbitarena.no",
+    "contact_phone": "905 92 664",
+    "client": "OrbitArena AS",
+    "role_description": "Totalentreprenør (NS 8407).",
+    "image_url": null,
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Forurensede masser / deponikrav / miljørisiko",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Riving/sanering (asbest, PCB, bly, muggsopp)"
+    ],
+    "images": [],
+    "attachments": [
+      {
+        "filename": "Attest OrbitArena.pdf",
+        "file_path": "/static/project_attachments/072f4f7e901c410ea0266b9788c26de9_Attest_OrbitArena.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.456851"
+      }
+    ]
+  },
+  {
+    "name": "OSL 21 DHAS (DIGIPLEX DATASENTER)",
+    "description": "Bygging av datalagringssenter. Komplett byggentreprise med noe tekniske arbeider samt omfattende utvendig infrastruktur og utomhus. Bygget er oppført i stål og hulldekker. Isolert og tekket TRP tak med Sandwich-elementer i fasade for plan 1. Hele fasaden i plan 2 er bestående av rister for luft til kjølemaskiner. Plan 2 er konstruert for 32 kjølemaskiner som hver veier ca 8 tonn. Utvendig infrastruktur består av omfattende VA anlegg, høyspent- og lavspentgrøfter samt føringsveier for fiberkabel av multikanaler og trekkekummer. Utomhus anlegg med veier, plasser, grønt og sikkerhetsgjerder",
+    "type": "Næring",
+    "location": "INDRE ØSTFOLD",
+    "time_frame": "2019 - 2020",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Østfold AS",
+    "area_m2": null,
+    "area_unit": "BTA",
+    "contract_value_mnok": 160.0,
+    "certification": null,
+    "contact_person": "Paul Dracea",
+    "contact_email": "pdracea@hazmissioncritical.com",
+    "contact_phone": "+44 7508 796 103",
+    "client": "Digiplex Norway AS",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_osl_21_dhas_85baba55f2.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)",
+      "Strenge funksjonstester/idriftssettelse (FAT/SAT, prøvedrift)",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Arbeid nær jernbane/trikk/høyspent – spesielle sikkerhetsregimer",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_osl_21_dhas_85baba55f2.jpg",
+      "/static/uploaded_images/ref_osl_21_dhas_5e0ad090d9.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "OSL 21 DHAS.docx",
+        "file_path": "/static/project_attachments/ad77109e15664a23899ed9bbb7df3806_OSL_21_DHAS.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.573977"
+      },
+      {
+        "filename": "OSL 21 DHAS (Digiplex).pdf",
+        "file_path": "/static/project_attachments/5dc52806cc314c42b9f4ffa75515bc74_OSL_21_DHAS_Digiplex_.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.574560"
+      }
+    ]
+  },
+  {
+    "name": "OSL UNSØ (RÅBYGG / TETT BYGG)",
+    "description": "Oslo Lufthavn - Non Schengen-utvidelse.\nKontrakten omfatter bygging av bærekonstruksjonen over kjelleren, fasader og taktekkingen for terminalutvidelsen, herunder også sammenkobling og tilknytning til eksisterende bygg. Fotavtrykk på 5 700 kvm og BTA ca 29 800 kvm.  \nEntreprisen har omfattende fysiske grensesnitt mot eksis-terende bygg, kjeller og faste passasjerbroer, både bygnings- og systemmessig. I tillegg er det organisatoriske grensesnitt mot Avinors rammeavtaleleverandører. ",
+    "type": "Spesialbygg",
+    "location": "GARDERMOEN",
+    "time_frame": "2019 - 2021",
+    "relevance": "Bygging innenfor sikkerhetskontrollert område (CSRA) på flyplassen, tett på flyplassens operative drift.",
+    "relevance_role": "",
+    "challenges": "",
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 29800,
+    "area_unit": "BTA",
+    "contract_value_mnok": 285.0,
+    "certification": "",
+    "contact_person": "Bjarte Nesse",
+    "contact_email": "bjarte.nesse@avinor.no",
+    "contact_phone": "995 04 545",
+    "client": "Avinor",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_10902a95a1c64d58b46a1390c20010c4.jpg",
+    "tags": [
+      "Spesialbygg"
+    ],
+    "structured_tag_names": [
+      "Kompleks logistikk / leveransevinduer / just-in-time",
+      "Bygging i institusjon i full drift (sykehus/skole/flyplass)",
+      "Strenge støykrav / nattarbeid / arbeidstidsrestriksjoner"
+    ],
+    "images": [
+      "/static/uploaded_images/img_10902a95a1c64d58b46a1390c20010c4.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "OSL UNSØ.doc",
+        "file_path": "/static/project_attachments/8f6220c2c8fc480aa315b0bc262a2c10_OSL_UNSØ.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.586642"
+      },
+      {
+        "filename": "OSL UNSØ.pdf",
+        "file_path": "/static/project_attachments/e3d2d665c2714d66b62a87420a40d58c_OSL_UNSØ.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.587646"
+      },
+      {
+        "filename": "Attest UNSØ Råbygg tett bygg.pdf",
+        "file_path": "/static/project_attachments/a3333c4db0da411e8882fb29e6a349b8_Attest_UNSØ_Råbygg_tett_bygg.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.588035"
+      }
+    ]
+  },
+  {
+    "name": "OSLO FINERFABRIKK",
+    "description": "Prosjektet består av en lagerhall med klimatisert lager, mesanin samt en kontordel over to plan. Bygget er plassert i umiddelbar nærhet til høyspent luftstrekk, og det ble boret energibrønner og etablert sprinklerbasseng for brannvann.",
+    "type": "Næring",
+    "location": "ROMERIKE",
+    "time_frame": "2020 - 2022",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 10600,
+    "area_unit": "BTA",
+    "contract_value_mnok": 120.0,
+    "certification": null,
+    "contact_person": "Henriette Bohman Lillebekk",
+    "contact_email": "henriette@oslofiner.no",
+    "contact_phone": "990 49 495",
+    "client": "Oslo Finerfabrikk AS",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_oslo_finerfabrikk_1f037c97d9.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)",
+      "Arbeid nær jernbane/trikk/høyspent – spesielle sikkerhetsregimer"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_oslo_finerfabrikk_1f037c97d9.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Oslo Finerfabrikk.pdf",
+        "file_path": "/static/project_attachments/cef201a6e85e4a568862d205057911b5_Oslo_Finerfabrikk.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.607291"
+      },
+      {
+        "filename": "Oslo Finerfabrikk.docx",
+        "file_path": "/static/project_attachments/3c4fb5d1c40146b996da151ffb05ffad_Oslo_Finerfabrikk.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.607677"
+      },
+      {
+        "filename": "Attest Oslo Finerfabtrikk.pdf",
+        "file_path": "/static/project_attachments/8986eefffb424a0a80ae97082d5a5c82_Attest_Oslo_Finerfabtrikk.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.608019"
+      }
+    ]
+  },
+  {
+    "name": "PELLESTOVA – OPPGRADERING OG NYBYGG",
+    "description": "Arbeidene ved Pellestova på Hafjell omfatter både oppgradering av eksisterende hotelldel (ca. 2.050 m²), en helt ny etasje bestående av 16 hotellrom og et nybygg med restaurant og eget slakteri. I tillegg oppføres to nye leilighetsbygg med til sammen 16 leiligheter (nybygg totalt ca. 7.300 m²).\n\nByggingen har foregått parallelt med etablering av brønnpark med 34 energibrønner, nye overvannsledninger og fjernvarmegrøfter mellom hotellbygg og nytt varmeanlegg.",
+    "type": "Hotell",
+    "location": "HAFJELL",
+    "time_frame": "2023 – d.d.",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Evensen & Evensen AS",
+    "area_m2": 9350,
+    "area_unit": "BRA",
+    "contract_value_mnok": 270.0,
+    "certification": null,
+    "contact_person": "Kjetil Tofthagen",
+    "contact_email": null,
+    "contact_phone": "414 44 615",
+    "client": "Gjelsten Holding",
+    "role_description": "Totalentreprenør.",
+    "image_url": "/static/uploaded_images/ref_pellestova_b146a7af50.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_pellestova_b146a7af50.jpg",
+      "/static/uploaded_images/ref_pellestova_9b4a5a12e5.jpg",
+      "/static/uploaded_images/ref_pellestova_805fa7cd52.jpg",
+      "/static/uploaded_images/ref_pellestova_c69800fb0c.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "PELLESTOVA.pdf",
+        "file_path": "/static/project_attachments/d2071e20e9d648feb8ec2a8d0be2ac86_PELLESTOVA.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.632810"
+      }
+    ]
+  },
+  {
+    "name": "PRINSDAL SKOLE",
+    "description": "Bygget er totalt på 1.350 kvadratmeter fordelt på tre etasjer, og er utelukkende bygget i tre. Påbygget er i tillegg et passivhus og er bygget etter kravene i Tek10. Utbyggingen er utført som en fossilfri byggeplass.",
+    "type": "Skole",
+    "location": "OSLO",
+    "time_frame": "2018 - 2019",
+    "relevance": "Undervisningsbygg. Størrelse, omfang og passivhus.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Generalentreprise",
+    "performed_by": "ØMF Østfold AS",
+    "area_m2": 1350,
+    "area_unit": "BRA",
+    "contract_value_mnok": 52.0,
+    "certification": "Passivhus",
+    "contact_person": "Anette Dahl",
+    "contact_email": "anette.dahl@ubf.oslo.kommune.no",
+    "contact_phone": "91 58 01 04",
+    "client": "Undervisningsbygg Oslo KF",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_prinsdal_skole_1176b42ff3.jpg",
+    "tags": [
+      "Generalentreprise",
+      "Nybygg",
+      "Passivhus"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_prinsdal_skole_1176b42ff3.jpg",
+      "/static/uploaded_images/ref_prinsdal_skole_bc2daddfd8.jpg",
+      "/static/uploaded_images/ref_prinsdal_skole_9cf7653445.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Prinsdal skole.doc",
+        "file_path": "/static/project_attachments/3420f088862e4aba95a4d036898acd34_Prinsdal_skole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.696632"
+      },
+      {
+        "filename": "Prinsdal skole.pdf",
+        "file_path": "/static/project_attachments/809981a3de624fae9acc8d733b7b02b2_Prinsdal_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.697182"
+      }
+    ]
+  },
+  {
+    "name": "RENA LEIR",
+    "description": "Nytt befalskvarter bestående av 76 leiligheter, fordelt på plan 1 og plan 2, med lagerboder og teknisk rom på loft (plan 3). Alle leiligheter med eget bad. Felles vaskerom i plan 2.\n\nOppført med grunn fundamentering, plate på mark. Prefabrikkerte betongelementer som leilighetskillevegger og i etasjeskiller. Yttervegger og tak som prefabrikkerte elementer i tre, bæring av tak i tre.\n\nTilknyttet leirens fjernvarmeanlegg, installert solcelleanlegg på tak.",
+    "type": "Bolig",
+    "location": "RENA",
+    "time_frame": "2023 - 2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 3750,
+    "area_unit": "BRA",
+    "contract_value_mnok": 75.0,
+    "certification": null,
+    "contact_person": "Atle Maurud",
+    "contact_email": "atle.maurud@forsvarsbygg.no",
+    "contact_phone": "991 24 032",
+    "client": "Forsvarsbygg",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_rena_leir_befalsforlegni_77e75d5a21.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "Solceller"
+    ],
+    "structured_tag_names": [
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_rena_leir_befalsforlegni_77e75d5a21.jpg",
+      "/static/uploaded_images/ref_rena_leir_befalsforlegni_af02bb60b8.jpg",
+      "/static/uploaded_images/ref_rena_leir_befalsforlegni_9beda2e92a.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Rena Leir.doc",
+        "file_path": "/static/project_attachments/6100aa12aa564ffa8beaea2cc244b3c7_Rena_Leir.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.784157"
+      },
+      {
+        "filename": "Rena Leir.pdf",
+        "file_path": "/static/project_attachments/85e42be582ec4127906f6e6c7bf58ad4_Rena_Leir.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.784800"
+      }
+    ]
+  },
+  {
+    "name": "RIDABU BARNEHAGE",
+    "description": "6-avdelings barnehage for Hamar kommune. Prosjektet er kommunens første prosjekt som tilfredsstiller plusshuskrav iht. Futurebuild plusshuskriterie V2.0. \n\nBarnehagen er oppført i massivtre og med utstrakt bruk av synlig treverk både utvendig og innvendig. Som utvendig kledning er det benyttet Superwood.\n\nDet er integrerte solcellepaneler i både vegg og på tak i tillegg til brønnpark med vann-vann varmepumpe som oppvarming i alle gulv i barnehagen.\n\nUtvendige arealer er opparbeidet med bl.a. lekeapparater, treplattinger og plen. \n\nBygget er oppført i risikoklasse 3 og brannklasse 1.",
+    "type": "Barnehage",
+    "location": "HAMAR",
+    "time_frame": "2024-2025",
+    "relevance": "Offentlig massivtrebygg, krevende logistikk rundt byggeplass da et omfattende infrastrukturprosjekt pågikk parallelt.\\nMeget kort fremdrift krevde god planlegging fra hele prosjektgruppa.\\n",
+    "relevance_role": "",
+    "challenges": "",
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 1990,
+    "area_unit": "BRA",
+    "contract_value_mnok": 97.1,
+    "certification": "FutureBuilt / Plusshus",
+    "contact_person": "Rune Sandvoll",
+    "contact_email": "rune.sandvoll@hamar.kommune.no",
+    "contact_phone": "911 28 565",
+    "client": "Hamar kommune",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_2d134e1900654f30a66cf61b449b0807.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "Massivtre",
+      "FutureBuilt / Plusshus",
+      "Solceller"
+    ],
+    "structured_tag_names": [
+      "Skjerpede nabohensyn (boliger, næring, klagerisiko)",
+      "Forurensede masser / deponikrav / miljørisiko",
+      "Vær- og årstidsrisiko (vinterdrift, frost, avfukting, nedbør)",
+      "Omfattende samordning med sideentrepriser/mange grensesnitt",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)",
+      "Særlig høy fremdriftsrisiko (hardt milepælsregime/dagmulkt, kritisk linje)",
+      "Støv-/renhetskrav (smitte, lab, produksjon, 'rent bygg')"
+    ],
+    "images": [
+      "/static/uploaded_images/img_2d134e1900654f30a66cf61b449b0807.jpg",
+      "/static/uploaded_images/img_5399ead268dc4d4695a1abc674ab0eeb.JPG",
+      "/static/uploaded_images/img_9c3206b6a36042c09dc0eb6658b17acb.JPG",
+      "/static/uploaded_images/img_ab2a0dbc61ad4be487c4fb0478c766de.JPG",
+      "/static/uploaded_images/img_50879b9df57c415c8d94814ecca0f8ab.JPG",
+      "/static/uploaded_images/img_ab99ff40696d48fbad8b5739cd55a06c.JPG"
+    ],
+    "attachments": [
+      {
+        "filename": "Prosjektreferanse Ridabu barnehage.docx",
+        "file_path": "/static/project_attachments/38191e96aa794665a392019471f66d55_Prosjektreferanse_Ridabu_barnehage.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.796180"
+      }
+    ]
+  },
+  {
+    "name": "RÅHOLT BARNESKOLE",
+    "description": "Kontrakten omfatter riving av eksisterende skole, og oppføring av nytt skolebygg med tilhørende flerbrukshall.\n\nNy skole og flerbrukshall har et areal på til sammen 6.145 kvm. Det er i tillegg opparbeidet nærmere 30.000 kvm med utomhusareal.",
+    "type": "Skole",
+    "location": "EIDSVOLL",
+    "time_frame": "2019 - 2022",
+    "relevance": "Nærhet til eksisterende skolebygg i full drift. Tett samarbeid med kommune, skole og FAU for å sikre trygg adkomst og forsvarlig skoledrift.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 6145,
+    "area_unit": "BRA",
+    "contract_value_mnok": 155.0,
+    "certification": null,
+    "contact_person": "Sveinung Svendby, Svendby Bygg Consult AS",
+    "contact_email": "sveinung.svendby@svendby.no",
+    "contact_phone": "938 64 046",
+    "client": "Eidsvoll kommune",
+    "role_description": "Totalentreprenør for prosjektet, med alt ansvar for prosjektering og utførelse, inkludert prøvedrift. Ø.M. Fjeld har benyttet egne fagarbeidere til betongarbeidet og monteringen av veggelementer. Det innvendige arbeidet ble satt bort til underentreprenører.",
+    "image_url": "/static/uploaded_images/ref_r_holt_barneskole_e8c43be0db.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Riving/sanering (asbest, PCB, bly, muggsopp)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_r_holt_barneskole_e8c43be0db.jpg",
+      "/static/uploaded_images/ref_r_holt_barneskole_2d3a66af46.jpg",
+      "/static/uploaded_images/ref_r_holt_barneskole_36d8fed2de.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Råholt barneskole.doc",
+        "file_path": "/static/project_attachments/252fc6e7fe2f48758d08cbf84fd17d65_Råholt_barneskole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.865235"
+      },
+      {
+        "filename": "Råholt barneskole.pdf",
+        "file_path": "/static/project_attachments/5d9c30518fb040eab6508b8851e35f4f_Råholt_barneskole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.865801"
+      },
+      {
+        "filename": "Attest Råholt barneskole.pdf",
+        "file_path": "/static/project_attachments/5b1c28941c3c4f709cc14d387551d360_Attest_Råholt_barneskole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.866101"
+      }
+    ]
+  },
+  {
+    "name": "SAGA TERRASSE (BT 3)",
+    "description": "Boliger over 8 plan med 2 nivåer med parkeringskjeller under. P-kjeller av plasstøpt betong/råbygg av stål/hulldekker/fasader med tegl, panel og sinusplater",
+    "type": "Bolig",
+    "location": "JESSHEIM",
+    "time_frame": "2020-2022",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "Ø.M. Fjeld AS",
+    "area_m2": 6800,
+    "area_unit": "BTA",
+    "contract_value_mnok": 257.0,
+    "certification": null,
+    "contact_person": "Jarle Eriksen jarle@jessheimbyutvikling.no 917 08 160",
+    "contact_email": "jarle@jessheimbyutvikling.no",
+    "contact_phone": "917 08 160",
+    "client": "Jessheim Byutvikling AS",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_saga_terrasse_3_b9bb90fbcf.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Kompleks betongutførelse (vanntett betong, store støper, herdekrav)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_saga_terrasse_3_b9bb90fbcf.jpg",
+      "/static/uploaded_images/ref_saga_terrasse_3_67c1ab26fe.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Saga Terrasse 3.docx",
+        "file_path": "/static/project_attachments/4bba4006e31648769e3186720825f86e_Saga_Terrasse_3.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.980879"
+      },
+      {
+        "filename": "Attest Saga Terrasse 3.pdf",
+        "file_path": "/static/project_attachments/c2f9c8476ae34b46b27266d500446b07_Attest_Saga_Terrasse_3.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.981170"
+      }
+    ]
+  },
+  {
+    "name": "SAGA TERRASSE 1-2",
+    "description": "Første del av boligprosjektet Saga Terrasse midt i hjertet av Jessheim. 215 leiligheter på til sammen 14.500 kvm (BRA), samt fire næringslokaler på til sammen 550 kvm.\n\nDet er også etablert en stor parkeringskjeller med pent opparbeidet utomhusområde på lokket av denne. P-kjelleren har også en ”parkeringsmaskin” over tre plan med kapasitet til 92 biler.",
+    "type": "Bolig",
+    "location": "JESSHEIM",
+    "time_frame": "2017 - 2018",
+    "relevance": "Omfattende prosjekt som oppføres i umiddelbar nærhet til jernbane.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 14500,
+    "area_unit": "BRA",
+    "contract_value_mnok": 470.0,
+    "certification": null,
+    "contact_person": "Jarle Eriksen",
+    "contact_email": "jarle@jessheimbyutvikling.no",
+    "contact_phone": "917 08 160",
+    "client": "Jessheim Byutvikling",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_saga_terrasse_1_2_f63dc5fcfa.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Kompleks logistikk / leveransevinduer / just-in-time",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_saga_terrasse_1_2_f63dc5fcfa.jpg",
+      "/static/uploaded_images/ref_saga_terrasse_1_2_2019f6af85.jpg",
+      "/static/uploaded_images/ref_saga_terrasse_1_2_7224413c29.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Saga Terrasse 1-2.doc",
+        "file_path": "/static/project_attachments/62a10f6405f74510899a372e8bff8237_Saga_Terrasse_1-2.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:29.965197"
+      },
+      {
+        "filename": "Saga Terrasse 1-2.pdf",
+        "file_path": "/static/project_attachments/2c556460510743a49fa64135ec0f5747_Saga_Terrasse_1-2.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:29.965797"
+      }
+    ]
+  },
+  {
+    "name": "SAGA TERRASSE 4",
+    "description": "180 leiligheter over 8 plan med 2 plan parkering i kjeller. På gatenivå er det også noen næringsarealer. Fasader i tegl, med felter av tre-panel på terrasser. Råbygg i stål/hulldekker, plasstøpt betong i kjeller. Fundamenter på hel bunnplate i betong med stålkjerne-peler til fjell. Parkmessig utomhusplan med lekeapparater og rekreasjonsområder mellom husene. Alle leiligheter har store balkonger og de største leilighetene har store tak-terrasser.",
+    "type": "Bolig og næring",
+    "location": "JESSHEIM",
+    "time_frame": "09.2021-07.2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 10500,
+    "area_unit": "BRA",
+    "contract_value_mnok": 425.0,
+    "certification": null,
+    "contact_person": "Saga Terrasse 4",
+    "contact_email": "jarle@jessheimbyutvikling.no",
+    "contact_phone": "91708160",
+    "client": "Jessheim byutvikling ved Jarle Eriksen",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_saga_terrasse_4_7ad3bfbee1.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Krevende grunnforhold (løsmasser, kvikkleire, setninger)",
+      "Kompleks betongutførelse (vanntett betong, store støper, herdekrav)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_saga_terrasse_4_7ad3bfbee1.jpg",
+      "/static/uploaded_images/ref_saga_terrasse_4_8dd279e064.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Saga Terrasse 4.pdf",
+        "file_path": "/static/project_attachments/7cb48d0a76b04cb0b6bbb1b13e7ce7d0_Saga_Terrasse_4.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.015103"
+      },
+      {
+        "filename": "Saga Terrasse 4.docx",
+        "file_path": "/static/project_attachments/21bca81e9c924e73b693a0e26b35e61c_Saga_Terrasse_4.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.015496"
+      }
+    ]
+  },
+  {
+    "name": "SAMLING",
+    "description": "”Samling” er et kombinert bibliotek-, bankog leilighetsbygg i Sand i Nord-Odal.\n\nSamling inneholder bibliotek, møteromsfasiliteter, hovedkontoret til Odal Sparebank, samt ti leiligheter fordelt på to, treog fireroms leiligheter, med en størrelse fra 54 til 89 kvadratmeter. Parkeringsplasser i kjeller.\n\nKonstruksjonen har en unik ellipseform, med et friluftsatrium som bringer mye lys inn i bygningskroppen fra midten. Bygget har ingen rette linjer.\n\nUtstrakt bruk av tre i hele konstruksjonen, som er oppført i massivtre og limtre med fasader dekket med glass og trespiler.\n\nNominert til Årets Bygg og Årets Trebyggeri i 2020.",
+    "type": "Bolig",
+    "location": "NORD-ODAL",
+    "time_frame": "2018 - 2020",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Hovedentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 2950,
+    "area_unit": "BRA",
+    "contract_value_mnok": 166.0,
+    "certification": null,
+    "contact_person": "Ellisiv Hovig",
+    "contact_email": "ellisiv.hovig@nord-odal.kommune.no",
+    "contact_phone": "904 00 643",
+    "client": "Nord-Odal kommune",
+    "role_description": "Hovedentreprise med koordineringsansvar.",
+    "image_url": "/static/uploaded_images/ref_samling_95e2bc5c51.jpg",
+    "tags": [
+      "Hovedentreprise",
+      "Nybygg",
+      "Massivtre"
+    ],
+    "structured_tag_names": [
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_samling_95e2bc5c51.jpg",
+      "/static/uploaded_images/ref_samling_d730e6c1e4.jpg",
+      "/static/uploaded_images/ref_samling_70c16e7b1e.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Samling.doc",
+        "file_path": "/static/project_attachments/d47c07d95611442da4efa4bb6704f238_Samling.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.098345"
+      },
+      {
+        "filename": "Samling.pdf",
+        "file_path": "/static/project_attachments/303a3cb24f4f49b4aafb010f7997f5d1_Samling.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.100555"
+      }
+    ]
+  },
+  {
+    "name": "SCANDIC HAMAR",
+    "description": "Nybygg på åtte etasjer, samt rehabilitering av Scandic Hamar. Rehabiliteringen besto av omgjøring og omdisponering av romprogram. Nye overflater inne og en større rehabilitering av ca. 2500 kvm med fasade. Etablering av ny nedkjøring for p-kjeller i gamle lokaler.",
+    "type": "Hotell",
+    "location": "HAMAR",
+    "time_frame": "2019 - 2021",
+    "relevance": "Byggets størrelse og høyde. Teknisk anlegg. Hotellbygg i samme brannog risikoklasse som hybelbygg (2/6).",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 7500,
+    "area_unit": "BTA",
+    "contract_value_mnok": 121.6,
+    "certification": null,
+    "contact_person": "Olaf Sletner",
+    "contact_email": "olaf@upl.no",
+    "contact_phone": "905 01 853",
+    "client": "Utstillingsplassen Eiendom AS",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_scandic_hamar_c6930199f4.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_scandic_hamar_c6930199f4.jpg",
+      "/static/uploaded_images/ref_scandic_hamar_6eb859d168.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Scandic Hamar.doc",
+        "file_path": "/static/project_attachments/0e1fec4de0484bc9bf03382e2e4ff596_Scandic_Hamar.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.180499"
+      },
+      {
+        "filename": "Scandic Hamar.pdf",
+        "file_path": "/static/project_attachments/8624592290d04e228c6cc080e0592af6_Scandic_Hamar.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.181740"
+      }
+    ]
+  },
+  {
+    "name": "SKARNES VIDEREGÅENDE SKOLE",
+    "description": "Ombygging og rehabilitering av skole. Åtte nye ventilasjonsanlegg, ny varmestyring, oppgradering av overflater innvendig og utvendig. Nytt tak, nye glassfasader, samt dører og vinduer.",
+    "type": "Skole",
+    "location": "SØR-ODAL",
+    "time_frame": "2019 - 2020",
+    "relevance": "Tilsvarende størrelse på oppdrag og undervisningsbygg.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Wito AS",
+    "area_m2": 9000,
+    "area_unit": "BRA",
+    "contract_value_mnok": 66.0,
+    "certification": null,
+    "contact_person": "Knut Andersen",
+    "contact_email": "kan@p1.no",
+    "contact_phone": "950 39 719",
+    "client": "Hedmark fylkeskommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_skarnes_videreg_ende_sko_3862a4cec6.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Kompleks logistikk / leveransevinduer / just-in-time",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_skarnes_videreg_ende_sko_3862a4cec6.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Skarnes videregående skole.doc",
+        "file_path": "/static/project_attachments/9a58026899894bf4883910d120067ad2_Skarnes_videregående_skole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.208475"
+      },
+      {
+        "filename": "Skarnes videregående skole.pdf",
+        "file_path": "/static/project_attachments/3b0e08e2a88b4dc494347be8900b3628_Skarnes_videregående_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.209490"
+      },
+      {
+        "filename": "Attest Skarnes videregående skole.pdf",
+        "file_path": "/static/project_attachments/540002a2cdbe4243ab5576ab75eb1abb_Attest_Skarnes_videregående_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.209993"
+      }
+    ]
+  },
+  {
+    "name": "SKJETTENTOPPEN",
+    "description": "Prosjektet Skjettentoppen består av 64 leiligheter (ca 6.000 m2), næringslokaler (ca 2.400 m2) og parkering (4.000 m2).\n\nBoligene er fordelt på fire blokker (fem etasjer) som er oppført over et næringsbygg. Parkering med kapasitet til 74 biler i underetasjen.\n\nBebyggelsen har et stort utvalg utearealer både felles og privat, med markterrasser, balkonger og takterrasser.\n\nFasadene er tegl og panel til boligene, og aluminium og glass i næringsdelen.\n\nEt egenregiprosjekt i samarbeid med Coop Eiendom og Ø.M. Fjeld Utvikling på byggherresiden (Skjettenveien 40 Eiendom).",
+    "type": "Bolig og næring",
+    "location": "LILLESTRØM",
+    "time_frame": "2021 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 12400,
+    "area_unit": "BRA",
+    "contract_value_mnok": 277.0,
+    "certification": null,
+    "contact_person": "Espen Reitehaug",
+    "contact_email": "esre@omfjeld.no",
+    "contact_phone": "415 01 239",
+    "client": "Skjettenveien 40 Eiendom",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_skjettentoppen_f2e8ffd927.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Kompleks logistikk / leveransevinduer / just-in-time",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_skjettentoppen_f2e8ffd927.jpg",
+      "/static/uploaded_images/ref_skjettentoppen_6c6fbcdc67.jpg",
+      "/static/uploaded_images/ref_skjettentoppen_381892f540.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Skjettentoppen.doc",
+        "file_path": "/static/project_attachments/d9a852edae93401f8b01a75991bf47c7_Skjettentoppen.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.279630"
+      },
+      {
+        "filename": "Skjettentoppen.pdf",
+        "file_path": "/static/project_attachments/a25b92baca7f488a959a0ceab5064720_Skjettentoppen.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.280114"
+      },
+      {
+        "filename": "Attest Skjettentoppen.pdf",
+        "file_path": "/static/project_attachments/82d67932a83349259f672e0623c9367a_Attest_Skjettentoppen.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.280399"
+      }
+    ]
+  },
+  {
+    "name": "SKOGMO PARK BARNEHAGE",
+    "description": "Skogmo Park barnehage på Jessheim er et moderne anlegg med ti avdelinger og plass til inntil 200 barn. Arbeidet startet med omfattende grunnarbeider og sprengning før bygget ble fundamentert direkte på fjell med stripe- og punktfundamenter. Råbygget er oppført med prefabrikkert stål og hulldekker, mens ytterveggene består av prefabrikkerte elementer med ferdigmontert panel, vinduer og solskjerming.\nDet er lagt stor vekt på materialkvalitet og trivsel med utstrakt bruk av bambus spiletapet og omfattende innredningsleveranser tilpasset barnas behov. Den L-formede bygningskroppen fungerer som en effektiv støyskjerm for de solfylte lekearealene i sør og øst.\nUtomhusområdet inneholder varierte lekeanlegg og en gangvei med bruforbindelse som knytter etasjene sammen med terrenget.",
+    "type": "Barnehage",
+    "location": "JESSHEIM",
+    "time_frame": "2024 - 2025",
+    "relevance": "Stort formålsbygg for Ullensaker kommune med miljø- og energikrav. BREEAM NOR Good, fjernvarme som energiforsyning og solcelleanlegg på tak.",
+    "relevance_role": "",
+    "challenges": "Til tross for en svært stram byggetid på kun ett år, ble prosjektet levert med høy kvalitet og i tråd med budsjettrammen.",
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 2357,
+    "area_unit": "BRA",
+    "contract_value_mnok": 99.0,
+    "certification": "Prosjektet er gjennomført med ambisjon om BREEAM-NOR Good-sertifisering, og energibehovet dekkes av fjernvarme i kombinasjon med solcellepaneler på taket. ",
+    "contact_person": "Simen Gjelsvik",
+    "contact_email": "simen.gjelsvik@svendby.no",
+    "contact_phone": "464 21 438",
+    "client": "Ullensaker kommune v/ Svendby Bygg Consult",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_317196f9dd0c4fe884fd189016ae1d3c.JPG",
+    "tags": [
+      "Barnehage",
+      "Offentlig"
+    ],
+    "structured_tag_names": [
+      "Forurensede masser / deponikrav / miljørisiko",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_317196f9dd0c4fe884fd189016ae1d3c.JPG",
+      "/static/uploaded_images/img_c2bd7241def14c62b28204abd98406a2.JPG",
+      "/static/uploaded_images/img_01aa9dbee44c45aea2e06b3f5b41112b.JPG",
+      "/static/uploaded_images/img_146346c2f69b43819e612572872fa16c.JPG",
+      "/static/uploaded_images/img_56a475c10beb444ea9a1f5296b43ab38.JPG",
+      "/static/uploaded_images/img_e9d4075774d54f5ab0e20152f79968eb.JPG"
+    ],
+    "attachments": [
+      {
+        "filename": "SKOGMO PARK BARNEHAGE.doc",
+        "file_path": "/static/project_attachments/f5859fd9e3a144ac8d43ebbf85fe06b5_SKOGMO_PARK_BARNEHAGE.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.292085"
+      },
+      {
+        "filename": "SKOGMO PARK BARNEHAGE.pdf",
+        "file_path": "/static/project_attachments/5401ac85215f4ccd985897731f010d41_SKOGMO_PARK_BARNEHAGE.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.292805"
+      },
+      {
+        "filename": "Ferdigsertifikat BNNY-858F Skogmo park barnehage_ver 01.pdf",
+        "file_path": "/static/project_attachments/8ec2f0cb6d2d40879111c797a462c87b_Ferdigsertifikat_BNNY-858F_Skogmo_park_barnehage_ver_01.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.297194"
+      },
+      {
+        "filename": "Prosjekteringssertifikat BNNY-858P Skogmo park barnehage_ver 01.pdf",
+        "file_path": "/static/project_attachments/ccdd3cba944f433aa6663279a66db7f5_Prosjekteringssertifikat_BNNY-858P_Skogmo_park_barnehage_ver_01.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.297652"
+      }
+    ]
+  },
+  {
+    "name": "SOLØR VIDEREGÅENDE SKOLE",
+    "description": "Tilbygg/ nybygg med åtte klasserom, utskiftning av ventilasjonsaggregater og andre større tekniske anlegg i eksisterende bygningsmasse. Utskiftning av 8.000 m2 tak og beslag, samt utomhusanlegg.",
+    "type": "Skole",
+    "location": "ÅSNES",
+    "time_frame": "2018 - 2020",
+    "relevance": "Tilbygg og rehabilitering av eksisterende skoleanlegg og tilhørende utomhusanlegg. Omfang og kompleksitet. Brukermedvirkning.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 8000,
+    "area_unit": "BRA",
+    "contract_value_mnok": 72.5,
+    "certification": null,
+    "contact_person": "Anders Olastuen",
+    "contact_email": "anders.olastuen@hedmark.org",
+    "contact_phone": "991 04 248",
+    "client": "Hedmark fylkeskommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_sol_r_videreg_ende_skole_5fd285d3f8.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Kompleks logistikk / leveransevinduer / just-in-time",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_sol_r_videreg_ende_skole_5fd285d3f8.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Attest Solør skole.pdf",
+        "file_path": "/static/project_attachments/4a52d2bd7dec49b49e36c05dce60e9eb_Attest_Solør_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.333853"
+      },
+      {
+        "filename": "Solør videregående skole.doc",
+        "file_path": "/static/project_attachments/8746dd5792474d4e95feb26b67abb743_Solør_videregående_skole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.334364"
+      },
+      {
+        "filename": "Solør videregående skole.pdf",
+        "file_path": "/static/project_attachments/3feeb2d184224d68991d1a59045e24e1_Solør_videregående_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.334721"
+      }
+    ]
+  },
+  {
+    "name": "STENA RECYCLING – HØYENERGIBATTERIER",
+    "description": "Oppføring av nytt anlegg for behandling av høyenergibatterier på Frogner for Stena Recycling AS i totalentreprise.\n\nProsjektet omfatter produksjonsbygg med mesanin på totalt 800 m², administrasjonsbygg på 340 m² i to etasjer (totalt 1.200 m² BRA) samt ca. 6.000 m² utomhusarealer med betongdekker og asfalt. Prosjektet ble overlevert til avtalt tid og kvalitet.",
+    "type": "Industri og miljøbygg",
+    "location": "LILLESTRØM",
+    "time_frame": "November 2023 – august 2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 1200,
+    "area_unit": "BRA",
+    "contract_value_mnok": 45.0,
+    "certification": null,
+    "contact_person": "Snorre Kolseth",
+    "contact_email": "snorre.kolseth@stenarecycling.com",
+    "contact_phone": "901 66 132",
+    "client": "Stena Recycling AS",
+    "role_description": "Totalentreprenør.",
+    "image_url": null,
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [],
+    "attachments": [
+      {
+        "filename": "Attest Stena Recycling.pdf",
+        "file_path": "/static/project_attachments/2aab9f48af3d47d2b819712b488d3b49_Attest_Stena_Recycling.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.348615"
+      }
+    ]
+  },
+  {
+    "name": "STRANDVEGEN HAGE",
+    "description": "Boligprosjekt bestående av 29 vertikaldelte boliger fordelt på seks bygg. Fellesareal under to av byggene, bestående av parkeringskjeller med 38 p-plasser og lademuligheter for elbil, private boder, fellesboder og teknisk rom. 15 av boligene har privat kjellerdel. Betongdekke over kjeller. Trehusbebyggelse over bakkenivå med etasjeskiller og boligskillevegger i isolert bindingsverk. Varierende utvendig kledning med både hvit panel og ulike farger av royalimpregnert panel. Alle boligene har sitt eget uttrykk med takterrasser og tårnstuer i varierende størrelse, og det ble lagt vekt på stor grad av personlig tilpasning fra kjøpere i prosjektet. Det er vannbåren varme i alle gulv tilkoblet fjernvarne. Påkostet utomhusanlegg med private hager til alle, varierende bruk av asfalt og belegningsstein og sitteamfi flere steder. Tildelt Hamar kommunes byggeskikkpris 2021.",
+    "type": "Bolig",
+    "location": "HAMAR",
+    "time_frame": "2019 - 2021",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Hamar AS",
+    "area_m2": 6120,
+    "area_unit": "BTA",
+    "contract_value_mnok": 118.0,
+    "certification": null,
+    "contact_person": "Espen",
+    "contact_email": "esre@omfjeld.no",
+    "contact_phone": "415 01 239",
+    "client": "Ø.M. Fjeld Utvikling",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_strandvegen_hage_81bb12ec2c.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Kompleks logistikk / leveransevinduer / just-in-time",
+      "Arbeid under bakken / trange arbeidsrom (p-kjeller, kulverter, tunneler)",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_strandvegen_hage_81bb12ec2c.jpg",
+      "/static/uploaded_images/ref_strandvegen_hage_c968db5583.jpg",
+      "/static/uploaded_images/ref_strandvegen_hage_b7c8acfe99.jpg",
+      "/static/uploaded_images/ref_strandvegen_hage_78e21f65df.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Strandvegen Hage.doc",
+        "file_path": "/static/project_attachments/d9ca9ade2b64420e860899668e43ad37_Strandvegen_Hage.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.466652"
+      },
+      {
+        "filename": "Strandvegen Hage.pdf",
+        "file_path": "/static/project_attachments/642594af874f4e60875511e67cad062c_Strandvegen_Hage.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.467299"
+      }
+    ]
+  },
+  {
+    "name": "THE PLUS",
+    "description": "The Plus er et produksjonsanlegg med et sirkulært atrium der fire fløyer med grønne tak, strekker seg i alle fire himmelretninger. Formet som et plusstegn, helt symmetrisk og måler 155 meter fra gavl til gavl og 155 meter mellom de to portene i vareleveringen og monteringsdelen.\n\nThe Plus er bygget for oppnå miljøklassifiseringen BREEAM- NOR Outstanding. 888 solcellepaneler fordelt på 1.600 kvadratmeter av taket produserer cirka 250.000 kWh i året.\n\nSammenliknet med en konvensjonell fabrikk, er utslippene minst 55 prosent lavere. Som igjen tilfredsstiller Parisavtalens mål om et kutt i klimagassutslippene med 40 prosent innen 2030.\n\nBlant annet nominert til Årets Bygg 2022, Årets Trebyggeri 2022, ”Sustainability award of the Year 2023” og ”Building of the year 2023” i regi av ArchDaily.",
+    "type": "Næring",
+    "location": "EIDSKOG",
+    "time_frame": "2020 - 2022",
+    "relevance": "Svært høye miljøkrav. Sertifisert etter standarden BREEAM- NOR Outstanding.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Hovedentreprise med samspill",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 6500,
+    "area_unit": "BRA",
+    "contract_value_mnok": 145.0,
+    "certification": "BREEAM-NOR Outstanding",
+    "contact_person": "Thomas Sund, visekonsernsjef",
+    "contact_email": "thomas@vestre.com",
+    "contact_phone": "23 00 78 45",
+    "client": "Vestre AS",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_the_plus_1eae32c1c4.jpg",
+    "tags": [
+      "Samspill",
+      "Hovedentreprise",
+      "Nybygg",
+      "BREEAM-NOR Outstanding",
+      "Solceller"
+    ],
+    "structured_tag_names": [
+      "Omfattende samordning med sideentrepriser/mange grensesnitt",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_the_plus_1eae32c1c4.jpg",
+      "/static/uploaded_images/ref_the_plus_f652d1e408.jpg",
+      "/static/uploaded_images/ref_the_plus_40158d4575.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "The Plus.doc",
+        "file_path": "/static/project_attachments/c33ed13e5eea425d9abc6f70d09c6f14_The_Plus.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.544142"
+      },
+      {
+        "filename": "The Plus.pdf",
+        "file_path": "/static/project_attachments/7127c8eb80514d3e8787838f400d9c2b_The_Plus.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.545001"
+      },
+      {
+        "filename": "Attest The plus Vestre.pdf",
+        "file_path": "/static/project_attachments/25f99bb906df4ff89d22b73d19eea188_Attest_The_plus_Vestre.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.545332"
+      }
+    ]
+  },
+  {
+    "name": "TOFTE BRANNSTASJON",
+    "description": "Brannstasjonen ble bygget i massivtre.\nDet rektangulære bygget inneholder vognhall, vaskehall, verksted, utstyrslager, administrasjon, fellesrom og garderober. Fullbetjent stasjon med 5 rom for overnatting. Vaskehallen er utstyrt med vegger som tåler høytrykksspyling. \nTomten er i tillegg opparbeidet utomhus med et driftsområde på rundt 2.400 kvadratmeter. \n\nSom rekkefølgekrav til reguleringen av Tofte brannstasjon har eksisterende busslomme langs Fv281 blitt flyttet nord for eksisterende plassering. Bispeveien oppgraderes senere til vei norm-standard samt ble det etablert fortau og dråpeøy i krysset med fylkesveien. Videre ble VA oppgradert.",
+    "type": "Beredskapsbygg",
+    "location": "ASKER",
+    "time_frame": "Mars 2024 – Mai 2025",
+    "relevance": "Kasernet brannstasjon med fem rom for overnatting.",
+    "relevance_role": "",
+    "challenges": "",
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS",
+    "area_m2": 2400,
+    "area_unit": "BRA",
+    "contract_value_mnok": 73.0,
+    "certification": "",
+    "contact_person": "Iver Fjæstad",
+    "contact_email": "iver.fjaestad@asker.kommune.no",
+    "contact_phone": "992 70 610",
+    "client": "Asker kommune",
+    "role_description": "",
+    "image_url": "/static/uploaded_images/img_c16e1438cad94a3fab8f8fa287b6a17e.jpg",
+    "tags": [
+      "Brannstasjon",
+      "Offentlig",
+      "Spesialbygg"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Strenge sikkerhetskrav (adgangskontroll, sikringsobjekt, “secure site”)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)"
+    ],
+    "images": [
+      "/static/uploaded_images/img_c16e1438cad94a3fab8f8fa287b6a17e.jpg",
+      "/static/uploaded_images/img_33a1302ac17b4d1f987b11176454ad90.jpeg",
+      "/static/uploaded_images/img_f8d17d2c2bc94387a6b90d323eb7edc1.jpeg",
+      "/static/uploaded_images/img_926457e945cb4957b69b2882d53480dc.jpg",
+      "/static/uploaded_images/img_5fc278fc91fc42ef8a3b63d063df27ee.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "TOFTE BRANNSTASJON.pdf",
+        "file_path": "/static/project_attachments/d913c9c26d3e44acbbec197729f1b270_TOFTE_BRANNSTASJON.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.558439"
+      }
+    ]
+  },
+  {
+    "name": "TR42",
+    "description": "Riving av eksisterende lokaler.\n\nInnredning: Gulv av skifer og parkett. Vegger av gips, stål, fliser og glass. Porter av aluminium. Nye overgangsdekker, trapper og bruer av stål, betong og glass. Himling av perforert gips og forskjellige typer t-profil.\n\nMeste av arbeidene ble utført som nattarbeid pga daglig flytrafikk i Terminalbygget.",
+    "type": "Næring",
+    "location": "GARDERMOEN",
+    "time_frame": "2016 - 2017",
+    "relevance": "Strenge krav til sikkerhet med tanke på tredjeperson og flyplass i drift. Ombyggingen ble gjennomført iht fremdriftsplan og uten noen skader på personell og bygg.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Generalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 5500,
+    "area_unit": "BRA",
+    "contract_value_mnok": 75.0,
+    "certification": null,
+    "contact_person": "Kjell Magne Nesset",
+    "contact_email": "kjell.magne.nesset@avinor.no",
+    "contact_phone": "95 75 66 27",
+    "client": "Avinor",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_tr42_9c4fd9b240.jpg",
+    "tags": [
+      "Generalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Trafikkavvikling / arbeidsvarsling / påvirkning på offentlig vei",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Riving/sanering (asbest, PCB, bly, muggsopp)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_tr42_9c4fd9b240.jpg",
+      "/static/uploaded_images/ref_tr42_af38cbfdbe.jpg",
+      "/static/uploaded_images/ref_tr42_9e6f50e478.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "TR42.doc",
+        "file_path": "/static/project_attachments/7ddd535b1e0044c5b686bed8f28d7d41_TR42.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.597800"
+      },
+      {
+        "filename": "TR42.pdf",
+        "file_path": "/static/project_attachments/e21ca9bbfd6c4dfc975ba340248443e9_TR42.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.598419"
+      }
+    ]
+  },
+  {
+    "name": "TROSVIK SKOLE",
+    "description": "Nybygg i to etasjer. Oppført med direkte fundamenter til fjell, bæresystem av prefabrikkerte betongelementer, delvis bindingsverk med Lett-Tak, og fasader med fasadetegl. 27 brønner med geovarme, som erstattet gammel oljekjele, gir vannbåren varme i de fleste gulvflater. Etablert med solcellepaneler på sørøstre takflate. ”Nytt” utomhusområde med lekeapparater, uteamfi, ny utebelysning, og nye sykkelplasser. I tillegg til en ny gangvei, er også andre områder reasfaltert.",
+    "type": "Skole",
+    "location": "FREDRIKSTAD",
+    "time_frame": "2018 - 2019",
+    "relevance": "Skolebygg av tilsvarende størrelse. Bygget med bergvarme og solcellepaneler.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Østfold AS",
+    "area_m2": 2800,
+    "area_unit": "BRA",
+    "contract_value_mnok": 74.0,
+    "certification": null,
+    "contact_person": "Nina Stene Wilhelmsen",
+    "contact_email": "nina.wilhelmsen@vaerste.no",
+    "contact_phone": "95 03 50 10",
+    "client": "Fredrikstad kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_trosvik_skole_a3e61c1fce.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "Solceller"
+    ],
+    "structured_tag_names": [
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_trosvik_skole_a3e61c1fce.jpg",
+      "/static/uploaded_images/ref_trosvik_skole_3094561f0f.jpg",
+      "/static/uploaded_images/ref_trosvik_skole_b4c3fe5667.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Trosvik skole.doc",
+        "file_path": "/static/project_attachments/80c424bc3a5f455db0cd01b10ead68a2_Trosvik_skole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.663833"
+      },
+      {
+        "filename": "Trosvik skole.pdf",
+        "file_path": "/static/project_attachments/642ffd938fbd4d27841bc331ad448bf9_Trosvik_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.664342"
+      }
+    ]
+  },
+  {
+    "name": "VARMESTUA ASKER",
+    "description": "Nybygget institusjon med ti leiligheter, kafe og samlingsplass for bostedsløse og rusmisbrukere i Asker. Omfatter også en administrasjonsdel for sykepleiere, sosionom og barnevernspedagoger.\n\nByggene er oppført i massivtre med kompaktisolasjon og lavkarbon betong i byggeprosessen. Passivhus som gir lavt strømforbruk også med bruk av energibrønn.",
+    "type": "Offentlig",
+    "location": "ASKER",
+    "time_frame": "2021 - 2022",
+    "relevance": "Gjennomført som generalentreprise.",
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Generalentreprise",
+    "performed_by": "ØMF Asker Ringerike AS",
+    "area_m2": 900,
+    "area_unit": "BRA",
+    "contract_value_mnok": 45.0,
+    "certification": "Passivhus",
+    "contact_person": "Henrik Finnema Moen",
+    "contact_email": "henrik.moen@prodecon.no",
+    "contact_phone": "93 88 64 23",
+    "client": "Asker kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_varmestua_asker_39f6114be7.jpg",
+    "tags": [
+      "Generalentreprise",
+      "Nybygg",
+      "Massivtre",
+      "Passivhus"
+    ],
+    "structured_tag_names": [
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_varmestua_asker_39f6114be7.jpg",
+      "/static/uploaded_images/ref_varmestua_asker_52826fb56e.jpg",
+      "/static/uploaded_images/ref_varmestua_asker_665c71efa1.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Varmestua Asker.doc",
+        "file_path": "/static/project_attachments/7da12f851a054f84961904a284b5f22b_Varmestua_Asker.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:30.716792"
+      },
+      {
+        "filename": "Varmestua Asker.pdf",
+        "file_path": "/static/project_attachments/dd1d96c01ffc4bfb972d06c6ff328a38_Varmestua_Asker.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:30.717203"
+      }
+    ]
+  },
+  {
+    "name": "VERKET HOTELL OG BOLIGER (BT 1)",
+    "description": "Riviera hotell i sjøkanten i Moss er et bygg på 14 etasjer. Består av 172 rom, egen spaavdeling med badstuer og svømmebassing i toppetasjen, konferanseavdeling, restaurant og parkering for rundt 70 biler i kjeller.\n\nHotellet har fjernvarme med fjernkjøling. Utnytter gråvannavdeling fra hotellrommene til oppvarming.\n\nBoligdelen i Verket (BT 1) består av til sammen 51 leiligheter fordelt på tre åtte etasjers blokker.\n\nBygningene er fundamentert med friksjonspeler rammet til fast moene. Hele anlegget er oppført på en krevende tomt mellom eksisterende jernbanelinje og sjøkanten.\n\nHotelldelen er bygget etter standarden for BREEAM- NOR Very Good.",
+    "type": "Hotell",
+    "location": "MOSS",
+    "time_frame": "2021 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Østfold AS",
+    "area_m2": 17914,
+    "area_unit": "BRA",
+    "contract_value_mnok": 480.0,
+    "certification": "BREEAM-NOR Very Good",
+    "contact_person": "Guro Varvin Hjelseng",
+    "contact_email": "guro.varvin.hjelseng@hoegeiendom.no",
+    "contact_phone": "924 31 112",
+    "client": "Höegh Eiendom",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_verket_hotell_og_boliger_e119690b41.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "BREEAM-NOR Very Good"
+    ],
+    "structured_tag_names": [
+      "Trang byggetomt / lite riggareal",
+      "Trafikkavvikling / arbeidsvarsling / påvirkning på offentlig vei",
+      "Krevende grunnforhold (løsmasser, kvikkleire, setninger)",
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)",
+      "Arbeid nær jernbane/trikk/høyspent – spesielle sikkerhetsregimer"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_verket_hotell_og_boliger_e119690b41.jpg",
+      "/static/uploaded_images/ref_verket_hotell_og_boliger_55be2d9b9f.jpg",
+      "/static/uploaded_images/ref_verket_hotell_og_boliger_5b420f7469.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Verket hotell og boliger.pdf",
+        "file_path": "/static/project_attachments/22284a8064a5416ab64b370d3d78432e_Verket_hotell_og_boliger.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:31.717626"
+      },
+      {
+        "filename": "Verket hotell og boliger.doc.docx",
+        "file_path": "/static/project_attachments/609cb545dd824b3086ea06d1172945c2_Verket_hotell_og_boliger.doc.docx",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:31.718255"
+      }
+    ]
+  },
+  {
+    "name": "VOLLA SKOLE - REHABILITERING OG NYBYGG",
+    "description": "Volla skole er en barneskole oppført i 1902 i Lillestrøm. Prosjektet har omfattet ombygging og rehabilitering av hovedfløy, riving og gjennoppbygging av sidefløy, samt utomhusarbeider. Ombygging av hovedfløy: Utskifting av alle vinduer, ombygging av innvendige arealer og tekniske anlegg. Gjenoppbygget med klasserom inkludert sløyd/håndverk og mat/helse, samt nyetablering av bibliotek på råloft. I tillegg omfattet prosjektet sammenføyning av byggene med tilhørende trapperom og heissjakt. Nybygget består av gymsal, vestibyle, kontorer, møterom og kantine for lærere/administasjon.",
+    "type": "Skole",
+    "location": "LILLESTRØM",
+    "time_frame": "2022 - 2024",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 5600,
+    "area_unit": "BRA",
+    "contract_value_mnok": 170.0,
+    "certification": null,
+    "contact_person": "Geir Haugan, sen. prosjektleder",
+    "contact_email": "geir.haugan@lillestrom.kommune.no",
+    "contact_phone": "478 88 080",
+    "client": "Lillestrøm kommune",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_volla_skole_ef8edccc91.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Rehabilitering / Ombygging"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Riving/sanering (asbest, PCB, bly, muggsopp)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_volla_skole_ef8edccc91.jpg",
+      "/static/uploaded_images/ref_volla_skole_c7844bd3b4.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Volla skole.pdf",
+        "file_path": "/static/project_attachments/13c6323c03674a57aadb9a1968a6bcb0_Volla_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:31.787689"
+      },
+      {
+        "filename": "Volla skole.doc",
+        "file_path": "/static/project_attachments/bb34b060fa9a40d0b099594013765505_Volla_skole.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:31.788161"
+      },
+      {
+        "filename": "Attest fra BH - Volla skole.pdf",
+        "file_path": "/static/project_attachments/80df605cc0ad412cb560a582b49704bc_Attest_fra_BH_-_Volla_skole.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:31.788527"
+      }
+    ]
+  },
+  {
+    "name": "ØSTLANDSTERMINALEN POSTEN",
+    "description": "Prosjektet omfatter blant annet lokaler for manuell sortering (RK-avdeling), automatisk sortering (auto-store) og kontorer på mesanin. I tillegg utomhusarealer og sammenkobling med eksisterende bygg.\n\nProsjektet ble gjennomført mens eksisterende postterminal var i drift.\n\nBygningen er selvbærende med delvis frittstående og delvis montert inn mot jord/fjellvegg.\n\nProsjektet innbefatter grunnarbeid, rassikring av jordvoll, fundamentering, vann/avløp, overvannshåndtering med blått tak, fiber, høyspent, betongelementer og stålog sandwichelementer.\n\nProsjektet klassifiseres som BREEAM NOR Very Good.",
+    "type": "Næring",
+    "location": "ROMERIKE",
+    "time_frame": "2022 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Romerike Kongsvinger AS",
+    "area_m2": 18000,
+    "area_unit": "BRA",
+    "contract_value_mnok": 249.0,
+    "certification": "BREEAM-NOR Very Good",
+    "contact_person": "Steinar Ramsdal",
+    "contact_email": "steinar.ramsdal@advansia.no",
+    "contact_phone": "982 65 624",
+    "client": "Posten Eiendom Robsrud",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_stlandsterminalen_posten_857b99d849.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg",
+      "BREEAM-NOR Very Good"
+    ],
+    "structured_tag_names": [
+      "Ombygging/tilbygg mot eksisterende bygg (ukjent “as-built”)",
+      "Arbeid tett på kritisk infrastruktur (VA, høyspent, fiber, fjernvarme)",
+      "Arbeid nær jernbane/trikk/høyspent – spesielle sikkerhetsregimer",
+      "Prefab-heavy prosjekt (toleranser, løfteplan, kranlogistikk)",
+      "Strenge miljøkrav (BREEAM, fossilfri byggeplass, utslippsrapportering)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_stlandsterminalen_posten_857b99d849.jpg",
+      "/static/uploaded_images/ref_stlandsterminalen_posten_12cdca4c20.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Østandsterminalen Posten.doc",
+        "file_path": "/static/project_attachments/da9dab5a57e54e5191d6970866f65e5e_Østandsterminalen_Posten.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:31.816334"
+      },
+      {
+        "filename": "Østandsterminalen Posten.pdf",
+        "file_path": "/static/project_attachments/9a60f0703d4c403bb884249fd2f4c58a_Østandsterminalen_Posten.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:31.816948"
+      }
+    ]
+  },
+  {
+    "name": "ØVRE VILBERG GÅRD – STALL OG RIDEANLEGG",
+    "description": "Nytt stallanlegg med ridehall godkjent for ridekonkurranser, atrium og publikumsarealer.",
+    "type": "Spesialbygg",
+    "location": "LILLESTRØM",
+    "time_frame": "2022 - 2023",
+    "relevance": null,
+    "relevance_role": null,
+    "challenges": null,
+    "contract_type": "Totalentreprise",
+    "performed_by": "ØMF Wito AS",
+    "area_m2": 2300,
+    "area_unit": "BRA",
+    "contract_value_mnok": 34.0,
+    "certification": null,
+    "contact_person": "Karianne Klaveness Holmen",
+    "contact_email": "karianne.k.holmen@ovg.no",
+    "contact_phone": null,
+    "client": "Øvre Vilberg gård",
+    "role_description": null,
+    "image_url": "/static/uploaded_images/ref_vre_vilberg_g_rd_7611947314.jpg",
+    "tags": [
+      "Totalentreprise",
+      "Nybygg"
+    ],
+    "structured_tag_names": [
+      "Samtidig drift med publikum – krav til fysisk sikring/sonedeling",
+      "Strenge krav til dokumentasjon/FDV og kvalitetssystem (overleveringspress)"
+    ],
+    "images": [
+      "/static/uploaded_images/ref_vre_vilberg_g_rd_7611947314.jpg",
+      "/static/uploaded_images/ref_vre_vilberg_g_rd_ed659ce180.jpg"
+    ],
+    "attachments": [
+      {
+        "filename": "Øvre Vilberg gård.doc",
+        "file_path": "/static/project_attachments/60fac0cd4f5549e5a47d95282e67455e_Øvre_Vilberg_gård.doc",
+        "file_type": "word",
+        "upload_date": "2026-10-28T14:31:31.911988"
+      },
+      {
+        "filename": "Øvre Vilberg gård.pdf",
+        "file_path": "/static/project_attachments/bc7cffc899204319b436fb1723ce8997_Øvre_Vilberg_gård.pdf",
+        "file_type": "pdf",
+        "upload_date": "2026-10-28T14:31:31.912645"
+      }
+    ]
+  }
+]

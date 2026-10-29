@@ -5,39 +5,66 @@ import { useEffect, useState } from "react";
 import { SunIcon, MoonIcon } from "@heroicons/react/24/solid";
 
 export default function ThemeToggle() {
-    const { theme, setTheme } = useTheme();
+    const { resolvedTheme, systemTheme, setTheme } = useTheme();
     const [mounted, setMounted] = useState(false);
 
-    // useEffect only runs on the client, so now we can safely show the UI
     useEffect(() => {
         setMounted(true);
     }, []);
 
     if (!mounted) {
-        return null;
+        return (
+            <div
+                aria-hidden="true"
+                className="h-[38px] w-[78px] rounded-full border border-[#011627]/12 dark:border-white/14 bg-white dark:bg-[#0B2238]"
+            />
+        );
     }
 
+    const isDark = resolvedTheme === "dark";
+
+    const selectScheme = (target: "light" | "dark") => {
+        // Undo stored override when matching the current OS preference so automatic OS day/night stays intact
+        if (systemTheme && target === systemTheme) {
+            setTheme("system");
+        } else {
+            setTheme(target);
+        }
+    };
+
     return (
-        <div className="flex items-center gap-2 border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 rounded-full p-1 shadow-sm">
+        <div
+            role="group"
+            aria-label="Fargemodus"
+            className="flex items-center gap-1 border border-[#011627]/12 dark:border-white/14 bg-white dark:bg-[#0B2238] rounded-full p-1 shadow-xs"
+        >
             <button
-                onClick={() => setTheme("light")}
-                className={`p-2 rounded-full transition-all ${theme === "light"
-                        ? "bg-gray-100 text-omf-cyan shadow-sm"
-                        : "text-gray-400 hover:text-gray-600 dark:text-gray-500 dark:hover:text-gray-300"
-                    }`}
-                aria-label="Light mode"
+                type="button"
+                onClick={() => selectScheme("light")}
+                aria-pressed={!isDark}
+                title="Lys visning"
+                className={`p-1.5 rounded-full transition-colors cursor-pointer ${
+                    !isDark
+                        ? "bg-[#EAE8E0] text-[#02547B] shadow-xs"
+                        : "text-slate-400 hover:text-slate-200"
+                }`}
             >
-                <SunIcon className="h-5 w-5" />
+                <SunIcon className="h-4 w-4" />
+                <span className="sr-only">Bytt til lys visning</span>
             </button>
             <button
-                onClick={() => setTheme("dark")}
-                className={`p-2 rounded-full transition-all ${theme === "dark"
-                        ? "bg-gray-700 text-yellow-400 shadow-sm"
-                        : "text-gray-400 hover:text-gray-600 dark:text-gray-400 dark:hover:text-gray-200"
-                    }`}
-                aria-label="Dark mode"
+                type="button"
+                onClick={() => selectScheme("dark")}
+                aria-pressed={isDark}
+                title="Mørk visning (ØMF Marine)"
+                className={`p-1.5 rounded-full transition-colors cursor-pointer ${
+                    isDark
+                        ? "bg-[#12314E] text-[#CED600] shadow-xs"
+                        : "text-slate-400 hover:text-[#011627]"
+                }`}
             >
-                <MoonIcon className="h-5 w-5" />
+                <MoonIcon className="h-4 w-4" />
+                <span className="sr-only">Bytt til mørk visning</span>
             </button>
         </div>
     );

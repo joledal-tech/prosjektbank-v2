@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "prosjektbank-v2"
+  },
+  "targets": {
+    "prosjektbank-v2": {
+      "hosting": {
+        "prosjektbanken": [
+          "prosjektbanken"
+        ]
+      }
+    }
+  }
+}

@@ -5,8 +5,8 @@ import schemas
 def get_project(db: Session, project_id: int):
     return db.query(models.Project).filter(models.Project.id == project_id).first()
 
-def get_projects(db: Session, skip: int = 0, limit: int = 100):
-    return db.query(models.Project).offset(skip).limit(limit).all()
+def get_projects(db: Session, skip: int = 0, limit: int = 500):
+    return db.query(models.Project).order_by(models.Project.name.asc()).offset(skip).limit(limit).all()
 
 def create_project(db: Session, project: schemas.ProjectCreate):
     # Check if project type exists, if not create it (auto-add to ProjectType list)

@@ -10,6 +10,7 @@ from openai import OpenAI
 import models
 import schemas
 import crud
+import auth
 from database import get_engine, get_session_local, Base
 from utils.parser import parse_pdf
 from utils.cv_parser import parse_cv_pdf
@@ -28,6 +29,7 @@ def run_migrations():
         "ALTER TABLE project_team_members ADD COLUMN reference_name VARCHAR",
         "ALTER TABLE project_team_members ADD COLUMN reference_phone VARCHAR",
         "ALTER TABLE project_team_members ADD COLUMN role_summary TEXT",
+        "ALTER TABLE projects ADD COLUMN area_unit VARCHAR DEFAULT 'BRA'",
         """
         INSERT INTO project_attachments (project_id, filename, file_path, file_type, upload_date)
         SELECT p.id, 'Referanseprosjekt Krødsherad brannstasjon, Noresund.docx', '/static/project_attachments/3d617840e08b41de88828fce4eeb0088_Referanseprosjekt_Krødsherad_brannstasjon,_Noresund.docx', 'word', '2026-01-12T12:07:09.489513'
@@ -85,7 +87,13 @@ def get_openai_client():
             _openai_client = OpenAI(api_key=api_key)
     return _openai_client
 
-app = FastAPI(title="ØMF Prosjektbank v2")
+_enable_docs = os.getenv("ENABLE_API_DOCS", "false").lower() == "true"
+app = FastAPI(
+    title="ØMF Prosjektbank v2",
+    docs_url="/docs" if _enable_docs else None,
+    redoc_url="/redoc" if _enable_docs else None,
+    openapi_url="/openapi.json" if _enable_docs else None,
+)
 
 # Configure CORS for frontend
 origins = ["*"]
@@ -107,6 +115,15 @@ def health_check():
 def health():
     return {"status": "ok"}
 
+@app.post("/auth/login", response_model=auth.AuthStatusResponse)
+def auth_login(payload: auth.LoginRequest):
+    role, token = auth.verify_code_and_issue_token(payload.code)
+    return auth.AuthStatusResponse(authenticated=True, role=role, token=token)
+
+@app.get("/auth/me", response_model=auth.AuthStatusResponse)
+def auth_me(role: auth.RoleType = Depends(auth.require_viewer)):
+    return auth.AuthStatusResponse(authenticated=True, role=role)
+
 from fastapi.staticfiles import StaticFiles
 import os
 
@@ -126,41 +143,41 @@ def get_db():
     finally:
         db.close()
 
-@app.post("/projects/", response_model=schemas.Project)
+@app.post("/projects/", response_model=schemas.Project, dependencies=[Depends(auth.require_admin)])
 def create_project(project: schemas.ProjectCreate, db: Session = Depends(get_db)):
     return crud.create_project(db=db, project=project)
 
-@app.get("/projects/", response_model=List[schemas.Project])
-def read_projects(skip: int = 0, limit: int = 100, db: Session = Depends(get_db)):
+@app.get("/projects/", response_model=List[schemas.Project], dependencies=[Depends(auth.require_viewer)])
+def read_projects(skip: int = 0, limit: int = 500, db: Session = Depends(get_db)):
     projects = crud.get_projects(db, skip=skip, limit=limit)
     return projects
 
-@app.get("/projects/{project_id}", response_model=schemas.Project)
+@app.get("/projects/{project_id}", response_model=schemas.Project, dependencies=[Depends(auth.require_viewer)])
 def read_project(project_id: int, db: Session = Depends(get_db)):
     db_project = crud.get_project(db, project_id=project_id)
     if db_project is None:
         raise HTTPException(status_code=404, detail="Project not found")
     return db_project
 
-@app.put("/projects/{project_id}", response_model=schemas.Project)
+@app.put("/projects/{project_id}", response_model=schemas.Project, dependencies=[Depends(auth.require_admin)])
 def update_project(project_id: int, project: schemas.ProjectUpdate, db: Session = Depends(get_db)):
     db_project = crud.update_project(db, project_id=project_id, project=project)
     if db_project is None:
         raise HTTPException(status_code=404, detail="Project not found")
     return db_project
 
-@app.delete("/projects/{project_id}", response_model=schemas.Project)
+@app.delete("/projects/{project_id}", response_model=schemas.Project, dependencies=[Depends(auth.require_admin)])
 def delete_project(project_id: int, db: Session = Depends(get_db)):
     db_project = crud.delete_project(db, project_id=project_id)
     if db_project is None:
         raise HTTPException(status_code=404, detail="Project not found")
     return db_project
 
-@app.get("/types/", response_model=List[schemas.ProjectType])
+@app.get("/types/", response_model=List[schemas.ProjectType], dependencies=[Depends(auth.require_viewer)])
 def read_project_types(db: Session = Depends(get_db)):
     return crud.get_project_types(db)
 
-@app.get("/tags/", response_model=List[str])
+@app.get("/tags/", response_model=List[str], dependencies=[Depends(auth.require_viewer)])
 def read_tags(db: Session = Depends(get_db)):
     # Fetch all tags from all projects and return unique list
     # Postgres JSONB support allows aggregation but doing it in python for simplicity/portability
@@ -176,41 +193,41 @@ def read_tags(db: Session = Depends(get_db)):
                 
     return sorted(list(unique_tags))
 
-@app.get("/structured-tags/", response_model=List[schemas.Tag])
+@app.get("/structured-tags/", response_model=List[schemas.Tag], dependencies=[Depends(auth.require_viewer)])
 def read_structured_tags(db: Session = Depends(get_db)):
     return crud.get_structured_tags(db)
 
 # Employee / Team Endpoints
-@app.get("/employees/", response_model=List[schemas.Employee])
+@app.get("/employees/", response_model=List[schemas.Employee], dependencies=[Depends(auth.require_admin)])
 def read_employees(skip: int = 0, limit: int = 100, db: Session = Depends(get_db)):
     return crud.get_employees(db, skip=skip, limit=limit)
 
-@app.post("/employees/", response_model=schemas.Employee)
+@app.post("/employees/", response_model=schemas.Employee, dependencies=[Depends(auth.require_admin)])
 def create_employee(employee: schemas.EmployeeCreate, db: Session = Depends(get_db)):
     return crud.create_employee(db=db, employee=employee)
 
-@app.get("/employees/{employee_id}", response_model=schemas.EmployeeDetail)
+@app.get("/employees/{employee_id}", response_model=schemas.EmployeeDetail, dependencies=[Depends(auth.require_admin)])
 def read_employee(employee_id: int, db: Session = Depends(get_db)):
     db_employee = crud.get_employee(db, employee_id=employee_id)
     if not db_employee:
         raise HTTPException(status_code=404, detail="Employee not found")
     return db_employee
 
-@app.put("/employees/{employee_id}", response_model=schemas.Employee)
+@app.put("/employees/{employee_id}", response_model=schemas.Employee, dependencies=[Depends(auth.require_admin)])
 def update_employee(employee_id: int, employee: schemas.EmployeeUpdate, db: Session = Depends(get_db)):
     db_employee = crud.update_employee(db, employee_id=employee_id, employee=employee)
     if not db_employee:
         raise HTTPException(status_code=404, detail="Employee not found")
     return db_employee
 
-@app.delete("/employees/{employee_id}", response_model=schemas.Employee)
+@app.delete("/employees/{employee_id}", response_model=schemas.Employee, dependencies=[Depends(auth.require_admin)])
 def delete_employee(employee_id: int, db: Session = Depends(get_db)):
     db_employee = crud.delete_employee(db, employee_id=employee_id)
     if not db_employee:
         raise HTTPException(status_code=404, detail="Employee not found")
     return db_employee
 
-@app.post("/employees/{employee_id}/generate-bio")
+@app.post("/employees/{employee_id}/generate-bio", dependencies=[Depends(auth.require_admin)])
 def generate_employee_bio(employee_id: int, db: Session = Depends(get_db)):
     # Use schemas.EmployeeDetail or just get the object with relationships
     db_employee = crud.get_employee(db, employee_id=employee_id)
@@ -277,7 +294,7 @@ def generate_employee_bio(employee_id: int, db: Session = Depends(get_db)):
         # Log error but don't crash entirely if it's just an API issue
         return {"bio": f"Kunne ikke generere AI-tekst akkurat nå: {str(e)}"}
 
-@app.post("/projects/{project_id}/team", response_model=schemas.ProjectTeamMember)
+@app.post("/projects/{project_id}/team", response_model=schemas.ProjectTeamMember, dependencies=[Depends(auth.require_admin)])
 def add_team_member(project_id: int, member: schemas.ProjectTeamMemberCreate, db: Session = Depends(get_db)):
     # Verify project exists
     db_project = crud.get_project(db, project_id=project_id)
@@ -290,7 +307,7 @@ def add_team_member(project_id: int, member: schemas.ProjectTeamMemberCreate, db
         
     return db_member
 
-@app.post("/projects/{project_id}/attachments/", response_model=schemas.ProjectAttachment)
+@app.post("/projects/{project_id}/attachments/", response_model=schemas.ProjectAttachment, dependencies=[Depends(auth.require_admin)])
 async def upload_attachment(project_id: int, file: UploadFile = File(...), db: Session = Depends(get_db)):
     # Verify project
     db_project = crud.get_project(db, project_id=project_id)
@@ -328,7 +345,7 @@ async def upload_attachment(project_id: int, file: UploadFile = File(...), db: S
     
     return crud.create_project_attachment(db, att_in, project_id)
 
-@app.delete("/attachments/{attachment_id}", response_model=schemas.ProjectAttachment)
+@app.delete("/attachments/{attachment_id}", response_model=schemas.ProjectAttachment, dependencies=[Depends(auth.require_admin)])
 def delete_attachment(attachment_id: int, db: Session = Depends(get_db)):
     # Get attachment to find path
     db_att = db.query(models.ProjectAttachment).filter(models.ProjectAttachment.id == attachment_id).first()
@@ -346,7 +363,7 @@ def delete_attachment(attachment_id: int, db: Session = Depends(get_db)):
     return crud.delete_project_attachment(db, attachment_id)
 
 
-@app.post("/employees/upload-cv")
+@app.post("/employees/upload-cv", dependencies=[Depends(auth.require_admin)])
 async def upload_cv_pdf(file: UploadFile = File(...)):
     if file.content_type != "application/pdf":
         raise HTTPException(status_code=400, detail="File must be a PDF")
@@ -359,7 +376,7 @@ async def upload_cv_pdf(file: UploadFile = File(...)):
         
     return extracted_data
 
-@app.post("/api/upload")
+@app.post("/api/upload", dependencies=[Depends(auth.require_admin)])
 async def parse_project_pdf(file: UploadFile = File(...)):
     if file.content_type != "application/pdf":
         raise HTTPException(status_code=400, detail="File must be a PDF")
@@ -371,7 +388,7 @@ async def parse_project_pdf(file: UploadFile = File(...)):
 import uuid
 import shutil
 
-@app.post("/api/upload-image")
+@app.post("/api/upload-image", dependencies=[Depends(auth.require_admin)])
 async def upload_image(file: UploadFile = File(...)):
     if not file.content_type.startswith("image/"):
         raise HTTPException(status_code=400, detail="File must be an image")
@@ -409,8 +426,9 @@ def startup_event():
     db = SessionLocal()
     try:
         standard_types = [
-            "Barnehage", "Bolig", "Helse og omsorg", "Hotell", "Næring", 
-            "Offentlig", "Skole", "Spesialbygg", "Undervisning"
+            "Barnehage", "Beredskapsbygg", "Bolig", "Bolig og næring",
+            "Forretningsbygg", "Fritidsleiligheter", "Helse og omsorg", "Hotell",
+            "Industri og miljøbygg", "Kontor", "Næring", "Offentlig", "Skole", "Spesialbygg"
         ]
         
         for t_name in standard_types:
@@ -498,6 +516,9 @@ def startup_event():
         
         db.commit()
         print(f"Structured tags seeded: {tag_count} new tags added")
+
+        from cloud_seed_v2 import run_seed_v2_once
+        run_seed_v2_once(db)
         
     except Exception as e:
         print(f"Startup seeding error: {e}")

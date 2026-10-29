@@ -1,20 +1,27 @@
 'use client';
-import { API_URL, getStaticUrl } from '@/lib/api';
+import { API_URL, authFetch, getStaticUrl } from '@/lib/api';
+import { useAuth } from '@/context/AuthContext';
+import AdminOnlyGuard from '../../../components/AdminOnlyGuard';
 
 import { useEffect, useState } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 
 export default function EmployeeDetailPage() {
+    const { isAdmin } = useAuth();
     const params = useParams();
     const router = useRouter();
     const [employee, setEmployee] = useState<any>(null);
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
+        if (!isAdmin) {
+            setLoading(false);
+            return;
+        }
         if (params.id) {
-            fetch(`${API_URL}/employees/${params.id}`)
-                .then(res => res.json())
+            authFetch(`${API_URL}/employees/${params.id}`)
+                .then(res => (res.ok ? res.json() : null))
                 .then(data => {
                     setEmployee(data);
                     setLoading(false);
@@ -24,8 +31,9 @@ export default function EmployeeDetailPage() {
                     setLoading(false);
                 });
         }
-    }, [params.id]);
+    }, [params.id, isAdmin]);
 
+    if (!isAdmin) return <AdminOnlyGuard><div /></AdminOnlyGuard>;
     if (loading) return <div className="p-8 text-center text-gray-500">Laster...</div>;
     if (!employee) return <div className="p-8 text-center text-red-500">Ikke funnet.</div>;
 

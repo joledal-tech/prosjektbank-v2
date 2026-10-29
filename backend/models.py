@@ -39,6 +39,7 @@ class Project(Base):
     performed_by = Column(String, nullable=True)  # Datterselskap
     
     area_m2 = Column(Integer, nullable=True)
+    area_unit = Column(String, nullable=True, default="BRA") # "BRA", "BTA", or "NONE"
     contract_value_mnok = Column(Float, nullable=True)
     
     certification = Column(String, nullable=True) # BREEAM, etc.

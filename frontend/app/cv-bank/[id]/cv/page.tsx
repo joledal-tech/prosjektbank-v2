@@ -1,5 +1,7 @@
 'use client';
-import { API_URL, getStaticUrl } from '@/lib/api';
+import { API_URL, authFetch, getStaticUrl } from '@/lib/api';
+import { useAuth } from '@/context/AuthContext';
+import AdminOnlyGuard from '../../../../components/AdminOnlyGuard';
 
 import { useEffect, useState } from 'react';
 import { useParams, useRouter } from 'next/navigation';
@@ -7,6 +9,7 @@ import Link from 'next/link';
 import { EmployeePDF } from '../../../../components/EmployeePDF';
 
 export default function CompleteCVPage() {
+    const { isAdmin } = useAuth();
     const params = useParams();
     const router = useRouter();
     const [employee, setEmployee] = useState<any>(null);
@@ -27,9 +30,13 @@ export default function CompleteCVPage() {
     });
 
     useEffect(() => {
+        if (!isAdmin) {
+            setLoading(false);
+            return;
+        }
         if (params.id) {
-            fetch(`${API_URL}/employees/${params.id}`)
-                .then(res => res.json())
+            authFetch(`${API_URL}/employees/${params.id}`)
+                .then(res => (res.ok ? res.json() : null))
                 .then(data => {
                     setEmployee(data);
                     setLoading(false);
@@ -39,7 +46,7 @@ export default function CompleteCVPage() {
                     setLoading(false);
                 });
         }
-    }, [params.id]);
+    }, [params.id, isAdmin]);
 
     const openEditModal = () => {
         setEditForm({
@@ -63,7 +70,7 @@ export default function CompleteCVPage() {
 
     const saveEdit = async () => {
         try {
-            const res = await fetch(`${API_URL}/employees/${employee.id}`, {
+            const res = await authFetch(`${API_URL}/employees/${employee.id}`, {
                 method: 'PUT',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(editForm)
@@ -103,7 +110,7 @@ export default function CompleteCVPage() {
     const generateBioWithAI = async () => {
         setIsGeneratingBio(true);
         try {
-            const res = await fetch(`${API_URL}/employees/${employee.id}/generate-bio`, {
+            const res = await authFetch(`${API_URL}/employees/${employee.id}/generate-bio`, {
                 method: 'POST',
             });
             const data = await res.json();
@@ -150,6 +157,7 @@ export default function CompleteCVPage() {
         }
     };
 
+    if (!isAdmin) return <AdminOnlyGuard><div /></AdminOnlyGuard>;
     if (loading) return <div className="p-8 text-center text-gray-500">Laster...</div>;
     if (!employee) return <div className="p-8 text-center text-red-500">Ikke funnet.</div>;
 

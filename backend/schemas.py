@@ -36,6 +36,7 @@ class ProjectBase(BaseModel):
     contract_type: Optional[str] = None
     performed_by: Optional[str] = None
     area_m2: Optional[int] = None
+    area_unit: Optional[str] = "BRA"
     contract_value_mnok: Optional[float] = None
     certification: Optional[str] = None
     contact_person: Optional[str] = None

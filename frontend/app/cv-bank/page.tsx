@@ -1,5 +1,7 @@
 'use client';
-import { API_URL, getStaticUrl } from '@/lib/api';
+import { API_URL, authFetch, getStaticUrl } from '@/lib/api';
+import { useAuth } from '@/context/AuthContext';
+import AdminOnlyGuard from '../../components/AdminOnlyGuard';
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
@@ -17,15 +19,16 @@ interface Employee {
 }
 
 export default function CVBankIndex() {
+    const { isAdmin } = useAuth();
     const [employees, setEmployees] = useState<Employee[]>([]);
     const [loading, setLoading] = useState(true);
     const [isModalOpen, setIsModalOpen] = useState(false);
 
     const fetchEmployees = () => {
-        fetch(`${API_URL}/employees/`)
-            .then((res) => res.json())
+        authFetch(`${API_URL}/employees/`)
+            .then((res) => (res.ok ? res.json() : []))
             .then((data) => {
-                setEmployees(data);
+                setEmployees(Array.isArray(data) ? data : []);
                 setLoading(false);
             })
             .catch((err) => {
@@ -35,10 +38,15 @@ export default function CVBankIndex() {
     };
 
     useEffect(() => {
+        if (!isAdmin) {
+            setLoading(false);
+            return;
+        }
         fetchEmployees();
-    }, []);
+    }, [isAdmin]);
 
-    if (loading) return <div className="text-center mt-10 text-white">Laster CV-bank...</div>;
+    if (!isAdmin) return <AdminOnlyGuard><div /></AdminOnlyGuard>;
+    if (loading) return <div className="text-center mt-10 text-omf-dark dark:text-white">Laster CV-bank...</div>;
 
     return (
         <div>

@@ -152,6 +152,10 @@ def parse_pdf(file_content: bytes) -> dict:
          area_val = find_value_regex(["Areal", "BTA", "BRA"], text)
          
     if area_val:
+        if "bta" in area_val.lower():
+            extracted['area_unit'] = "BTA"
+        elif "bra" in area_val.lower():
+            extracted['area_unit'] = "BRA"
         # OCR Cleanup: "5.5570 m*" -> "5570" or "5 570"
         # Aggressive cleanup: remove non-digits first, but keep dot/comma if potentially decimal
         try:

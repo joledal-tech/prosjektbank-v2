@@ -1,5 +1,5 @@
 'use client';
-import { API_URL, getStaticUrl } from '../lib/api';
+import { API_URL, authFetch, getStaticUrl } from '../lib/api';
 
 import { useState, useEffect } from 'react';
 import CreatableSelect from 'react-select/creatable';
@@ -160,6 +160,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
         contract_type: initialData?.contract_type || '',
         performed_by: initialData?.performed_by || '',
         area_m2: initialData?.area_m2 || '',
+        area_unit: initialData?.area_unit || 'BRA',
         contract_value_mnok: initialData?.contract_value_mnok || '',
         certification: initialData?.certification || '',
         contact_person: initialData?.contact_person || '',
@@ -174,9 +175,10 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
     // Fetch types and tags on mount
     useEffect(() => {
         // Fetch structured tags
-        fetch(`${API_URL}/structured-tags/`)
+        authFetch(`${API_URL}/structured-tags/`)
             .then(res => res.json())
             .then((data: any[]) => {
+                if (!Array.isArray(data)) return;
                 // Group by category
                 const grouped: { [key: string]: any[] } = {};
                 data.forEach(tag => {
@@ -192,9 +194,10 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
             })
             .catch(err => console.error("Failed to fetch structured tags", err));
 
-        fetch(`${API_URL}/types/`)
+        authFetch(`${API_URL}/types/`)
             .then(res => res.json())
             .then((data: ProjectType[]) => {
+                if (!Array.isArray(data)) return;
                 const options = data
                     .filter((t: any) => t.name && t.name.length < 30)
                     .map((t: any) => ({ value: t.name, label: t.name }));
@@ -202,9 +205,10 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
             })
             .catch(err => console.error("Failed to fetch types", err));
 
-        fetch(`${API_URL}/tags/`)
+        authFetch(`${API_URL}/tags/`)
             .then(res => res.json())
             .then((data: string[]) => {
+                if (!Array.isArray(data)) return;
                 setExistingTags(data.map(t => ({ value: t, label: t })));
             })
             .catch(err => console.error("Failed to fetch tags", err));
@@ -239,7 +243,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
 
         try {
             // 1. Parse PDF
-            const res = await fetch(`${API_URL}/api/upload`, {
+            const res = await authFetch(`${API_URL}/api/upload`, {
                 method: 'POST',
                 body: body
             });
@@ -259,6 +263,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
                 contract_type: data.contract_type || '',
                 performed_by: data.performed_by || '',
                 area_m2: data.area_m2 || 0,
+                area_unit: data.area_unit || 'BRA',
                 contract_value_mnok: data.contract_value_mnok || 0,
                 client: data.client || '',
                 certification: data.certification || '',
@@ -298,7 +303,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
             // 3. Create Project
             setUploadFeedback({ type: 'success', message: 'PDF analysert. Oppretter prosjekt...' });
 
-            const createRes = await fetch(`${API_URL}/projects/`, {
+            const createRes = await authFetch(`${API_URL}/projects/`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -336,7 +341,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
         formData.append('file', file);
 
         try {
-            const res = await fetch(`${API_URL}/projects/${initialData.id}/attachments/`, {
+            const res = await authFetch(`${API_URL}/projects/${initialData.id}/attachments/`, {
                 method: 'POST',
                 body: formData
             });
@@ -382,7 +387,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
         if (!confirm('Er du sikker på at du vil slette dette vedlegget?')) return;
 
         try {
-            const res = await fetch(`${API_URL}/attachments/${id}`, {
+            const res = await authFetch(`${API_URL}/attachments/${id}`, {
                 method: 'DELETE'
             });
 
@@ -418,7 +423,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
                     formDataImg.append('file', img);
 
                     try {
-                        const resImg = await fetch(`${API_URL}/api/upload-image`, {
+                        const resImg = await authFetch(`${API_URL}/api/upload-image`, {
                             method: 'POST',
                             body: formDataImg
                         });
@@ -446,7 +451,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
                 images: finalImages // Send the updated list of images
             };
 
-            const res = await fetch(url, {
+            const res = await authFetch(url, {
                 method,
                 headers: {
                     'Content-Type': 'application/json',
@@ -475,7 +480,7 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
 
         setLoading(true);
         try {
-            const res = await fetch(`${API_URL}/projects/${initialData.id}`, {
+            const res = await authFetch(`${API_URL}/projects/${initialData.id}`, {
                 method: 'DELETE',
             });
 
@@ -669,13 +674,24 @@ export default function ProjectForm({ initialData, isEdit = false }: ProjectForm
                 <div className="space-y-4">
                     <h3 className="font-semibold text-lg text-gray-700">Detaljer</h3>
 
-                    <div className="grid grid-cols-2 gap-4">
+                    <div className="grid grid-cols-3 gap-3">
                         <div>
                             <label className="block text-sm font-medium text-gray-700 mb-1">Areal (m²)</label>
                             <input
                                 type="number" name="area_m2" value={formData.area_m2} onChange={handleChange}
                                 className="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-omf-cyan text-gray-900 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-100"
                             />
+                        </div>
+                        <div>
+                            <label className="block text-sm font-medium text-gray-700 mb-1">Arealtype</label>
+                            <select
+                                name="area_unit" value={formData.area_unit} onChange={handleChange}
+                                className="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-omf-cyan text-gray-900 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-100"
+                            >
+                                <option value="BRA">BRA</option>
+                                <option value="BTA">BTA</option>
+                                <option value="NONE">Kun m²</option>
+                            </select>
                         </div>
                         <div>
                             <label className="block text-sm font-medium text-gray-700 mb-1">MNOK</label>

@@ -1,17 +1,36 @@
 'use client';
-import { API_URL, getStaticUrl } from '@/lib/api';
+import { API_URL, authFetch, getStaticUrl } from '@/lib/api';
+import { useAuth } from '@/context/AuthContext';
 
 import { useEffect, useState, useMemo } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
-import { PencilSquareIcon, EyeIcon } from '@heroicons/react/24/outline';
+import {
+    PencilSquareIcon,
+    EyeIcon,
+    ArrowDownTrayIcon,
+    DocumentTextIcon,
+    CheckBadgeIcon,
+} from '@heroicons/react/24/outline';
 import { ProjectPDF } from '../../../components/ProjectPDF';
 import { PDFPreviewModal } from '../../../components/PDFPreviewModal';
+import {
+    AreaUnitType,
+    CLASSIC_OMF_LAYOUTS,
+    ContractValueMode,
+    DEFAULT_PDF_LAYOUT,
+    ENABLE_MODERN_PDF_BY_DEFAULT,
+    getContractValueSummary,
+    MODERN_OMF_LAYOUTS,
+    ProjectPdfLayoutId,
+} from '@/lib/pdfConfig';
+import { getOmfProjectTypeStyle, getOmfTagCategoryStyle } from '@/lib/omfPalette';
 
 // Removed PDFDownloadLink dynamic import in favor of manual handling
 
 export default function ProjectDetailPage() {
+    const { isAdmin } = useAuth();
     const params = useParams();
     const router = useRouter();
     const [project, setProject] = useState<any>(null);
@@ -35,7 +54,7 @@ export default function ProjectDetailPage() {
     const submitTeamMember = async () => {
         setIsAddingMember(true);
         try {
-            const res = await fetch(`${API_URL}/projects/${project.id}/team`, {
+            const res = await authFetch(`${API_URL}/projects/${project.id}/team`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -76,8 +95,10 @@ export default function ProjectDetailPage() {
         showContact: true,
         showDescription: true,
         showRole: true,
-        showRelevance: false,
+        showRelevance: true,
         showChallenges: false,
+        areaUnit: 'BRA' as AreaUnitType,
+        contractValueMode: 'NOMINAL' as ContractValueMode,
     });
 
     const resolveImageUrl = (url: string) => {
@@ -97,10 +118,13 @@ export default function ProjectDetailPage() {
 
     useEffect(() => {
         if (params.id) {
-            fetch(`${API_URL}/projects/${params.id}`)
-                .then(res => res.json())
+            authFetch(`${API_URL}/projects/${params.id}`)
+                .then(res => (res.ok ? res.json() : null))
                 .then(data => {
                     setProject(data);
+                    if (data?.area_unit) {
+                        setPdfOptions(prev => ({ ...prev, areaUnit: data.area_unit as AreaUnitType }));
+                    }
                     setLoading(false);
                 })
                 .catch(err => {
@@ -157,7 +181,7 @@ export default function ProjectDetailPage() {
         }
     }, [project]);
 
-    const [pdfLayout, setPdfLayout] = useState('standard');
+    const [pdfLayout, setPdfLayout] = useState<ProjectPdfLayoutId>(DEFAULT_PDF_LAYOUT);
     const [selectedImageIndices, setSelectedImageIndices] = useState<Set<number>>(new Set());
 
     // Memoize the PDF project data to avoid constant regeneration
@@ -173,10 +197,24 @@ export default function ProjectDetailPage() {
         };
     }, [project, pdfImages]);
 
+    const sortedAttachments = useMemo(() => {
+        if (!project?.attachments) return [];
+        const rank = (fn: string) => {
+            const low = (fn || '').toLowerCase();
+            if (low.includes('attest')) return 0;
+            if (low.includes('sertifikat')) return 1;
+            if (low.endsWith('.pdf')) return 2;
+            return 3;
+        };
+        return [...project.attachments].sort((a: any, b: any) => rank(a.filename) - rank(b.filename));
+    }, [project?.attachments]);
+
     if (loading) return <div>Laster...</div>;
     if (!project) return <div>Ikke funnet.</div>;
 
-    const pdfFileName = project ? `${project.name.replace(/\s+/g, '_')}_referanse.pdf` : 'prosjekt.pdf';
+    const pdfFileName = project
+        ? `${project.name.replace(/\s+/g, ' ').trim().replace(/\s+/g, '_')}_referanse.pdf`
+        : 'prosjekt.pdf';
 
     // Helper to get selected images for PDF
     const getSelectedImagesForPdf = () => {
@@ -222,53 +260,83 @@ export default function ProjectDetailPage() {
         }
     };
 
+    const typePalette = getOmfProjectTypeStyle(project.type);
+
     return (
-        <div className="bg-white dark:bg-gray-800 rounded shadow p-8 max-w-6xl mx-auto border border-gray-100 dark:border-gray-700">
+        <div className="bg-white dark:bg-[#0B2238] rounded-[12px] shadow-xs overflow-hidden max-w-6xl mx-auto border border-[#011627]/[0.09] dark:border-white/[0.10]">
+            <div
+                className="h-1 w-full"
+                style={{ backgroundColor: typePalette.barHex }}
+                aria-hidden="true"
+            />
+            <div className="p-6 sm:p-8">
             {/* Top Actions */}
             <div className="flex justify-between items-center mb-6">
-                <button onClick={() => router.back()} className="text-gray-500 dark:text-gray-400 hover:underline">&larr; Tilbake</button>
-                <div className="flex gap-4">
-                    <Link
-                        href={`/project/${project.id}/edit`}
-                        className="flex items-center gap-2 px-4 py-2 bg-white dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-sm text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-600 from-neutral-50 shadow-sm transition-colors"
-                    >
-                        <PencilSquareIcon className="h-4 w-4" />
-                        Rediger
-                    </Link>
-                </div>
+                <button
+                    onClick={() => router.back()}
+                    className="text-sm font-medium text-[#475569] dark:text-[#94A3B8] hover:text-[#011627] dark:hover:text-white hover:underline cursor-pointer"
+                >
+                    &larr; Tilbake til oversikt
+                </button>
+                {isAdmin && (
+                    <div className="flex gap-4">
+                        <Link
+                            href={`/project/${project.id}/edit`}
+                            className="flex items-center gap-2 px-4 py-2 bg-white dark:bg-[#12314E] border border-[#011627]/[0.14] dark:border-white/[0.14] rounded-[6px] text-[#011627] dark:text-white hover:bg-[#FAF9F6] dark:hover:bg-[#173B5E] shadow-2xs text-sm font-medium transition-colors"
+                        >
+                            <PencilSquareIcon className="h-4 w-4" />
+                            Rediger
+                        </Link>
+                    </div>
+                )}
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 {/* Main Content */}
                 <div className="lg:col-span-2 space-y-6">
-                    <h1 className="text-4xl font-bold uppercase text-omf-dark dark:text-white">{project.name}</h1>
-                    <span className="inline-block bg-blue-50 text-omf-cyan px-3 py-1 rounded text-sm font-semibold tracking-wide uppercase">
+                    <h1 className="text-3xl sm:text-4xl font-bold uppercase tracking-[-0.022em] leading-[1.08] text-[#011627] dark:text-white">
+                        {project.name?.replace(/\s+/g, ' ').trim()}
+                    </h1>
+                    <span
+                        className={`inline-block px-3 py-1 rounded-[4px] text-xs font-bold tracking-[0.06em] uppercase ${typePalette.badgeClass}`}
+                    >
                         {project.type}
                     </span>
 
                     {/* Structured Tags Display */}
                     {project.structured_tags && project.structured_tags.length > 0 && (
-                        <div className="space-y-4 mt-4 mb-6 border-t border-gray-100 dark:border-gray-600 pt-4">
+                        <div className="space-y-4 mt-4 mb-6 border-t border-[#011627]/[0.08] dark:border-white/[0.10] pt-4">
                             {Object.entries(
                                 project.structured_tags.reduce((acc: any, tag: any) => {
-                                    const cat = tag.category.split(')')[0]; // Use short category name (A, B, C...) or full? Full is better for context.
-                                    // Use full category name
                                     if (!acc[tag.category]) acc[tag.category] = [];
                                     acc[tag.category].push(tag);
                                     return acc;
                                 }, {})
-                            ).sort().map(([category, tags]: [string, any]) => (
-                                <div key={category}>
-                                    <h5 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">{category}</h5>
-                                    <div className="flex flex-wrap gap-2">
-                                        {tags.map((tag: any) => (
-                                            <span key={tag.id} className="px-2 py-1 bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-200 text-xs rounded border border-blue-100 dark:border-blue-800 font-medium">
-                                                {tag.name}
-                                            </span>
-                                        ))}
+                            ).sort().map(([category, tags]: [string, any]) => {
+                                const catStyle = getOmfTagCategoryStyle(category);
+                                return (
+                                    <div key={category}>
+                                        <h5 className="text-[11px] font-bold text-[#475569] dark:text-[#94A3B8] uppercase tracking-[0.06em] mb-2 flex items-center gap-1.5">
+                                            <span
+                                                className="w-1.5 h-1.5 rounded-full shrink-0"
+                                                style={{ backgroundColor: catStyle.barHex }}
+                                                aria-hidden="true"
+                                            />
+                                            {category}
+                                        </h5>
+                                        <div className="flex flex-wrap gap-2">
+                                            {tags.map((tag: any) => (
+                                                <span
+                                                    key={tag.id}
+                                                    className={`px-2.5 py-1 text-xs rounded-[4px] font-medium ${catStyle.badgeClass}`}
+                                                >
+                                                    {tag.name}
+                                                </span>
+                                            ))}
+                                        </div>
                                     </div>
-                                </div>
-                            ))}
+                                );
+                            })}
                         </div>
                     )}
 
@@ -281,11 +349,11 @@ export default function ProjectDetailPage() {
                                 </span>
                             ))}
                         </div>
-                    ) : (
+                    ) : isAdmin ? (
                         <div className="mt-2 text-sm text-gray-400 italic">
                             Ingen emneknagger. <Link href={`/project/${project.id}/edit`} className="underline hover:text-omf-cyan">Legg til</Link>
                         </div>
-                    )}
+                    ) : null}
 
                     {/* Image - Natural Aspect Ratio */}
                     <div className="bg-gray-100 rounded overflow-hidden relative group min-h-[200px]">
@@ -340,52 +408,158 @@ export default function ProjectDetailPage() {
                         </div>
                     )}
 
-                    {/* ØMF-Team Section */}
-                    <div className="mt-8">
-                        <div className="flex justify-between items-center border-b border-omf-lime pb-2 mb-4">
-                            <h3 className="text-xl font-bold uppercase text-omf-dark dark:text-gray-100">ØMF-Team</h3>
-                            <button
-                                onClick={() => setShowAddTeamModal(true)}
-                                className="text-sm bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 px-3 py-1 rounded text-omf-dark dark:text-gray-200"
-                            >
-                                + Legg til person
-                            </button>
+                    {project.relevance && (
+                        <div className="prose max-w-none text-gray-700 dark:text-gray-300 mt-8">
+                            <h3 className="text-xl font-bold uppercase text-omf-dark dark:text-gray-100 border-b border-omf-lime pb-2 mb-4">Relevans</h3>
+                            <p className="whitespace-pre-wrap">{project.relevance}</p>
                         </div>
+                    )}
 
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                            {project.team_members && project.team_members.map((member: any) => (
-                                <div key={member.id} className="flex items-start gap-3 p-4 bg-gray-50 dark:bg-gray-700 rounded border border-gray-100 dark:border-gray-600">
-                                    <div className="w-12 h-12 bg-gray-200 dark:bg-gray-600 rounded-full flex items-center justify-center text-xl overflow-hidden">
-                                        {member.employee?.image_url ?
-                                            <img src={member.employee.image_url} className="w-full h-full object-cover" /> :
-                                            <span>{member.employee?.name?.charAt(0)}</span>
-                                        }
-                                    </div>
-                                    <div>
-                                        <Link href={`/cv-bank/${member.employee_id}`} className="font-bold text-omf-dark dark:text-white hover:text-omf-cyan hover:underline">
-                                            {member.employee?.name}
-                                        </Link>
-                                        <div className="text-sm text-omf-cyan font-semibold uppercase">{member.role}</div>
-                                        <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-                                            {member.employee?.email && <div>{member.employee.email}</div>}
-                                            {member.employee?.phone && <div>{member.employee.phone}</div>}
+                    {project.challenges && (
+                        <div className="prose max-w-none text-gray-700 dark:text-gray-300 mt-8">
+                            <h3 className="text-xl font-bold uppercase text-omf-dark dark:text-gray-100 border-b border-omf-lime pb-2 mb-4">Utfordringer</h3>
+                            <p className="whitespace-pre-wrap">{project.challenges}</p>
+                        </div>
+                    )}
+
+                    {/* Original Reference Files, Attester & BREEAM Certificates */}
+                    {sortedAttachments.length > 0 && (
+                        <div className="mt-8">
+                            <div className="flex justify-between items-center border-b border-omf-lime pb-2 mb-4">
+                                <h3 className="text-xl font-bold uppercase text-omf-dark dark:text-gray-100">
+                                    Originalfiler, attester og sertifikater
+                                </h3>
+                                <span className="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 tabular-nums">
+                                    {sortedAttachments.length} {sortedAttachments.length === 1 ? 'dokument' : 'dokumenter'}
+                                </span>
+                            </div>
+
+                            <div className="divide-y divide-gray-100 dark:divide-gray-700 border border-gray-200/80 dark:border-gray-700 rounded-md bg-gray-50/60 dark:bg-gray-800/60">
+                                {sortedAttachments.map((att: any) => {
+                                    const fn = att.filename || 'Dokument';
+                                    const low = fn.toLowerCase();
+                                    const isAttest = low.includes('attest');
+                                    const isCert = low.includes('sertifikat');
+                                    const isPdf = att.file_type === 'pdf' || low.endsWith('.pdf');
+                                    const fileUrl = getStaticUrl(att.file_path);
+
+                                    let categoryLabel = isPdf ? 'Referanseark (PDF)' : 'Grunnlag (Word)';
+                                    let badgeClass = 'bg-blue-50 text-omf-cyan border-blue-200/70 dark:bg-omf-cyan/15 dark:border-omf-cyan/30';
+                                    if (isAttest) {
+                                        categoryLabel = 'Byggherreattest';
+                                        badgeClass = 'bg-emerald-50 text-omf-green dark:text-emerald-300 border-emerald-200/80 dark:bg-emerald-950/50 dark:border-emerald-800/60';
+                                    } else if (isCert) {
+                                        categoryLabel = 'Miljø- / BREEAM-sertifikat';
+                                        badgeClass = 'bg-amber-50 text-amber-800 dark:text-amber-200 border-amber-200/80 dark:bg-amber-950/40 dark:border-amber-800/60';
+                                    }
+
+                                    return (
+                                        <div
+                                            key={att.id}
+                                            className="p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-white dark:hover:bg-gray-700/60 transition-colors"
+                                        >
+                                            <div className="flex items-start gap-3 min-w-0">
+                                                {isAttest || isCert ? (
+                                                    <CheckBadgeIcon className="h-5 w-5 text-omf-green dark:text-emerald-400 shrink-0 mt-0.5" />
+                                                ) : (
+                                                    <DocumentTextIcon className="h-5 w-5 text-omf-cyan shrink-0 mt-0.5" />
+                                                )}
+                                                <div className="min-w-0">
+                                                    <div className="font-medium text-sm text-gray-900 dark:text-gray-100 break-words">
+                                                        {fn}
+                                                    </div>
+                                                    <span className={`inline-block mt-1 text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded border ${badgeClass}`}>
+                                                        {categoryLabel}
+                                                    </span>
+                                                </div>
+                                            </div>
+
+                                            <div className="flex items-center gap-2 shrink-0 self-end sm:self-center">
+                                                {isPdf && (
+                                                    <a
+                                                        href={fileUrl}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="px-3 py-1.5 text-xs font-semibold rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:border-omf-cyan hover:text-omf-cyan transition-colors flex items-center gap-1.5"
+                                                    >
+                                                        <EyeIcon className="h-3.5 w-3.5" />
+                                                        Åpne
+                                                    </a>
+                                                )}
+                                                <a
+                                                    href={fileUrl}
+                                                    download={fn}
+                                                    className="px-3 py-1.5 text-xs font-semibold rounded bg-omf-dark dark:bg-omf-cyan text-white hover:opacity-90 transition-opacity flex items-center gap-1.5"
+                                                >
+                                                    <ArrowDownTrayIcon className="h-3.5 w-3.5" />
+                                                    Last ned
+                                                </a>
+                                            </div>
+                                        </div>
+                                    );
+                                })}
+                            </div>
+                        </div>
+                    )}
+
+                    {/* ØMF-Team Section */}
+                    {(isAdmin || (project.team_members && project.team_members.length > 0)) && (
+                        <div className="mt-8">
+                            <div className="flex justify-between items-center border-b border-omf-lime pb-2 mb-4">
+                                <h3 className="text-xl font-bold uppercase text-omf-dark dark:text-gray-100">ØMF-Team</h3>
+                                {isAdmin && (
+                                    <button
+                                        onClick={() => setShowAddTeamModal(true)}
+                                        className="text-sm bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 px-3 py-1 rounded text-omf-dark dark:text-gray-200 cursor-pointer"
+                                    >
+                                        + Legg til person
+                                    </button>
+                                )}
+                            </div>
+
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                {project.team_members && project.team_members.map((member: any) => (
+                                    <div key={member.id} className="flex items-start gap-3 p-4 bg-gray-50 dark:bg-gray-700 rounded border border-gray-100 dark:border-gray-600">
+                                        <div className="w-12 h-12 bg-gray-200 dark:bg-gray-600 rounded-full flex items-center justify-center text-xl overflow-hidden">
+                                            {member.employee?.image_url ?
+                                                <img src={getStaticUrl(member.employee.image_url)} className="w-full h-full object-cover" /> :
+                                                <span>{member.employee?.name?.charAt(0)}</span>
+                                            }
+                                        </div>
+                                        <div>
+                                            {isAdmin ? (
+                                                <Link href={`/cv-bank/${member.employee_id}`} className="font-bold text-omf-dark dark:text-white hover:text-omf-cyan hover:underline">
+                                                    {member.employee?.name}
+                                                </Link>
+                                            ) : (
+                                                <div className="font-bold text-omf-dark dark:text-white">
+                                                    {member.employee?.name}
+                                                </div>
+                                            )}
+                                            <div className="text-sm text-omf-cyan font-semibold uppercase">{member.role}</div>
+                                            <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">
+                                                {member.employee?.email && <div>{member.employee.email}</div>}
+                                                {member.employee?.phone && <div>{member.employee.phone}</div>}
+                                            </div>
                                         </div>
                                     </div>
-                                </div>
-                            ))}
-                            {(!project.team_members || project.team_members.length === 0) && (
-                                <div className="text-gray-500 text-sm italic col-span-2">
-                                    Ingen personer lagt til i teamet ennå.
-                                </div>
-                            )}
+                                ))}
+                                {(!project.team_members || project.team_members.length === 0) && (
+                                    <div className="text-gray-500 text-sm italic col-span-2">
+                                        Ingen personer lagt til i teamet ennå.
+                                    </div>
+                                )}
+                            </div>
                         </div>
-                    </div>
+                    )}
                 </div>
 
                 {/* Sidebar / Facts */}
-                <div className="space-y-8">
-                    <div className="bg-gray-50 dark:bg-gray-700 p-6 rounded border border-gray-100 dark:border-gray-600">
-                        <h3 className="text-lg font-bold text-omf-dark dark:text-gray-100 mb-4 border-b dark:border-gray-600 pb-2">Prosjektfakta</h3>
+                <div className="space-y-6">
+                    <div className="bg-[#FAF9F6] dark:bg-[#071D30] p-6 rounded-[10px] border border-[#011627]/[0.09] dark:border-white/[0.10] border-t-[3px] border-t-[#02547B] dark:border-t-omf-cyan">
+                        <h3 className="text-base font-bold uppercase tracking-[0.04em] text-[#011627] dark:text-white mb-4 border-b border-[#011627]/[0.08] dark:border-white/[0.10] pb-2">
+                            Prosjektfakta
+                        </h3>
 
                         <dl className="space-y-3 text-sm">
                             <div className="flex justify-between">
@@ -398,20 +572,65 @@ export default function ProjectDetailPage() {
                             </div>
                             <div className="flex justify-between">
                                 <dt className="text-gray-500 dark:text-gray-400">Areal</dt>
-                                <dd className="font-medium text-gray-900 dark:text-gray-200">{project.area_m2?.toLocaleString('no-NO')} m²</dd>
+                                <dd className="font-medium text-gray-900 dark:text-gray-200 tabular-nums">
+                                    {project.area_m2
+                                        ? `${project.area_m2.toLocaleString('no-NO')} m²${
+                                              project.area_unit && project.area_unit !== 'NONE'
+                                                  ? ` (${project.area_unit})`
+                                                  : ''
+                                          }`
+                                        : '–'}
+                                </dd>
                             </div>
-                            <div className="flex justify-between">
+                            <div className="flex justify-between items-start">
                                 <dt className="text-gray-500 dark:text-gray-400">Kontraktsverdi</dt>
-                                <dd className="font-medium text-gray-900 dark:text-gray-200">{project.contract_value_mnok} MNOK</dd>
+                                <dd className="text-right tabular-nums">
+                                    {(() => {
+                                        const contractSummary = getContractValueSummary(
+                                            project.contract_value_mnok,
+                                            project.time_frame
+                                        );
+                                        if (!contractSummary) {
+                                            return (
+                                                <span className="font-medium text-gray-900 dark:text-gray-200">
+                                                    –
+                                                </span>
+                                            );
+                                        }
+                                        return (
+                                            <div>
+                                                <div className="font-medium text-gray-900 dark:text-gray-200">
+                                                    {contractSummary.nominalFormatted}
+                                                </div>
+                                                <div className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+                                                    Indeksreg. ({contractSummary.referenceYear}):{' '}
+                                                    <span className="font-semibold text-gray-700 dark:text-gray-300">
+                                                        {contractSummary.indexedFormatted}
+                                                    </span>
+                                                    {contractSummary.isAdjusted &&
+                                                    contractSummary.completionYear
+                                                        ? ` (+${contractSummary.percentIncrease.toLocaleString('no-NO')} %)`
+                                                        : ''}
+                                                </div>
+                                            </div>
+                                        );
+                                    })()}
+                                </dd>
                             </div>
                             <div className="flex justify-between">
                                 <dt className="text-gray-500 dark:text-gray-400">Entreprise</dt>
-                                <dd className="font-medium text-gray-900 dark:text-gray-200">{project.contract_type}</dd>
+                                <dd className="font-medium text-right text-gray-900 dark:text-gray-200">{project.contract_type || '–'}</dd>
                             </div>
                             <div className="flex justify-between">
                                 <dt className="text-gray-500 dark:text-gray-400">Utført av</dt>
-                                <dd className="font-medium text-right text-gray-900 dark:text-gray-200">{project.performed_by}</dd>
+                                <dd className="font-medium text-right text-gray-900 dark:text-gray-200">{project.performed_by || '–'}</dd>
                             </div>
+                            {project.certification && (
+                                <div className="flex justify-between gap-3">
+                                    <dt className="text-gray-500 dark:text-gray-400 shrink-0">Miljø / Sertifisering</dt>
+                                    <dd className="font-medium text-right text-omf-green dark:text-emerald-300">{project.certification}</dd>
+                                </div>
+                            )}
 
                             {/* New Contact Fields */}
                             {(project.client) && (
@@ -442,27 +661,120 @@ export default function ProjectDetailPage() {
                     </div>
 
                     {/* PDF Generation Controls */}
-                    <div className="bg-omf-dark text-white p-6 rounded shadow-lg">
+                    <div className="bg-omf-dark text-white p-6 rounded-[10px] border border-white/[0.10] border-t-4 border-t-omf-lime shadow-lg">
                         <h3 className="text-lg font-bold mb-4 text-omf-cyan">Lag Referanseark (PDF)</h3>
 
                         {/* Layout Selector */}
-                        <div className="mb-6">
-                            <label className="block text-sm font-semibold text-gray-300 mb-2">Velg Layout</label>
+                        <div className="mb-4">
+                            <label className="block text-sm font-semibold text-gray-300 mb-1.5">
+                                Velg bildeoppsett (Dagens ØMF-mal)
+                            </label>
                             <select
                                 value={pdfLayout}
-                                onChange={(e) => setPdfLayout(e.target.value)}
-                                className="w-full bg-gray-700 text-white border border-gray-600 rounded px-3 py-2 focus:outline-none focus:border-omf-cyan"
+                                onChange={(e) => setPdfLayout(e.target.value as ProjectPdfLayoutId)}
+                                className="w-full bg-gray-700 text-white border border-gray-600 rounded px-3 py-2 text-sm focus:outline-none focus:border-omf-cyan"
                             >
-                                <option value="standard">Standard (Sidepanel)</option>
-                                <option value="standard_old">Standard - gammel farge</option>
-                                <option value="standard_single_image">Standard - ett bilde</option>
-                                <option value="standard_2">Standard 2 - to kolonner</option>
-                                <option value="standard_3">Standard 3 - breddeformat</option>
-                                <option value="bottomHeavy">Oppe og nede</option>
-                                <option value="twoColumn">To Kolonner (50/50)</option>
-                                <option value="gallery">Bildegalleri</option>
+                                {CLASSIC_OMF_LAYOUTS.map((l) => (
+                                    <option key={l.id} value={l.id}>
+                                        {l.label}
+                                    </option>
+                                ))}
+                                {(ENABLE_MODERN_PDF_BY_DEFAULT ||
+                                    MODERN_OMF_LAYOUTS.some((m) => m.id === pdfLayout)) &&
+                                    MODERN_OMF_LAYOUTS.map((l) => (
+                                        <option key={l.id} value={l.id}>
+                                            {l.label} (på vent)
+                                        </option>
+                                    ))}
                             </select>
                         </div>
+
+                        {/* Area Unit Selector (BRA / BTA / Kun m²) */}
+                        <div className="mb-4">
+                            <span className="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">
+                                Arealbetegnelse i PDF
+                            </span>
+                            <div className="grid grid-cols-3 gap-1 bg-gray-800 p-1 rounded">
+                                {(['BRA', 'BTA', 'NONE'] as AreaUnitType[]).map((unit) => {
+                                    const active = (pdfOptions.areaUnit || 'BRA') === unit;
+                                    return (
+                                        <button
+                                            key={unit}
+                                            type="button"
+                                            onClick={() =>
+                                                setPdfOptions({ ...pdfOptions, areaUnit: unit })
+                                            }
+                                            className={`py-1.5 px-2 text-xs font-semibold rounded transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-omf-cyan ${
+                                                active
+                                                    ? 'bg-omf-cyan text-white'
+                                                    : 'text-gray-300 hover:text-white hover:bg-gray-700'
+                                            }`}
+                                        >
+                                            {unit === 'NONE' ? 'Kun m²' : unit}
+                                        </button>
+                                    );
+                                })}
+                            </div>
+                        </div>
+
+                        {/* Contract Value Mode Selector (Opprinnelig / Indeksregulert / Begge deler) */}
+                        {project.contract_value_mnok ? (
+                            <div className="mb-5">
+                                <span className="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">
+                                    Kontraktsverdi i PDF
+                                </span>
+                                <div className="grid grid-cols-3 gap-1 bg-gray-800 p-1 rounded">
+                                    {(
+                                        [
+                                            { id: 'NOMINAL', label: 'Opprinnelig' },
+                                            { id: 'INDEXED', label: 'Indeksreg.' },
+                                            { id: 'BOTH', label: 'Begge deler' },
+                                        ] as { id: ContractValueMode; label: string }[]
+                                    ).map((mode) => {
+                                        const active =
+                                            (pdfOptions.contractValueMode || 'NOMINAL') === mode.id;
+                                        return (
+                                            <button
+                                                key={mode.id}
+                                                type="button"
+                                                onClick={() =>
+                                                    setPdfOptions({
+                                                        ...pdfOptions,
+                                                        contractValueMode: mode.id,
+                                                        showEconomy: true,
+                                                    })
+                                                }
+                                                className={`py-1.5 px-2 text-xs font-semibold rounded transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-omf-cyan ${
+                                                    active
+                                                        ? 'bg-omf-cyan text-white'
+                                                        : 'text-gray-300 hover:text-white hover:bg-gray-700'
+                                                }`}
+                                            >
+                                                {mode.label}
+                                            </button>
+                                        );
+                                    })}
+                                </div>
+                                {(() => {
+                                    const summary = getContractValueSummary(
+                                        project.contract_value_mnok,
+                                        project.time_frame
+                                    );
+                                    if (!summary) return null;
+                                    const mode = pdfOptions.contractValueMode || 'NOMINAL';
+                                    return (
+                                        <p className="mt-1.5 text-[11px] text-gray-400 tabular-nums">
+                                            {mode === 'NOMINAL' &&
+                                                `Viser opprinnelig beløp: ${summary.nominalFormatted}`}
+                                            {mode === 'INDEXED' &&
+                                                `Viser SSB-indeksreg. (${summary.referenceYear}): ${summary.indexedFormatted}`}
+                                            {mode === 'BOTH' &&
+                                                `Viser begge: ${summary.nominalFormatted} + indeksreg. ${summary.indexedFormatted}`}
+                                        </p>
+                                    );
+                                })()}
+                            </div>
+                        ) : null}
 
                         <div className="space-y-2 mb-6">
                             <label className="flex items-center gap-2 cursor-pointer">
@@ -587,9 +899,11 @@ export default function ProjectDetailPage() {
                 <PDFPreviewModal
                     project={pdfProject}
                     options={pdfOptions}
+                    onOptionsChange={setPdfOptions}
                     selectedImages={getSelectedImagesForPdf()}
                     onClose={() => setShowPreview(false)}
                     initialLayout={pdfLayout}
+                    onLayoutChange={setPdfLayout}
                 />
             )}
 
@@ -691,6 +1005,7 @@ export default function ProjectDetailPage() {
                     </div>
                 </div>
             )}
+            </div>
         </div>
     );
 }

@@ -1,0 +1,27 @@
+{
+  "hosting": {
+    "target": "prosjektbanken",
+    "public": "firebase_public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/static/**",
+        "run": {
+          "serviceId": "prosjektbank-backend",
+          "region": "europe-north1"
+        }
+      },
+      {
+        "source": "**",
+        "run": {
+          "serviceId": "prosjektbank-frontend",
+          "region": "europe-north1"
+        }
+      }
+    ]
+  }
+}

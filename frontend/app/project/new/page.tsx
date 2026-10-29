@@ -1,11 +1,14 @@
 'use client';
 
 import ProjectForm from '../../../components/ProjectForm';
+import AdminOnlyGuard from '../../../components/AdminOnlyGuard';
 
 export default function NewProjectPage() {
     return (
-        <div className="py-8">
-            <ProjectForm />
-        </div>
+        <AdminOnlyGuard>
+            <div className="py-8">
+                <ProjectForm />
+            </div>
+        </AdminOnlyGuard>
     );
 }

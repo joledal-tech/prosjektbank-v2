@@ -1,14 +1,40 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   :root {
-    --background: 255 255 255;
-    --foreground: 23 23 23;
+    --background: #F4F3EE;
+    --foreground: #011627;
+    --surface-well: #EAE8E0;
+    --surface-1: #FFFFFF;
+    --surface-2: #F8F7F3;
+    color-scheme: light dark;
+    accent-color: #009DE0;
   }
 
+  :root.light {
+    color-scheme: light;
+  }
+
+  :root.dark,
   .dark {
-    --background: 1 22 39;
-    --foreground: 237 237 237;
+    --background: #011627;
+    --foreground: #F8FAFC;
+    --surface-well: #071D30;
+    --surface-1: #0B2238;
+    --surface-2: #12314E;
+    color-scheme: dark;
+    accent-color: #009DE0;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not(.light) {
+      --background: #011627;
+      --foreground: #F8FAFC;
+      --surface-well: #071D30;
+      --surface-1: #0B2238;
+      --surface-2: #12314E;
+    }
   }
 }
 
@@ -18,10 +44,13 @@
   --font-sans: 'Aptos', var(--font-montserrat), 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
   --font-mono: var(--font-geist-mono);
 
-  --color-omf-cyan: #009DE0;
+  /* Ø.M. Fjeld Primærpalett */
   --color-omf-dark: #011627;
+  --color-omf-classic: #02547B;
+  --color-omf-cyan: #009DE0;
   --color-omf-lime: #CED600;
 
+  /* Ø.M. Fjeld Sekundærpalett */
   --color-omf-red: #821D1C;
   --color-omf-gold: #B49917;
   --color-omf-teal: #0A4660;
@@ -31,9 +60,29 @@
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
+}
+
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+.prose p {
+  text-wrap: pretty;
+}
+
+/* Deferred layout/paint for off-screen cards strictly below the initial fold */
+.project-card-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 380px;
+}
+
+/* Native modal dialog backdrop */
+dialog.omf-modal-dialog::backdrop {
+  background-color: rgba(1, 22, 39, 0.65);
+  backdrop-filter: blur(2px);
 }
 
 @layer utilities {

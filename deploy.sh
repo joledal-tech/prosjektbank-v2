@@ -38,7 +38,7 @@ gcloud auth configure-docker ${REGION}-docker.pkg.dev --quiet
 
 # Build Backend
 echo -e "${YELLOW}Building backend Docker image...${NC}"
-docker build -t ${REGION}-docker.pkg.dev/${PROJECT_ID}/${ARTIFACT_REPO}/${BACKEND_SERVICE}:latest ./backend
+docker build --platform linux/amd64 -t ${REGION}-docker.pkg.dev/${PROJECT_ID}/${ARTIFACT_REPO}/${BACKEND_SERVICE}:latest ./backend
 
 # Push Backend
 echo -e "${YELLOW}Pushing backend image to Artifact Registry...${NC}"
@@ -52,8 +52,8 @@ gcloud run deploy ${BACKEND_SERVICE} \
     --platform managed \
     --allow-unauthenticated \
     --add-cloudsql-instances ${DB_INSTANCE} \
-    --set-env-vars "INSTANCE_CONNECTION_NAME=${DB_INSTANCE},DB_NAME=prosjektbank,DB_USER=postgres" \
-    --set-secrets "DB_PASS=db-password:latest" \
+    --update-env-vars "INSTANCE_CONNECTION_NAME=${DB_INSTANCE},DB_NAME=prosjektbank,DB_USER=postgres" \
+    --update-secrets "DB_PASS=db-password:latest,PROSJEKTBANK_ACCESS_CODE=prosjektbank-access-code:latest,PROSJEKTBANK_ADMIN_CODE=prosjektbank-admin-code:latest" \
     --memory 1Gi \
     --cpu 1 \
     --min-instances 0 \
@@ -66,6 +66,7 @@ echo -e "${GREEN}Backend deployed at: ${BACKEND_URL}${NC}"
 # Build Frontend with Backend URL
 echo -e "${YELLOW}Building frontend Docker image...${NC}"
 docker build \
+    --platform linux/amd64 \
     --build-arg NEXT_PUBLIC_API_URL=${BACKEND_URL} \
     -t ${REGION}-docker.pkg.dev/${PROJECT_ID}/${ARTIFACT_REPO}/${FRONTEND_SERVICE}:latest \
     ./frontend
@@ -90,7 +91,12 @@ gcloud run deploy ${FRONTEND_SERVICE} \
 FRONTEND_URL=$(gcloud run services describe ${FRONTEND_SERVICE} --region ${REGION} --format 'value(status.url)')
 echo -e "${GREEN}Frontend deployed at: ${FRONTEND_URL}${NC}"
 
+# Purge Firebase Hosting CDN cache so prosjektbanken.web.app serves the new Next.js HTML immediately
+echo -e "${YELLOW}Refreshing Firebase Hosting CDN (prosjektbanken.web.app)...${NC}"
+npx -y firebase-tools@latest deploy --only hosting --project ${PROJECT_ID}
+
 echo ""
 echo -e "${GREEN}=== Deployment Complete ===${NC}"
-echo -e "Backend:  ${BACKEND_URL}"
-echo -e "Frontend: ${FRONTEND_URL}"
+echo -e "Primary URL: https://prosjektbanken.web.app"
+echo -e "Frontend:    ${FRONTEND_URL}"
+echo -e "Backend:     ${BACKEND_URL}"
