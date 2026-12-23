@@ -10,5 +10,6 @@ Pillow
 pdfplumber
 pytesseract
 numpy
+google-genai>=3.8.0
 openai
 python-dotenv

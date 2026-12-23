@@ -5,7 +5,6 @@ from typing import List, Optional
 import datetime
 import os
 from dotenv import load_dotenv
-from openai import OpenAI
 
 import models
 import schemas
@@ -14,6 +13,7 @@ import auth
 from database import get_engine, get_session_local, Base
 from utils.parser import parse_pdf
 from utils.cv_parser import parse_cv_pdf
+from utils.ai_client import generate_bio_text, has_configured_ai_key
 
 from sqlalchemy import text
 from sqlalchemy.exc import ProgrammingError
@@ -74,18 +74,6 @@ def run_migrations():
 
 
 load_dotenv()
-
-# Initialize OpenAI client (lazy - only used when needed)
-_openai_client = None
-
-def get_openai_client():
-    """Get OpenAI client, initializing lazily to avoid startup crashes."""
-    global _openai_client
-    if _openai_client is None:
-        api_key = os.getenv("OPENAI_API_KEY")
-        if api_key:
-            _openai_client = OpenAI(api_key=api_key)
-    return _openai_client
 
 _enable_docs = os.getenv("ENABLE_API_DOCS", "false").lower() == "true"
 app = FastAPI(
@@ -271,24 +259,13 @@ def generate_employee_bio(employee_id: int, db: Session = Depends(get_db)):
     Skriv teksten på norsk. Hold den konsis, men kraftfull (ca 100-150 ord).
     """
 
-    api_key = os.getenv("OPENAI_API_KEY")
-    if not api_key or api_key == "your_api_key_here":
+    if not has_configured_ai_key():
         firstName = db_employee.name.split()[0]
         return {"bio": f"(DEMO-MODUS - Legg inn API-nøkkel for full versjon)\n\n{db_employee.name} er en svært erfaren {db_employee.title} i Ø.M. Fjeld. Gjennom sin karriere har vedkommende opparbeidet seg solid kompetanse innen planlegging og gjennomføring av komplekse byggeprosjekter. {firstName} er kjent for å levere med høyeste kvalitet og har særlig fokus på god dialog med kunden. Erfaringen inkluderer prosjekter med høy teknisk kompleksitet, hvor {firstName} har vist seg som en handlekraftig og løsningsorientert ressursperson."}
 
     try:
-        client = get_openai_client()
-        if not client:
-            return {"bio": "(API-nøkkel mangler - kan ikke generere bio)"}
-        response = client.chat.completions.create(
-            model="gpt-4o",
-            messages=[
-                {"role": "system", "content": "Du er en ekspert på å skrive CV-profiler for bygg- og anleggsbransjen."},
-                {"role": "user", "content": prompt}
-            ],
-            temperature=0.7
-        )
-        return {"bio": response.choices[0].message.content}
+        bio_text = generate_bio_text(prompt)
+        return {"bio": bio_text}
     except Exception as e:
         print(f"AI Generation error: {e}")
         # Log error but don't crash entirely if it's just an API issue

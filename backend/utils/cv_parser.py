@@ -1,25 +1,7 @@
 
-import os
-import re
-import json
 from io import BytesIO
 import pdfplumber
-from openai import OpenAI
-from dotenv import load_dotenv
-
-load_dotenv()
-
-# Lazy initialization for OpenAI client
-_openai_client = None
-
-def get_openai_client():
-    """Get OpenAI client, initializing lazily."""
-    global _openai_client
-    if _openai_client is None:
-        api_key = os.getenv("OPENAI_API_KEY")
-        if api_key:
-            _openai_client = OpenAI(api_key=api_key)
-    return _openai_client
+from utils.ai_client import parse_cv_structured
 
 def parse_cv_pdf(file_content: bytes) -> dict:
     """
@@ -66,21 +48,7 @@ def parse_cv_pdf(file_content: bytes) -> dict:
     """
 
     try:
-        client = get_openai_client()
-        if not client:
-            return {"error": "OpenAI API key not configured"}
-        response = client.chat.completions.create(
-            model="gpt-4o",
-            messages=[
-                {"role": "system", "content": "Du er en assistent som kun svarer i valid JSON."},
-                {"role": "user", "content": prompt}
-            ],
-            response_format={ "type": "json_object" },
-            temperature=0.2
-        )
-        
-        extracted_data = json.loads(response.choices[0].message.content)
-        return extracted_data
+        return parse_cv_structured(prompt)
     except Exception as e:
         print(f"AI CV Parsing failed: {e}")
         return {"error": f"AI parsing failed: {str(e)}"}

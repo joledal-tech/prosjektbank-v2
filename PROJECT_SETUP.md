@@ -35,13 +35,14 @@
   - Frontend: `https://prosjektbank-frontend-rmp63il3jq-lz.a.run.app`
   - Backend API: `https://prosjektbank-backend-rmp63il3jq-lz.a.run.app`
 - **Google Cloud SQL**: PostgreSQL-instans `prosjektbank-v2:europe-north1:prosjektbank-db`.
-- **OpenAI API**: Brukes for parsing og tekstuthenting i `backend/utils/`.
+- **Gemini API (primær AI)** og **OpenAI API (reserve)**: Brukes for CV-tolking (`gemini-4-hydrogen`) og ansatt-bio (`gemini-4-neon`) via `backend/utils/ai_client.py` (med `gpt-5.4` som OpenAI-reserve).
 
 ## Miljøvariabler og konfigurasjon
 
 - `DATABASE_URL`: Tilkoblingsstreng til PostgreSQL (fallback: `postgresql://user:password@localhost/prosjektbank`).
 - `INSTANCE_CONNECTION_NAME`: Cloud SQL-instansnavn ved kjøring i Cloud Run.
-- `OPENAI_API_KEY`: API-nøkkel for OpenAI i `backend/.env`.
+- `GEMINI_API_KEY` (eller `GOOGLE_API_KEY`): Primær AI-nøkkel for CV-tolking (`PROSJEKTBANK_CV_MODEL`, standard `gemini-4-hydrogen`) og ansatt-bio (`PROSJEKTBANK_BIO_MODEL`, standard `gemini-4-neon`).
+- `OPENAI_API_KEY`: Valgfri reserve-API-nøkkel for OpenAI (`PROSJEKTBANK_OPENAI_MODEL`, standard `gpt-5.4`).
 - `PROSJEKTBANK_ACCESS_CODE` / `PROSJEKTBANK_ADMIN_CODE`: Felles lesekode og personlig admin-kode (lagret i `backend/.env` lokalt og i GCP Secret Manager `prosjektbank-access-code` / `prosjektbank-admin-code` i skyen – aldri eksponert i frontend-kode).
 - `NEXT_PUBLIC_API_URL`: Backend API URL for frontend (fallback til `http://localhost:8001` lokalt).
 - `NEXT_PUBLIC_ENABLE_MODERN_PDF_LAYOUTS`: Sett til `"true"` når organisasjonen offisielt går over til ny ØMF-profil for referanseark (standard: `"false"`).
